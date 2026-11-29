@@ -32,7 +32,7 @@
              "Human",
              "Gamer"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lannen%20No1%20Infiniroom%20Fan.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lannen%20No.1%20Infiniroom%20Fan.png",
         "colors": [
             "U",
             "B",

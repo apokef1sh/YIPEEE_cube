@@ -26,6 +26,24 @@
           <text>Whenever you sacrifice a Food, put two +1/+1 counters on Evan.</text>
         </card>
         <card>
+          <name>Lannen, No1 Infiniroom Fan</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UBR</colors>
+            <manacost>1UBR</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Human Gamer</type>
+            <maintype>Creature</maintype>
+            <pt>3/3</pt>
+            <side>front</side>
+            <coloridentity>UBR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lannen%20No.1%20Infiniroom%20Fan.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Whenever you sacrifice one or more Binguses for the first time each turn, roll a six-sided dice, then create that many treasure tokens.
+Sacrifice five Binguses: Enter the Infiniroom.</text>
+        </card>
+        <card>
           <name>Billions of Fans</name>
           <prop>
             <layout>normal</layout>
@@ -3186,6 +3204,43 @@ Enchanted creature gets +2/+2 and has haste and lifelink.</text>
 When Flame Princess attacks, put a flame counter on target permanent. That permanent becomes red.</text>
         </card>
         <card>
+          <name>Alpha Hug Wolf</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>4GG</manacost>
+            <cmc>6</cmc>
+            <type>Creature - Werewolf</type>
+            <maintype>Creature</maintype>
+            <pt>6/6</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Alpha%20Hug%20Wolf.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Trample
+At the beginning of combat on your turn, Alpha Hug Wolf fights another target creature.
+When Hug Wolf deals damage to a creature, that creature becomes a 4/4 Werewolf with trample and loses all other abilities, then goad that creature for the rest of the game.</text>
+        </card>
+        <card>
+          <name>Hug Wolf</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>2GG</manacost>
+            <cmc>4</cmc>
+            <type>Creature - Werewolf</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Hug%20Wolf.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Trample
+At the beginning of combat on your turn, Hug Wolf fights another target creature.</text>
+        </card>
+        <card>
           <name>Patriotic Gunseller</name>
           <prop>
             <layout>normal</layout>
@@ -3834,6 +3889,43 @@ Amorphous Ooze has base power and toughness equal to the number of creatures you
           <tablerow>2</tablerow>
           <text>Flying, deathtouch
 When you reveal this card, each opponent loses 2 life. You gain life equal to the life lost this way.</text>
+        </card>
+        <card>
+          <name>Music Box</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>WR</colors>
+            <manacost>3R // 1W</manacost>
+            <cmc>10</cmc>
+            <type>Enchantment - Room</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>WR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Music%20Box.png">YPE</set>
+          <landscapeOrientation>1</landscapeOrientation>
+          <tablerow>2</tablerow>
+          <text>When this door is unlocked, each creature your opponents control get +1/-1 and are goaded until your next turn.
+--- 
+Sacrifice a Treasure: Create a colorless equipment artifact token named Gun with "Equipped creature gets +2/+0 and first strike" and equip {1}</text>
+        </card>
+        <card>
+          <name>Splitter</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>RG</colors>
+            <manacost>2R/G</manacost>
+            <cmc>5</cmc>
+            <type>Creature - Bingus</type>
+            <maintype>Creature</maintype>
+            <pt>3/3</pt>
+            <side>front</side>
+            <coloridentity>RG</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Splitter.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>When Splitter dies, create three 1/1 Bingus creature tokens with haste.</text>
         </card>
         <card>
           <name>Bingus</name>
