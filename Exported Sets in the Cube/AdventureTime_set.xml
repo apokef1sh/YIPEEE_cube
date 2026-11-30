@@ -663,6 +663,32 @@ At the beginning of combat on your turn, Hug Wolf fights another target creature
       <text>Flying</text>
       <token>1</token>
     </card>
+    <card>
+      <name>Food Citizen</name>
+      <set></set>
+      <prop>
+        <colors>W</colors>
+        <type>Token Creature - Food Citizen </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text></text>
+      <token>1</token>
+    </card>
+    <card>
+      <name>Zombie Food Citizen</name>
+      <set></set>
+      <prop>
+        <colors></colors>
+        <type>Token Creature - Zombie Food Citizen </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text></text>
+      <token>1</token>
+    </card>
 
   </cards>
 </cockatrice_carddatabase>

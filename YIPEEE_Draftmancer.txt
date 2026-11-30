@@ -54,6 +54,44 @@
         "oracle_text": "Fading 5 (This permanent enters with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can’t, sacrifice it.)\nCumulative Upkeep—Each opponent loses 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)"
     },
     {
+        "id": "f92733f0-f556-4a21-88a8-1b609f55e420",
+        "name": "Gipsy Danger",
+        "mana_cost": "1URW",
+        "type": "Legendary Artifact",
+        "subtypes": [
+             "Vehicle"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Gipsy%20Danger.png",
+        "colors": [
+            "U",
+            "W",
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Trample, reach\nWhen Gipsy Danger becomes crewed for the first time each turn, if two creatures used to crew it, draw a card and put a +1/+1 counter on Gipsy Danger.",
+        "power": "4",
+        "toughness": "6"
+    },
+    {
+        "id": "69c635df-f73a-4694-a773-d79aa8bfc6f8",
+        "name": "Gipsy Danger",
+        "mana_cost": "1URW",
+        "type": "Legendary Artifact",
+        "subtypes": [
+             "Vehicle"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Gipsy%20Danger.png",
+        "colors": [
+            "U",
+            "W",
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Trample, reach\nWhen Gipsy Danger becomes crewed for the first time each turn, if two creatures used to crew it, draw a card and put a +1/+1 counter on Gipsy Danger.",
+        "power": "4",
+        "toughness": "6"
+    },
+    {
         "id": "c600bfcd-1c98-497e-95e2-54e6e26b758e",
         "name": "Hunt Rathalos",
         "mana_cost": "{2}{R}{R}",
@@ -273,8 +311,8 @@
             ],
             "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tigrex%20Absolute%20Power.png",
             "oracle_text": "Tigrex can\u2019t be blocked.",
-            "power": "4",
-            "toughness": "4"
+            "power": "3",
+            "toughness": "3"
 		},
         "oracle_text": "At the beginning of each players upkeep, Hunt: Tigrex deals 2 damage to that player and they discard a card.\nCarve 3"
     },
@@ -3586,6 +3624,43 @@
         "oracle_text": "Flying",
         "power": "1",
         "toughness": "1"
+    },
+    {
+        "id": "bf438c25-fd25-4da8-954b-e7c7ea86a360",
+        "name": "Food Citizen",
+        "mana_cost": "",
+        "type": "Token Creature",
+        "subtypes": [
+             "Food",
+             "Citizen"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Food%20Citizen.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "be2ba732-cbbf-42c6-953c-143b155c32a5",
+        "name": "Zombie Food Citizen",
+        "mana_cost": "",
+        "type": "Token Creature",
+        "subtypes": [
+             "Zombie",
+             "Food",
+             "Citizen"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Zombie%20Food%20Citizen.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "",
+        "power": "1",
+        "toughness": "1"
     }
 ]
 [MainSlot]
@@ -3646,6 +3721,7 @@
 2 Evan, Gluttonous Gulper
 2 Billions of Fans
 2 Lannen, No1 Infiniroom Fan
+2 Gipsy Danger
 
 # ADVENTURE TIME
 2 Candy Kingdom
