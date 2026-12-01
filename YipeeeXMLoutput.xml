@@ -62,6 +62,42 @@ Sacrifice five Binguses: Enter the Infiniroom.</text>
 Cumulative Upkeepâ€”Each opponent loses 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)</text>
         </card>
         <card>
+          <name>Gipsy Danger</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UWR</colors>
+            <manacost>1URW</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Artifact - Vehicle</type>
+            <maintype>Artifact</maintype>
+            <pt>4/6</pt>
+            <side>front</side>
+            <coloridentity>UWR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Gipsy%20Danger.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Trample, reach
+When Gipsy Danger becomes crewed for the first time each turn, if two creatures used to crew it, draw a card and put a +1/+1 counter on Gipsy Danger.</text>
+        </card>
+        <card>
+          <name>Cherno Alpha</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UWR</colors>
+            <manacost>1URW</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Artifact - Vehicle</type>
+            <maintype>Artifact</maintype>
+            <pt>5/8</pt>
+            <side>front</side>
+            <coloridentity>UWR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cherno%20Alpha.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Trample, reach
+When Cherno Alpha becomes crewed for the first time each turn, if two creatures used to crew it, Cherno Alpha's base power and toughness becomes equal to the combined power and toughness of creatures used to crew it.</text>
+        </card>
+        <card>
           <name>Hunt Rathalos</name>
           <prop>
             <layout>normal</layout>
@@ -4200,6 +4236,42 @@ This Creature is all colours.</text>
           <token>1</token>
           <tablerow>2</tablerow>
           <text>Flying</text>
+        </card>
+        <card>
+          <name>Food Citizen</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Creature - Food Citizen</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Food%20Citizen.png">YPE</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Zombie Food Citizen</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Creature - Zombie Food Citizen</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Zombie%20Food%20Citizen.png">YPE</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text></text>
         </card>
   </cards>
 </cockatrice_carddatabase>

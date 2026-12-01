@@ -144,7 +144,7 @@ Cumulative Upkeep—Each opponent loses 1 life. (At the beginning of your upkeep
     </card>
     <card>
       <name>Lannen, No1 Infiniroom Fan</name>
-      <set rarity="common"></set>
+      <set rarity="mythic"></set>
       <prop>
         <colors>UBR</colors>
         <manacost>1UBR</manacost>
@@ -156,6 +156,21 @@ Cumulative Upkeep—Each opponent loses 1 life. (At the beginning of your upkeep
       <tablerow>2</tablerow>
       <text>Whenever you sacrifice one or more Binguses for the first time each turn, roll a six-sided dice, then create that many treasure tokens.
 Sacrifice five Binguses: Enter the Infiniroom.</text>
+    </card>
+    <card>
+      <name>Jayden, Akroan Commander</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>3WW</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Soldier </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Colorless creatures your opponents control can’t block.
+Other Soldiers get +3/+3 and are goaded.</text>
     </card>
 
     <!-->Tokens</-->

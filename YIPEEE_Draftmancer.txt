@@ -74,22 +74,40 @@
     },
     {
         "id": "69c635df-f73a-4694-a773-d79aa8bfc6f8",
-        "name": "Gipsy Danger",
+        "name": "Cherno Alpha",
         "mana_cost": "1URW",
         "type": "Legendary Artifact",
         "subtypes": [
              "Vehicle"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Gipsy%20Danger.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cherno%20Alpha.png",
         "colors": [
             "U",
             "W",
             "R"
         ],
         "set": "YPE",
-        "oracle_text": "Trample, reach\nWhen Gipsy Danger becomes crewed for the first time each turn, if two creatures used to crew it, draw a card and put a +1/+1 counter on Gipsy Danger.",
+        "oracle_text": "Trample, reach\nWhen Cherno Alpha becomes crewed for the first time each turn, if two creatures used to crew it, Cherno Alpha's base power and toughness becomes equal to the combined power and toughness of creatures used to crew it.",
+        "power": "5",
+        "toughness": "8"
+    },
+    {
+        "id": "21000c43-cfcf-4c33-8621-9f89e399cc3e",
+        "name": "Jayden, Akroan Commander",
+        "mana_cost": "3WW",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Soldier"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jayden%20Akroan%20Commander.png",
+        "colors": [
+            "W"
+        ],
+        "set": "YPE",
+        "oracle_text": "Colorless creatures your opponents control canâ€™t block.\nOther Soldiers get +3/+3 and are goaded.",
         "power": "4",
-        "toughness": "6"
+        "toughness": "4"
     },
     {
         "id": "c600bfcd-1c98-497e-95e2-54e6e26b758e",
@@ -3722,6 +3740,8 @@
 2 Billions of Fans
 2 Lannen, No1 Infiniroom Fan
 2 Gipsy Danger
+2 Cherno Alpha
+2 Jayden, Akroan Commander
 
 # ADVENTURE TIME
 2 Candy Kingdom

@@ -8,742 +8,209 @@
 [
 
     {
-        "id": "550739f3-5864-41fa-a6f8-8c61873ed403",
-        "name": "Mannish Man, Manly Minotaur",
-        "mana_cost": "1WW",
-        "type": "Creature",
+        "id": "bbb763df-f93d-44b3-b702-be62079cc595",
+        "name": "Jared Hirt",
+        "mana_cost": "WUBRG",
+        "type": "Legendary Planeswalker",
         "subtypes": [
-             "Minotaur"
+             "Jared"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Mannish%20Man%20Manly%20Minotaur.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jared%20Hirt.png",
         "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Exalted\nWhen Mannish Man enters, search your library for The Enchiridion, reveal it, and put it into your hand.",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "5126242d-d5e4-4cc7-a214-50f1ab4db90d",
-        "name": "Lobster Soul",
-        "mana_cost": "1W",
-        "type": "Creature",
-        "subtypes": [
-             "Lobster",
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lobster%20Soul.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Sacrifice this creature: Create a Food Token.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "2fb1e1a5-b60f-4429-8a2a-d772ae39233b",
-        "name": "Meat Prepared Sous Vide",
-        "mana_cost": "2U",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Meat%20Prepared%20Sous%20Vide.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Reveal cards from the top of your library until you reveal a nonland card. You may put it into your hand. If you donâ€™t, draw two cards. Put all revealed cards on the bottom of your library in a random order,"
-    },
-    {
-        "id": "776d105e-b59f-4c56-934c-b055f9f0b7d7",
-        "name": "Bird from the Window",
-        "mana_cost": "W",
-        "type": "Creature",
-        "subtypes": [
-             "Bird"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Bird%20from%20the%20Window.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Flying\nSacrifice this creature: Put a +1/+1 counter on target creature.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "794a6481-0ef6-4d2d-9a12-16228f87d45d",
-        "name": "Tears for Salt",
-        "mana_cost": "1U",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tears%20for%20Salt.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Counter target spell unless its controller pays {3}."
-    },
-    {
-        "id": "71963330-3848-4990-8a63-bc60c8afe59e",
-        "name": "Prismos Pickles",
-        "mana_cost": "1G",
-        "type": "Legendary Artifact",
-        "subtypes": [
-             "Food"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Prismos%20Pickles.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}, Sacrifice Prismoâ€™s Pickles: You gain 3 life. Search your library for Prismo. Reveal him, and put him into your hand, then shuffle your library.\nExile Bird from the Window, Tears for Salt, Meat Prepared Sous Vide, and Lobster Soul from your graveyard: Transform Prismoâ€™s Pickles."
-    },
-    {
-        "id": "ec35a79f-d790-44fb-aca0-cfdaf5b5abe9",
-        "name": "The Perfect Sandwich",
-        "mana_cost": "",
-        "type": "Legendary Artifact",
-        "subtypes": [
-             "Food"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/The%20Perfect%20Sandwich.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{2}, {T}, Sacrifice this artifact: Gain 3 life.\nWhen you sacrifice this artifact, you win the game."
-    },
-    {
-        "id": "b80223a8-dbc9-424f-a26a-a784dcdb3ac3",
-        "name": "Lemonhope",
-        "mana_cost": "1W",
-        "type": "Creature",
-        "subtypes": [
-             "Food",
-             "Citizen"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lemonhope.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": " {T}: Up to three target creatures get +1/+1 until end of turn.",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "0247139f-fd3b-4ae3-8ccb-bde24a7cd205",
-        "name": "Zombie Candy People",
-        "mana_cost": "2W",
-        "type": "Creature",
-        "subtypes": [
-             "Zombie",
-             "Food",
-             "Citizen"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Zombie%20Candy%20People.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Sacrifice a non-Zombie Food: Create a 1/1 Zombie Food Citizen creature token.",
-        "power": "2",
-        "toughness": "1"
-    },
-    {
-        "id": "a5645c07-ba0c-43e4-a483-f35ee0b3dd41",
-        "name": "The Enchiridion",
-        "mana_cost": "5",
-        "type": "Legendary Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/The%20Enchiridion.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "At the beginning of your main phase, exile the top three cards of each playerâ€™s libraries. Until end of turn, you may play cards from among those and you may spend mana as though it were mana of any color to cast those spells."
-    },
-    {
-        "id": "10e06a44-a2b5-4d9a-9f51-067a8b45563d",
-        "name": "Soft People",
-        "mana_cost": "2W",
-        "type": "Creature",
-        "subtypes": [
-             "Citizen"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Soft%20People.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever one or more creatures attack you, create a Treasure token for each Kingdom you control.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "ab3983fe-da72-48ce-8942-cbf2ee1f7f94",
-        "name": "Why-wolves",
-        "mana_cost": "2UU",
-        "type": "Creature",
-        "subtypes": [
-             "Werewolf"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Why-wolves.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Why-wolves deals combat damage to a player, draw that many cards.",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "0522e262-f30b-4324-a659-fc84a19f5212",
-        "name": "Donny, a Jerk",
-        "mana_cost": "3GG",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Ogre"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Donny%20a%20Jerk.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Trample, riot\nObnoxygen â€” Creatures your opponents control get -1/-1.",
-        "power": "3",
-        "toughness": "3"
-    },
-    {
-        "id": "62b94dfc-5468-47af-b1fb-6ae86ee09fe0",
-        "name": "Soft Village",
-        "mana_cost": "",
-        "type": "Land",
-        "subtypes": [
-             "Kingdom"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Soft%20Village.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {W}.\n{T}: Prevent the next 1 damage that would be dealt to any target."
-    },
-    {
-        "id": "281cd8a9-5138-40b5-bf5a-789a0c386737",
-        "name": "Cube Village",
-        "mana_cost": "",
-        "type": "Land",
-        "subtypes": [
-             "Kingdom"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cube%20Village.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {U}.\n{T}: The next instant or sorcery spell you cast this turn canâ€™t be countered."
-    },
-    {
-        "id": "d3770c15-7aa4-45ff-9781-81fd6d29f1c1",
-        "name": "The Beneathaverse",
-        "mana_cost": "",
-        "type": "Land",
-        "subtypes": [
-             "Kingdom"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/The%20Beneathaverse.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add CC. This mana can only be spent to cast artifacts or to activate an ability of an artifact."
-    },
-    {
-        "id": "ba756470-1990-4760-a89e-20afc05c5c00",
-        "name": "Upturnoverdrive",
-        "mana_cost": "3",
-        "type": "Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Upturnoverdrive.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Draw a card, Discard a card. Put a charge counter on Upturnoverdrive.\nRemove 10 charge counters from this artifact: Exchange your hand and graveyard."
-    },
-    {
-        "id": "813a5842-c4b8-4f7c-af7e-ada6354396e9",
-        "name": "The Crystal Gem Apple",
-        "mana_cost": "4",
-        "type": "Legendary Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/The%20Crystal%20Gem%20Apple.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}, Pay 4 life, Sacrifice this artifact: Look at target opponentâ€™s hand and exile those cards face down. You may play those cards this turn, and mana of any type can be spent to cast them. Until end of turn, whenever you play a land or cast a spell this way, its owner draws a card. At the beginning of the next end step, return the exiled cards to their ownerâ€™s hand. Activate only as a sorcery."
-    },
-    {
-        "id": "14c2d9db-1b76-4218-a002-f786918ef470",
-        "name": "Fourth Dimensional Sword",
-        "mana_cost": "3",
-        "type": "Legendary Artifact",
-        "subtypes": [
-             "Equipment"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Fourth%20Dimensional%20Sword.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Equipped creature gets +2/+2.\nWhenever equipped creature deals combat damage to a player, draw 2 random non-basic cards from your sideboard.\nEquip {2}"
-    },
-    {
-        "id": "674de7be-94a1-4906-9ce7-3e0399266d52",
-        "name": "Eat their Flesh",
-        "mana_cost": "2B",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Eat%20their%20Flesh.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Destroy target creature. Draw a card."
-    },
-    {
-        "id": "948768e4-1ac9-48d2-9e65-81178ecccac8",
-        "name": "Flesh Eating Skeletons",
-        "mana_cost": "1BB",
-        "type": "Creature",
-        "subtypes": [
-             "Skeleton"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Flesh%20Eating%20Skeletons.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever this creature deals damage, put that many +1/+1 counters on it.",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "cf209ae3-0973-43ed-a481-9f924f47a711",
-        "name": "Tricked by the River",
-        "mana_cost": "1UB",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tricked%20by%20the%20River.png",
-        "colors": [
+            "W",
             "U",
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Return target spell to its ownerâ€™s hand. Its controller discards two cards."
-    },
-    {
-        "id": "3af62cb2-ac36-4a1f-be8f-dac9f3d55a5b",
-        "name": "Lost a Music Battle",
-        "mana_cost": "1B",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lost%20a%20Music%20Battle.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Destroy target creature unless its controller controls a Food."
-    },
-    {
-        "id": "0aa65b96-0da9-42bf-afb2-1b2fa1d78f16",
-        "name": "River of Forgetfulness",
-        "mana_cost": "",
-        "type": "Land",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/River%20of%20Forgetfulness.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {C}.\nWhenever one or more creatures attack you, you may pay {1}. If you do, target creature loses all abilities until end of turn."
-    },
-    {
-        "id": "d5e78020-3410-464e-9f98-94a4882507c8",
-        "name": "Worm College",
-        "mana_cost": "XXUU",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Worm%20College.png",
-        "colors": [
-            "X",
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Reveal the top X+1 cards of your library. Secretly put 1 of them into your hand, and the rest on the bottom of your library. Repeat the process X times."
-    },
-    {
-        "id": "c5540d0f-4cd2-4476-a63e-bcae2f2ced5a",
-        "name": "Theoretical Fightonomics",
-        "mana_cost": "2U",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Theoretical%20Fightonomics.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Choose target attacking creature and target creature blocking that creature. Put a fight counter on one of those creatures. At the end of combat, if that creature is on the battlefield, draw 3 cards."
-    },
-    {
-        "id": "59a1dd9d-73c9-4247-966b-4a72ce114f9a",
-        "name": "Ancient Psychic Tandem War Elephant",
-        "mana_cost": "3URW",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Elephant"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Ancient%20Psychic%20Tandem%20War%20Elephant.png",
-        "colors": [
-            "U",
+            "B",
             "R",
-            "W"
+            "G"
         ],
         "set": "YPE",
-        "oracle_text": "Trample\nWhen Ancient Psychic Tandem War Elephant enters, target opponent reveals their hand. Draw X cards, where X is the number of non-land cards revealed.",
-        "power": "8",
-        "toughness": "4"
+        "oracle_text": "+1: Create a 3/3 Kavu creature token with trample thatâ€™s all colors.-3: -6: "
     },
     {
-        "id": "cc2c64ce-03e3-40bc-825b-4a549f9beec1",
-        "name": "Marceline the Vampire Queen",
-        "mana_cost": "3BB",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Vampire"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Marceline%20the%20Vampire%20Queen.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Flying, Lifelink, Protection from red.\nIf Marceline would be destroyed, regenerate her.\n{T}: Target red permanent becomes colorless. Add {R}.",
-        "power": "3",
-        "toughness": "1"
-    },
-    {
-        "id": "6ee15738-6334-4340-a7ee-1ea3e9557c3c",
-        "name": "Prismo, the Wishmaster",
-        "mana_cost": "1WW",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Avatar"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Prismo%20the%20Wishmaster.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Indestructible\nPrismo canâ€™t block.\nWhen Prismo enters, reveal a card from your sideboard. Put it into your hand.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "e62c7411-a44b-48af-ae00-7ba59b467036",
-        "name": "Simon Petrikov, Antiquarian",
-        "mana_cost": "1U",
+        "id": "bb7646a5-cb74-43c0-bb2c-2496c5db2b8e",
+        "name": "Erica, the Beguiler",
+        "mana_cost": "1WUB",
         "type": "Legendary Creature",
         "subtypes": [
              "Human",
-             "Citizen"
+             "Warlock"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Simon%20Petrikov%20Antiquarian.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Simon enters, search your library for a legendary artifact card, reveal it, put it into your hand, then shuffle.\n2UUU: Transform Simon Petrikov. Activate only as a sorcery and only if Simon is equipped.",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "1d0c7998-0646-4ce1-a0b3-ffcd1c968d30",
-        "name": "Ice King, Erratic Wizard",
-        "mana_cost": "",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Ice%20King%20Erratic%20Wizard.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "As long as Ice King is equipped, he gets +3/+1 and has flying.\nWhenever you cast an instant or sorcery spell, deal 3 damage to target opponent. Then, tap target nonland permanent that player controls and put a stun counter on it.",
-        "power": "3",
-        "toughness": "2"
-    },
-    {
-        "id": "b4f5a642-d0c2-43ad-9104-0d4e1dc9bef9",
-        "name": "Huntress Wizard",
-        "mana_cost": "3GG",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Treefolk",
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Huntress%20Wizard.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Ninjutsu 2G\nWhen Huntress Wizard deals combat damage to a player, search your library for a land card, put it on the battlefield tapped, then shuffle.",
-        "power": "4",
-        "toughness": "2"
-    },
-    {
-        "id": "14f2a5fc-dfd3-4709-9266-d535df09cd26",
-        "name": "Grand Master Wizard",
-        "mana_cost": "3WU",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Grand%20Master%20Wizard.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Erica%20the%20Beguiler.png",
         "colors": [
             "W",
-            "U"
+            "U",
+            "B"
         ],
         "set": "YPE",
-        "oracle_text": "Wizards can only be blocked by Wizards.\nInstant and sorcery spells you cast cost {2} less.",
-        "power": "3",
-        "toughness": "6"
-    },
-    {
-        "id": "ede2b16d-fd99-49c3-a639-075036e866d7",
-        "name": "Abracadaniel, Amateur Wizard",
-        "mana_cost": "1WW",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Abracadaniel%20Amateur%20Wizard.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Abracadaniel dies, return him from the graveyard to the battlefield at the beginning of your next end step.",
-        "power": "0",
-        "toughness": "1"
-    },
-    {
-        "id": "2b16bd0c-0318-49d1-9fe3-ec0600dcb246",
-        "name": "Butterflyify",
-        "mana_cost": "1W",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Butterflyify.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Destroy target artifact or enchantment. Its controller creates a 1/1 Butterfly creature token with flying."
-    },
-    {
-        "id": "de5c7b8f-e305-45b2-b362-bcec77401db8",
-        "name": "Rock Wizard",
-        "mana_cost": "6",
-        "type": "Creature",
-        "subtypes": [
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Rock%20Wizard.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Trample\nDisguise {3} (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)",
+        "oracle_text": "Lifelink\n\nWhenever an Aura you control becomes attached to a nonland permanent an opponent controls with mana value less than or equal to that Auraâ€™s mana value, gain control of that permanent for as long as that Aura is attached to it.",
         "power": "4",
         "toughness": "4"
     },
     {
-        "id": "9975ec0a-0130-4975-b62d-471ef2af9e71",
-        "name": "Summon an Astral Beast",
-        "mana_cost": "1GG",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Summon%20an%20Astral%20Beast.png",
+        "id": "7894d705-05bb-4c9e-8a0b-805684fcc179",
+        "name": "Aspiring Fireman",
+        "mana_cost": "1RG",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Beast"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Aspiring%20Fireman.png",
         "colors": [
+            "R",
             "G"
         ],
         "set": "YPE",
-        "oracle_text": "Look at the top five cards of your library. You may reveal a creature card from among them and put it into your hand. Put the rest on the bottom of your library. Add GG to your mana pool."
-    },
-    {
-        "id": "603724fa-a340-4c30-91b2-a0dff9299ca6",
-        "name": "Wizard Sky Barrier",
-        "mana_cost": "3W",
-        "type": "Enchantment",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Wizard%20Sky%20Barrier.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Wizards have prowess.\nUnless they are destroyed, creatures canâ€™t leave the battlefield."
-    },
-    {
-        "id": "a2c4f143-1aa9-4ae6-864d-12a109074e09",
-        "name": "Lub Glub",
-        "mana_cost": "1BBB",
-        "type": "Creature",
-        "subtypes": [
-             "Elemental"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lub%20Glub.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Deathtouch\nDisguise 1B (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)",
-        "power": "1",
-        "toughness": "3"
-    },
-    {
-        "id": "ef566851-8e43-40e4-83f6-83c81ba5da3f",
-        "name": "Naked Wizard",
-        "mana_cost": "3W",
-        "type": "Creature",
-        "subtypes": [
-             "Wizard"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Naked%20Wizard.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Flash\nWhen Naked Wizard enters, target creature loses all abilities and has base power 0/1 until end of turn.",
+        "oracle_text": "Protection from red\nAt the beginning of your upkeep, put a flame counter on target creature.\nCreatures with flame counters on them are red.\nCreatures you control get +X/+X, where X is the number of flame counters on them.               ",
         "power": "3",
         "toughness": "3"
     },
     {
-        "id": "6d2cf53a-1e46-4e5c-a48e-04067aa543bd",
-        "name": "Cheetah Form",
-        "mana_cost": "1W",
-        "type": "Enchantment",
-        "subtypes": [
-             "Aura"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cheetah%20Form.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Enchant creature\nEnchanted creature gets +2/+2 and has haste and lifelink."
-    },
-    {
-        "id": "d725c741-277a-4fb3-b0bf-737ea23bdefe",
-        "name": "Fire Kingdom",
-        "mana_cost": "",
-        "type": "Legendary Land",
-        "subtypes": [
-             "Kingdom"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Fire%20Kingdom.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {R}.\n2RR: Fire Kingdom deals 2 damage to any target."
-    },
-    {
-        "id": "90159abf-8d4b-4b44-a07b-4c455907cc0b",
-        "name": "Flame Princess",
-        "mana_cost": "2RRR",
+        "id": "8a89b5c2-005d-4c6b-a7f8-b9bcb2367200",
+        "name": "Suspicious Schemer",
+        "mana_cost": "UUBBB",
         "type": "Legendary Creature",
         "subtypes": [
-             "Elemental",
-             "Noble"
+             "Human",
+             "Advisor"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Flame%20Princess.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Suspicious%20Schemer.png",
         "colors": [
-            "R"
+            "U",
+            "B"
         ],
         "set": "YPE",
-        "oracle_text": "Flame Princessâ€™s power and toughness are each equal to the number of red permanents on the battlefield.\nWhen Flame Princess attacks, put a flame counter on target permanent. That permanent becomes red.",
-        "power": "*",
-        "toughness": "*"
+        "oracle_text": "Whenever you commit a crime, Suspicious Schemer connives.\nWhenever another creature you control connives, each instant and sorcery in your hand has plot until end of turn. Its plot cost is equal to its mana cost reduced by {3}.",
+        "power": "2",
+        "toughness": "1"
     },
     {
-        "id": "75f9a170-2fb7-437e-97ff-ed5c364591ae",
-        "name": "Alpha Hug Wolf",
-        "mana_cost": "4GG",
+        "id": "86429cd7-c21d-4e2f-a824-117efbe08c4d",
+        "name": "Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur",
+        "mana_cost": "G",
         "type": "Creature",
         "subtypes": [
-             "Werewolf"
+             "Fungus"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Alpha%20Hug%20Wolf.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Sahur.png",
         "colors": [
             "G"
         ],
         "set": "YPE",
-        "oracle_text": "Trample\nAt the beginning of combat on your turn, Alpha Hug Wolf fights another target creature.\nWhen Hug Wolf deals damage to a creature, that creature becomes a 4/4 Werewolf with trample and loses all other abilities, then goad that creature for the rest of the game.",
+        "oracle_text": "When Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur is put into a graveyard from play, put a 1/1 green Saproling creature token named Boneca Ambalabu into play.",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "16ea1fdc-b6e5-4d4a-a0a1-bb4578858e0b",
+        "name": "Hunt Glavenus",
+        "mana_cost": "4RG",
+        "type": "Legendary Battle",
+        "subtypes": [
+             "Hunt"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Hunt%20Glavenus.png",
+        "colors": [
+            "R",
+            "G"
+        ],
+        "set": "YPE",
+        "oracle_text": "At the beginning of each playerâ€™s end step, if that player did not attack Hunt: Glavenous this turn, Hunt: Glavenous deals 6 damage to that player.\nWhen Hunt: Glavenous leaves the battlefield, each player that had a source they control deal       damage to it this turn creates 3 Treasure tokens."
+    },
+    {
+        "id": "2dd64cde-a0df-4e56-857d-994503e27632",
+        "name": "Glavenus",
+        "mana_cost": "",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Dinosaur",
+             "Warrior"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Glavenus.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "Trample",
         "power": "6",
         "toughness": "6"
     },
     {
-        "id": "6b5b0b25-c770-46a1-ac91-b011ad8644d2",
-        "name": "Hug Wolf",
-        "mana_cost": "2GG",
-        "type": "Creature",
+        "id": "d0b24048-969d-4323-b653-500466f9acd8",
+        "name": "Evan, Gluttonous Gulper",
+        "mana_cost": "2B",
+        "type": "Legendary Creature",
         "subtypes": [
-             "Werewolf"
+             "Human"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Hug%20Wolf.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Evan%20Gluttonous%20Gulper.png",
         "colors": [
-            "G"
+            "B"
         ],
         "set": "YPE",
-        "oracle_text": "Trample\nAt the beginning of combat on your turn, Hug Wolf fights another target creature.",
+        "oracle_text": "Whenever you sacrifice a Food, put two +1/+1 counters on Evan.",
+        "power": "1",
+        "toughness": "2"
+    },
+    {
+        "id": "b88a5ef4-0535-499c-a9c2-0cb7cec3318a",
+        "name": "Billions of Fans",
+        "mana_cost": "6",
+        "type": "Artifact",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Billions%20of%20Fans.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "Fading 5 (This permanent enters with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you canâ€™t, sacrifice it.)\nCumulative Upkeepâ€”Each opponent loses 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)"
+    },
+    {
+        "id": "1cfa70dd-ac9e-4206-83bd-cc09eeb792ef",
+        "name": "Lannen, No1 Infiniroom Fan",
+        "mana_cost": "1UBR",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Gamer"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lannen%20No1%20Infiniroom%20Fan.png",
+        "colors": [
+            "U",
+            "B",
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Whenever you sacrifice one or more Binguses for the first time each turn, roll a six-sided dice, then create that many treasure tokens.\nSacrifice five Binguses: Enter the Infiniroom.",
+        "power": "3",
+        "toughness": "3"
+    },
+    {
+        "id": "21000c43-cfcf-4c33-8621-9f89e399cc3e",
+        "name": "Jayden, Akroan Commander",
+        "mana_cost": "3WW",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Soldier"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jayden%20Akroan%20Commander.png",
+        "colors": [
+            "W"
+        ],
+        "set": "YPE",
+        "oracle_text": "Colorless creatures your opponents control canâ€™t block.\nOther Soldiers get +3/+3 and are goaded.",
         "power": "4",
         "toughness": "4"
     },
     {
-        "id": "deca629c-6b0a-4063-9faa-7e47c168ddd6",
-        "name": "Butterfly",
+        "id": "09b811c8-6347-41a0-9695-eb5f30c401c5",
+        "name": "Boneca Ambalabu",
         "mana_cost": "",
         "type": "Token Creature",
         "subtypes": [
-             "Butterfly"
+             "Saproling"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Butterfly.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Flying",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "bf438c25-fd25-4da8-954b-e7c7ea86a360",
-        "name": "Food Citizen",
-        "mana_cost": "",
-        "type": "Token Creature",
-        "subtypes": [
-             "Food",
-             "Citizen"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Food%20Citizen.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "be2ba732-cbbf-42c6-953c-143b155c32a5",
-        "name": "Zombie Food Citizen",
-        "mana_cost": "",
-        "type": "Token Creature",
-        "subtypes": [
-             "Zombie",
-             "Food",
-             "Citizen"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Zombie%20Food%20Citizen.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Boneca%20Ambalabu.png",
         "colors": [
             ""
         ],
@@ -754,48 +221,14 @@
     }
 ]
 [MainSlot]
-4 Mannish Man, Manly Minotaur
-4 Lobster Soul
-4 Meat Prepared Sous Vide
-4 Bird from the Window
-4 Tears for Salt
-4 Prismos Pickles
-4 The Perfect Sandwich
-4 Lemonhope
-4 Zombie Candy People
-4 The Enchiridion
-4 Soft People
-4 Why-wolves
-4 Donny, a Jerk
-4 Soft Village
-4 Cube Village
-4 The Beneathaverse
-4 Upturnoverdrive
-4 The Crystal Gem Apple
-4 Fourth Dimensional Sword
-4 Eat their Flesh
-4 Flesh Eating Skeletons
-4 Tricked by the River
-4 Lost a Music Battle
-4 River of Forgetfulness
-4 Worm College
-4 Theoretical Fightonomics
-4 Ancient Psychic Tandem War Elephant
-4 Marceline the Vampire Queen
-4 Prismo, the Wishmaster
-4 Simon Petrikov, Antiquarian
-4 Ice King, Erratic Wizard
-4 Huntress Wizard
-4 Grand Master Wizard
-4 Abracadaniel, Amateur Wizard
-4 Butterflyify
-4 Rock Wizard
-4 Summon an Astral Beast
-4 Wizard Sky Barrier
-4 Lub Glub
-4 Naked Wizard
-4 Cheetah Form
-4 Fire Kingdom
-4 Flame Princess
-4 Alpha Hug Wolf
-4 Hug Wolf
+4 Jared Hirt
+4 Erica, the Beguiler
+4 Aspiring Fireman
+4 Suspicious Schemer
+4 Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur
+4 Hunt Glavenus
+4 Glavenus
+4 Evan, Gluttonous Gulper
+4 Billions of Fans
+4 Lannen, No1 Infiniroom Fan
+4 Jayden, Akroan Commander
