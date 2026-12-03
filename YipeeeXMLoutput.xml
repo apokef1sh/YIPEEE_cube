@@ -98,6 +98,24 @@ When Gipsy Danger becomes crewed for the first time each turn, if two creatures 
 When Cherno Alpha becomes crewed for the first time each turn, if two creatures used to crew it, Cherno Alpha's base power and toughness becomes equal to the combined power and toughness of creatures used to crew it.</text>
         </card>
         <card>
+          <name>Jayden, Akroan Commander</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>3WW</manacost>
+            <cmc>5</cmc>
+            <type>Legendary Creature - Human Soldier</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jayden%20Akroan%20Commander.png">YPE</set>
+          <tablerow>2</tablerow>
+          <text>Colorless creatures your opponents control canÃ¢â‚¬â„¢t block.
+Other Soldiers get +3/+3 and are goaded.</text>
+        </card>
+        <card>
           <name>Hunt Rathalos</name>
           <prop>
             <layout>normal</layout>

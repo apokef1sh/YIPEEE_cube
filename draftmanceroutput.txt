@@ -8,7 +8,7 @@
 [
 
     {
-        "id": "bbb763df-f93d-44b3-b702-be62079cc595",
+        "id": "e34f9bca-fc99-4013-af6b-cd3af2284439",
         "name": "Jared Hirt",
         "mana_cost": "WUBRG",
         "type": "Legendary Planeswalker",
@@ -27,7 +27,7 @@
         "oracle_text": "+1: Create a 3/3 Kavu creature token with trample thatâ€™s all colors.-3: -6: "
     },
     {
-        "id": "bb7646a5-cb74-43c0-bb2c-2496c5db2b8e",
+        "id": "499c9126-2474-433b-8e30-91c44751fe0b",
         "name": "Erica, the Beguiler",
         "mana_cost": "1WUB",
         "type": "Legendary Creature",
@@ -47,7 +47,7 @@
         "toughness": "4"
     },
     {
-        "id": "7894d705-05bb-4c9e-8a0b-805684fcc179",
+        "id": "7f6ecc11-5abc-498e-8000-81392c6c0533",
         "name": "Aspiring Fireman",
         "mana_cost": "1RG",
         "type": "Legendary Creature",
@@ -66,7 +66,7 @@
         "toughness": "3"
     },
     {
-        "id": "8a89b5c2-005d-4c6b-a7f8-b9bcb2367200",
+        "id": "d2131a2e-c4d0-4f16-8d18-496281b366fc",
         "name": "Suspicious Schemer",
         "mana_cost": "UUBBB",
         "type": "Legendary Creature",
@@ -85,7 +85,7 @@
         "toughness": "1"
     },
     {
-        "id": "86429cd7-c21d-4e2f-a824-117efbe08c4d",
+        "id": "d8ddfae2-5fd4-4b4e-bbb9-133e3110a9b2",
         "name": "Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur",
         "mana_cost": "G",
         "type": "Creature",
@@ -102,7 +102,7 @@
         "toughness": "1"
     },
     {
-        "id": "16ea1fdc-b6e5-4d4a-a0a1-bb4578858e0b",
+        "id": "ccd58cf3-8701-429f-9fba-10273113baff",
         "name": "Hunt Glavenus",
         "mana_cost": "4RG",
         "type": "Legendary Battle",
@@ -118,7 +118,7 @@
         "oracle_text": "At the beginning of each playerâ€™s end step, if that player did not attack Hunt: Glavenous this turn, Hunt: Glavenous deals 6 damage to that player.\nWhen Hunt: Glavenous leaves the battlefield, each player that had a source they control deal       damage to it this turn creates 3 Treasure tokens."
     },
     {
-        "id": "2dd64cde-a0df-4e56-857d-994503e27632",
+        "id": "2037f3ac-07f5-4938-aa8e-80f411b2c175",
         "name": "Glavenus",
         "mana_cost": "",
         "type": "Legendary Creature",
@@ -136,7 +136,7 @@
         "toughness": "6"
     },
     {
-        "id": "d0b24048-969d-4323-b653-500466f9acd8",
+        "id": "6fae8bab-f480-4425-90d3-d6f21b2594fe",
         "name": "Evan, Gluttonous Gulper",
         "mana_cost": "2B",
         "type": "Legendary Creature",
@@ -153,7 +153,7 @@
         "toughness": "2"
     },
     {
-        "id": "b88a5ef4-0535-499c-a9c2-0cb7cec3318a",
+        "id": "5ef2ea13-ab55-4e0e-958b-d5cef59138c7",
         "name": "Billions of Fans",
         "mana_cost": "6",
         "type": "Artifact",
@@ -165,7 +165,7 @@
         "oracle_text": "Fading 5 (This permanent enters with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you canâ€™t, sacrifice it.)\nCumulative Upkeepâ€”Each opponent loses 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)"
     },
     {
-        "id": "1cfa70dd-ac9e-4206-83bd-cc09eeb792ef",
+        "id": "f5a01e21-27a9-4332-a347-37e052902fdc",
         "name": "Lannen, No1 Infiniroom Fan",
         "mana_cost": "1UBR",
         "type": "Legendary Creature",
@@ -185,7 +185,7 @@
         "toughness": "3"
     },
     {
-        "id": "21000c43-cfcf-4c33-8621-9f89e399cc3e",
+        "id": "ddc46be7-d83d-4333-99ef-a459aa09d5b8",
         "name": "Jayden, Akroan Commander",
         "mana_cost": "3WW",
         "type": "Legendary Creature",
@@ -203,7 +203,27 @@
         "toughness": "4"
     },
     {
-        "id": "09b811c8-6347-41a0-9695-eb5f30c401c5",
+        "id": "7dbdf023-8a0a-43b2-89ec-e9a7185e9405",
+        "name": "Levi, Stock Broker",
+        "mana_cost": "1RWB",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Advisor"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Levi%20Stock%20Broker.png",
+        "colors": [
+            "R",
+            "W",
+            "B"
+        ],
+        "set": "YPE",
+        "oracle_text": "Sacrifice a Treasure: Put two +1/+1 counters on Levi. Any player may activate this ability once each turn.\n{4}, Remove a +1/+1 counter from Levi: Leviâ€™s controller reveals the top card of their library. If itâ€™s a permanent, they put it onto the battlefield, then you gain control of it and create two tapped Treasure tokens. Any player may activate this ability.",
+        "power": "2",
+        "toughness": "3"
+    },
+    {
+        "id": "44496b55-a944-4029-a685-8d86d132e7fa",
         "name": "Boneca Ambalabu",
         "mana_cost": "",
         "type": "Token Creature",
@@ -232,3 +252,4 @@
 4 Billions of Fans
 4 Lannen, No1 Infiniroom Fan
 4 Jayden, Akroan Commander
+4 Levi, Stock Broker

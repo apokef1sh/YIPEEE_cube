@@ -110,6 +110,26 @@
         "toughness": "4"
     },
     {
+        "id": "7dbdf023-8a0a-43b2-89ec-e9a7185e9405",
+        "name": "Levi, Stock Broker",
+        "mana_cost": "1RWB",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Human",
+             "Advisor"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Levi%20Stock%20Broker.png",
+        "colors": [
+            "R",
+            "W",
+            "B"
+        ],
+        "set": "YPE",
+        "oracle_text": "Sacrifice a Treasure: Put two +1/+1 counters on Levi. Any player may activate this ability once each turn.\n{4}, Remove a +1/+1 counter from Levi: Leviâ€™s controller reveals the top card of their library. If itâ€™s a permanent, they put it onto the battlefield, then you gain control of it and create two tapped Treasure tokens. Any player may activate this ability.",
+        "power": "2",
+        "toughness": "3"
+    },
+    {
         "id": "c600bfcd-1c98-497e-95e2-54e6e26b758e",
         "name": "Hunt Rathalos",
         "mana_cost": "{2}{R}{R}",

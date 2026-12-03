@@ -172,6 +172,21 @@ Sacrifice five Binguses: Enter the Infiniroom.</text>
       <text>Colorless creatures your opponents control can’t block.
 Other Soldiers get +3/+3 and are goaded.</text>
     </card>
+    <card>
+      <name>Levi, Stock Broker</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WBR</colors>
+        <manacost>1RWB</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Advisor </type>
+        <maintype>Creature</maintype>
+        <pt>2/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Sacrifice a Treasure: Put two +1/+1 counters on Levi. Any player may activate this ability once each turn.
+{4}, Remove a +1/+1 counter from Levi: Levi’s controller reveals the top card of their library. If it’s a permanent, they put it onto the battlefield, then you gain control of it and create two tapped Treasure tokens. Any player may activate this ability.</text>
+    </card>
 
     <!-->Tokens</-->
 
