@@ -94,7 +94,7 @@
     {
         "id": "21000c43-cfcf-4c33-8621-9f89e399cc3e",
         "name": "Jayden, Akroan Commander",
-        "mana_cost": "3WW",
+        "mana_cost": "3RW",
         "type": "Legendary Creature",
         "subtypes": [
              "Human",
@@ -102,7 +102,8 @@
         ],
         "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jayden%20Akroan%20Commander.png",
         "colors": [
-            "W"
+            "W",
+            "R"
         ],
         "set": "YPE",
         "oracle_text": "Colorless creatures your opponents control canâ€™t block.\nOther Soldiers get +3/+3 and are goaded.",

@@ -8,229 +8,563 @@
 [
 
     {
-        "id": "e34f9bca-fc99-4013-af6b-cd3af2284439",
-        "name": "Jared Hirt",
-        "mana_cost": "WUBRG",
-        "type": "Legendary Planeswalker",
-        "subtypes": [
-             "Jared"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jared%20Hirt.png",
+        "id": "d2f4ab8d-1619-4070-bd7e-08a50ae50a89",
+        "name": "Ominous Portal",
+        "mana_cost": "1R",
+        "type": "Sorcery",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Ominous%20Portal.png",
         "colors": [
-            "W",
-            "U",
-            "B",
-            "R",
-            "G"
+            "R"
         ],
         "set": "YPE",
-        "oracle_text": "+1: Create a 3/3 Kavu creature token with trample thatâ€™s all colors.-3: -6: "
+        "oracle_text": "Enter the Infiniroom. (Reveal cards from the top of your library until you reveal a Room card. Put that card on the battlefield and the rest on the bottom of your library in a random order. When a door of that room is unlocked, create a 1/1 red Bingus creature token.)"
     },
     {
-        "id": "499c9126-2474-433b-8e30-91c44751fe0b",
-        "name": "Erica, the Beguiler",
-        "mana_cost": "1WUB",
-        "type": "Legendary Creature",
+        "id": "766f168b-07f9-4dcc-854f-030448924fb8",
+        "name": "Key Killer",
+        "mana_cost": "4R",
+        "type": "Creature",
         "subtypes": [
+             "Bingus",
              "Human",
-             "Warlock"
+             "Rogue"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Erica%20the%20Beguiler.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Key%20Killer.png",
         "colors": [
-            "W",
-            "U",
-            "B"
+            "R"
         ],
         "set": "YPE",
-        "oracle_text": "Lifelink\n\nWhenever an Aura you control becomes attached to a nonland permanent an opponent controls with mana value less than or equal to that Auraâ€™s mana value, gain control of that permanent for as long as that Aura is attached to it.",
+        "oracle_text": "When this creature deals combat damage to a player, create a treasure token.\nDash 1RR (You may cast this spell for its dash cost. If you do, it gains haste, and itâ€™s returned from the battlefield to its ownerâ€™s hand at the beginning of the next end step.)",
         "power": "4",
-        "toughness": "4"
-    },
-    {
-        "id": "7f6ecc11-5abc-498e-8000-81392c6c0533",
-        "name": "Aspiring Fireman",
-        "mana_cost": "1RG",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Beast"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Aspiring%20Fireman.png",
-        "colors": [
-            "R",
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Protection from red\nAt the beginning of your upkeep, put a flame counter on target creature.\nCreatures with flame counters on them are red.\nCreatures you control get +X/+X, where X is the number of flame counters on them.               ",
-        "power": "3",
         "toughness": "3"
     },
     {
-        "id": "d2131a2e-c4d0-4f16-8d18-496281b366fc",
-        "name": "Suspicious Schemer",
-        "mana_cost": "UUBBB",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Advisor"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Suspicious%20Schemer.png",
-        "colors": [
-            "U",
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever you commit a crime, Suspicious Schemer connives.\nWhenever another creature you control connives, each instant and sorcery in your hand has plot until end of turn. Its plot cost is equal to its mana cost reduced by {3}.",
-        "power": "2",
-        "toughness": "1"
-    },
-    {
-        "id": "d8ddfae2-5fd4-4b4e-bbb9-133e3110a9b2",
-        "name": "Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur",
-        "mana_cost": "G",
+        "id": "f9b69e9a-a0cc-49c0-8d04-c4626f476417",
+        "name": "An Intruder",
+        "mana_cost": "3BB",
         "type": "Creature",
         "subtypes": [
-             "Fungus"
+             "Nightmare"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Tung%20Sahur.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur is put into a graveyard from play, put a 1/1 green Saproling creature token named Boneca Ambalabu into play.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "ccd58cf3-8701-429f-9fba-10273113baff",
-        "name": "Hunt Glavenus",
-        "mana_cost": "4RG",
-        "type": "Legendary Battle",
-        "subtypes": [
-             "Hunt"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Hunt%20Glavenus.png",
-        "colors": [
-            "R",
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "At the beginning of each playerâ€™s end step, if that player did not attack Hunt: Glavenous this turn, Hunt: Glavenous deals 6 damage to that player.\nWhen Hunt: Glavenous leaves the battlefield, each player that had a source they control deal       damage to it this turn creates 3 Treasure tokens."
-    },
-    {
-        "id": "2037f3ac-07f5-4938-aa8e-80f411b2c175",
-        "name": "Glavenus",
-        "mana_cost": "",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Dinosaur",
-             "Warrior"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Glavenus.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Trample",
-        "power": "6",
-        "toughness": "6"
-    },
-    {
-        "id": "6fae8bab-f480-4425-90d3-d6f21b2594fe",
-        "name": "Evan, Gluttonous Gulper",
-        "mana_cost": "2B",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Evan%20Gluttonous%20Gulper.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/An%20Intruder.png",
         "colors": [
             "B"
         ],
         "set": "YPE",
-        "oracle_text": "Whenever you sacrifice a Food, put two +1/+1 counters on Evan.",
-        "power": "1",
-        "toughness": "2"
+        "oracle_text": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nWhen you reveal this card, you may put it onto the battlefield.",
+        "power": "3",
+        "toughness": "4"
     },
     {
-        "id": "5ef2ea13-ab55-4e0e-958b-d5cef59138c7",
-        "name": "Billions of Fans",
-        "mana_cost": "6",
-        "type": "Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Billions%20of%20Fans.png",
+        "id": "cdbfec44-9f17-480c-bcaf-9da4882f258a",
+        "name": "Speeder Troupe",
+        "mana_cost": "2R",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Speeder%20Troupe.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "When Speeder Troupe enters, create two 1/1 Bingus creature tokens. Binguses you control gain haste until end of turn.",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "4f9f14fc-9a1b-41de-8aaa-832780fe9f2e",
+        "name": "Bingus Chest",
+        "mana_cost": "3R",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Bingus%20Chest.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "At the beginning of each upkeep, roll a six-sided dice.\nWhenever you roll a 5 or higher, create a 1/1 Bingus creature token.",
+        "power": "0",
+        "toughness": "3"
+    },
+    {
+        "id": "01f29df2-bd47-4cf1-8936-6c424a44e897",
+        "name": "Spawner Room",
+        "mana_cost": "1R // 3R",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Spawner%20Room.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "When you unlock this door, roll three six-sided dice.\nWhenever you roll a 5 or higher, create a 1/1 Bingus creature token.\n--- \nWhen you unlock this door, this room deals 4 damage divided as you choose among any number of targets."
+    },
+    {
+        "id": "8ed3872b-c377-4b62-93b2-d8042758aa61",
+        "name": "Bingus Shop",
+        "mana_cost": "5 // 3",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Bingus%20Shop.png",
         "colors": [
             ""
         ],
         "set": "YPE",
-        "oracle_text": "Fading 5 (This permanent enters with five fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you canâ€™t, sacrifice it.)\nCumulative Upkeepâ€”Each opponent loses 1 life. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)"
+        "layout": "split",
+        "oracle_text": "At the beginning of your upkeep, reveal the top card of your library. You may pay {1}. If you do, put it into your hand. Otherwise, put it on the bottom of your library.\n--- \nWhen you unlock this door, draw 2 cards."
     },
     {
-        "id": "f5a01e21-27a9-4332-a347-37e052902fdc",
-        "name": "Lannen, No1 Infiniroom Fan",
-        "mana_cost": "1UBR",
+        "id": "6f60b7a2-1836-4793-831d-738df7ccf587",
+        "name": "Crack in the Chamber",
+        "mana_cost": "1RR",
+        "type": "Instant",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Crack%20in%20the%20Chamber.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Choose one â€”\nâ€¢ Run â€” Enter the Infiniroom.\nâ€¢ Smash â€” At the beginning of your next upkeep, create a 4/4 black Bingus creature token named Eakeur with trample.\nEntwine {3} (Choose both if you pay the entwine cost.)"
+    },
+    {
+        "id": "1c9620f4-21be-46e4-81e7-b1469b25c877",
+        "name": "Geoff, Conqueror of Rooms",
+        "mana_cost": "1B/R",
         "type": "Legendary Creature",
         "subtypes": [
-             "Human",
-             "Gamer"
+             "Bingus"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Lannen%20No1%20Infiniroom%20Fan.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Geoff%20Conqueror%20of%20Rooms.png",
         "colors": [
-            "U",
             "B",
             "R"
         ],
         "set": "YPE",
-        "oracle_text": "Whenever you sacrifice one or more Binguses for the first time each turn, roll a six-sided dice, then create that many treasure tokens.\nSacrifice five Binguses: Enter the Infiniroom.",
+        "oracle_text": "Whenever a Room enters under your control, Geoff explores.\nWhenever you fully unlock a Room, if Geoff attacked this turn, you may sacrifice that Room. If you do, enter the Infiniroom.",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "e962292e-1e8a-4e0e-9f10-f4b66c76335c",
+        "name": "Steven, the First Guardian",
+        "mana_cost": "4B",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Homunculus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Steven%20the%20First%20Guardian.png",
+        "colors": [
+            "B"
+        ],
+        "set": "YPE",
+        "oracle_text": "Vigilance, deathtouch\nWhen Steven dies, enter the Infiniroom. (Reveal cards from the top of your library until you reveal a Room card. Put that card on the battlefield and the rest on the bottom of your library in a random order. When a door of that room is unlocked, create a 1/1 red Bingus creature token.)",
+        "power": "3",
+        "toughness": "5"
+    },
+    {
+        "id": "8578ff2a-5db6-4ea8-a7f7-a4460309c26d",
+        "name": "Chamber Room",
+        "mana_cost": "1BR // 5BB",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Chamber%20Room.png",
+        "colors": [
+            "B",
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "When you unlock this door, create a 4/4 black Bingus creature token named Eakeur with trample.\n--- \nBinguses you control get +1/+1 and have infect."
+    },
+    {
+        "id": "492b3848-1d30-4511-937b-cb96969a3282",
+        "name": "Ghastly Crypt",
+        "mana_cost": "2BB // 1R",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Ghastly%20Crypt.png",
+        "colors": [
+            "B",
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "When you unlock this door, target creature in your graveyard gains Fading 1. Put it onto the battlefield.\n--- \nWhen you unlock this door, deal 1 damage to each creature your opponents control."
+    },
+    {
+        "id": "4ff1d48b-ca08-4d28-a6b6-356342745200",
+        "name": "Chonk",
+        "mana_cost": "4G",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Chonk.png",
+        "colors": [
+            "G"
+        ],
+        "set": "YPE",
+        "oracle_text": "When this creature dies, create two Treasure tokens.",
+        "power": "6",
+        "toughness": "6"
+    },
+    {
+        "id": "6c7bd312-47dc-4df0-b9fb-60a15a9bcab5",
+        "name": "Gwendolyn",
+        "mana_cost": "4B/GB/G",
+        "type": "Creature",
+        "subtypes": [
+             "Cat"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Gwendolyn.png",
+        "colors": [
+            "B",
+            "G"
+        ],
+        "set": "YPE",
+        "oracle_text": "When Gwendolyn enters, destroy target artifact or enchantment.\nWhen Gwendolyn dies, create a 6/3 Cat Horror creature token with flying and a 0/3 Cat Zombie creature token with defender.",
+        "power": "6",
+        "toughness": "6"
+    },
+    {
+        "id": "cc3cfb70-ff49-4632-a7f8-4887c84c693b",
+        "name": "Well Timed Dodge",
+        "mana_cost": "1U",
+        "type": "Instant",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Well%20Timed%20Dodge.png",
+        "colors": [
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "Counter target spell or ability that targets a permanent you control. Draw a card."
+    },
+    {
+        "id": "ecd08f7a-00ca-48ca-ad3b-ae81dda76a0d",
+        "name": "Laser Blasted",
+        "mana_cost": "2R",
+        "type": "Instant",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Laser%20Blasted.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Choose one â€”\nâ€¢ Deal 6 damage to target creature.\nâ€¢ Destroy target artifact or enchantment."
+    },
+    {
+        "id": "7ec12b3a-7846-4cec-85f0-0c689dd49bee",
+        "name": "Shopkeep",
+        "mana_cost": "1U",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus",
+             "Nomad"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Shopkeep.png",
+        "colors": [
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "Defender\n{T}: Draw a card, then discard a card.",
+        "power": "0",
+        "toughness": "2"
+    },
+    {
+        "id": "ed3f29dd-e1c6-470b-838d-54141349ecea",
+        "name": "Dagabey, Burning the Tiles",
+        "mana_cost": "5RR",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Homunculus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Dagabey%20Burning%20the%20Tiles.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Haste\nWhen Dagabey attacks, you may sacrifice a Room. If you do, untap all attacking creatures. After this phase, there is an additional combat phase.\nWhen Dagabey dies, enter the Infiniroom.",
+        "power": "7",
+        "toughness": "4"
+    },
+    {
+        "id": "54981f64-b7c7-40da-ae8a-788361eb8875",
+        "name": "The Oculord, All-Seeing",
+        "mana_cost": "6UU",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Homunculus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/The%20Oculord%20All-Seeing.png",
+        "colors": [
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "Flying, hexproof\nYour opponents play with their hands revealed.\nOn your turn, you may cast spells from your opponentâ€™s hands without paying their mana costs.",
+        "power": "8",
+        "toughness": "8"
+    },
+    {
+        "id": "0c5680a3-3f94-46ba-a7b0-53b1eb6d0b67",
+        "name": "Amogamation",
+        "mana_cost": "4B/RB/GU/B",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus",
+             "Horror"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Amogamation.png",
+        "colors": [
+            "B",
+            "R",
+            "G",
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "Devour 3\nWhen this creature attacks, create X 1/1 red Bingus creature tokens, where X is half the number of counters on The Amogamation, rounded down. ",
+        "power": "0",
+        "toughness": "0"
+    },
+    {
+        "id": "d1d8556b-81a3-4a75-b0f7-3b6ba0c50fb7",
+        "name": "Beelzebird",
+        "mana_cost": "5U",
+        "type": "Creature",
+        "subtypes": [
+             "Bird",
+             "Horror"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Beelzebird.png",
+        "colors": [
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "{T}: Deal 2 damage to target creature.\nWhen Beelzebird deals damage to a creature, tap that creature and put 2 stun counters on it.",
+        "power": "3",
+        "toughness": "4"
+    },
+    {
+        "id": "023cffeb-14c8-479c-bfc0-c0a67fa02754",
+        "name": "Stevens Chamber",
+        "mana_cost": "1B // 2U/R",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Stevens%20Chamber.png",
+        "colors": [
+            "B",
+            "U",
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "When you unlock this door, search your library for a Homunculus card, reveal it, and put it into your hand.\n--- \nWhen you unlock this door, enter the Infiniroom.\n{6}: Enter the Infiniroom."
+    },
+    {
+        "id": "dab3b1e7-63c6-4930-a073-0d2b884a67dd",
+        "name": "I Really Really Really Really Really Want Billy",
+        "mana_cost": "R",
+        "type": "Instant",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/I%20Really%20Really%20Really%20Really%20Really%20Want%20Billy.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Spree (Choose one or more additional costs.)\n+ Get Billy â€” {1} â€” Search your library for a card named Billy, Monster Kin, reveal it, and put it into your hand.\n+ Thatâ€™s not Billy... â€” 2R â€” Create a 4/4 black Bingus creature token named Eakeur with trample.\n+ Whereâ€™s Billy? â€” {2} â€” Enter the Infiniroom."
+    },
+    {
+        "id": "6e537642-c4c1-435d-b56b-228e51bf0d88",
+        "name": "Billy, Monster Kin",
+        "mana_cost": "4R/G",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Billy%20Monster%20Kin.png",
+        "colors": [
+            "R",
+            "G"
+        ],
+        "set": "YPE",
+        "oracle_text": "Eerie â€” Whenever an enchantment you control enters and whenever you fully unlock a Room, put a +1/+1 counter on each creature you control.",
         "power": "3",
         "toughness": "3"
     },
     {
-        "id": "ddc46be7-d83d-4333-99ef-a459aa09d5b8",
-        "name": "Jayden, Akroan Commander",
-        "mana_cost": "3WW",
+        "id": "4314266a-d438-4e71-942b-fcf3ad936ea8",
+        "name": "Nekobingus, Untouchable",
+        "mana_cost": "R/WR/W",
         "type": "Legendary Creature",
         "subtypes": [
-             "Human",
-             "Soldier"
+             "Cat",
+             "Bingus"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Jayden%20Akroan%20Commander.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Nekobingus%20Untouchable.png",
         "colors": [
+            "R",
             "W"
         ],
         "set": "YPE",
-        "oracle_text": "Colorless creatures your opponents control canâ€™t block.\nOther Soldiers get +3/+3 and are goaded.",
-        "power": "4",
-        "toughness": "4"
+        "oracle_text": "First strike, hexproof",
+        "power": "2",
+        "toughness": "1"
     },
     {
-        "id": "7dbdf023-8a0a-43b2-89ec-e9a7185e9405",
-        "name": "Levi, Stock Broker",
-        "mana_cost": "1RWB",
+        "id": "4b37d1ae-740c-4243-b8ba-e51fd2e0b10f",
+        "name": "Keynor, Collector of Keys",
+        "mana_cost": "1W/BW/B",
         "type": "Legendary Creature",
         "subtypes": [
-             "Human",
-             "Advisor"
+             "Bingus"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Levi%20Stock%20Broker.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Keynor%20Collector%20of%20Keys.png",
         "colors": [
-            "R",
             "W",
             "B"
         ],
         "set": "YPE",
-        "oracle_text": "Sacrifice a Treasure: Put two +1/+1 counters on Levi. Any player may activate this ability once each turn.\n{4}, Remove a +1/+1 counter from Levi: Leviâ€™s controller reveals the top card of their library. If itâ€™s a permanent, they put it onto the battlefield, then you gain control of it and create two tapped Treasure tokens. Any player may activate this ability.",
-        "power": "2",
+        "oracle_text": "Eerie â€” Whenever an enchantment you control enters and whenever you fully unlock a room, create a Treasure token. (Itâ€™s an artifact with â€œ{T}, Sacrifice this artifact: Add one mana of any color.â€)",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "3144e51d-38b5-4584-a17a-f9c769a92ea1",
+        "name": "Wacky Wizard",
+        "mana_cost": "1UU",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus",
+             "Wizard"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Wacky%20Wizard.png",
+        "colors": [
+            "U"
+        ],
+        "set": "YPE",
+        "oracle_text": "Forcefield â€” {T}: Regenerate target creature other than Wacky Wizard. (The next time this creature would be destroyed this turn, it isnâ€™t. Instead tap it, remove all damage from it, and remove it from combat.)",
+        "power": "1",
         "toughness": "3"
     },
     {
-        "id": "44496b55-a944-4029-a685-8d86d132e7fa",
-        "name": "Boneca Ambalabu",
+        "id": "ad87568c-720f-429b-8b47-55528eb8fc7a",
+        "name": "Bonus Room",
+        "mana_cost": "3RR // 2R",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Bonus%20Room.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "When you unlock this door, create five 1/1 Bingus creature tokens.\n--- \nWhen you unlock this door, creatures you control get +2/+0 and gain haste until end of turn."
+    },
+    {
+        "id": "d7a213e8-20de-45f2-92f2-292f4dade7fd",
+        "name": "Tentacle Room",
+        "mana_cost": "2B // 3B/RB/R",
+        "type": "Enchantment",
+        "subtypes": [
+             "Room"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Tentacle%20Room.png",
+        "colors": [
+            "B",
+            "R"
+        ],
+        "set": "YPE",
+        "layout": "split",
+        "oracle_text": "Whenever one or more creatures enter the battlefield for the first time each turn, put a -1/-1 counter on each of those creatures, then draw a card.\n--- \nIf a Room would create one or more Bingus tokens under your control, create that many 4/4 black Bingus creature tokens named Eakeur with trample instead."
+    },
+    {
+        "id": "aa43b9e6-6846-4b6d-83ec-554434f0faac",
+        "name": "Josh, Cult Leader",
+        "mana_cost": "BBBBB",
+        "type": "Legendary Creature",
+        "subtypes": [
+             "Nightmare"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Josh%20Cult%20Leader.png",
+        "colors": [
+            "B"
+        ],
+        "set": "YPE",
+        "oracle_text": "Flying\nWhen Josh attacks, shuffle your graveyard into your library, then reveal the top ten cards of your library. Each opponent loses X life and you gain X life, where X is the greatest mana value among cards revealed this way.        ",
+        "power": "6",
+        "toughness": "6"
+    },
+    {
+        "id": "073301d0-65e9-4ba2-80da-0177d8c7e5f8",
+        "name": "Venting Bingus",
+        "mana_cost": "2R",
+        "type": "Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Venting%20Bingus.png",
+        "colors": [
+            "R"
+        ],
+        "set": "YPE",
+        "oracle_text": "Haste\nWhen you reveal this card, you may put it onto the battlefield.\nWhen Venting Bingus dies, shuffle it into your library.",
+        "power": "2",
+        "toughness": "2"
+    },
+    {
+        "id": "7b53fb20-2a47-470e-b26b-9188ded71d64",
+        "name": "Amorphous Ooze",
+        "mana_cost": "3GG",
+        "type": "Creature",
+        "subtypes": [
+             "Ooze"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Amorphous%20Ooze.png",
+        "colors": [
+            "G"
+        ],
+        "set": "YPE",
+        "oracle_text": "Trample, Vigilance\nAmorphous Ooze has base power and toughness equal to the number of creatures you control.",
+        "power": "*",
+        "toughness": "*"
+    },
+    {
+        "id": "37b567ae-6826-45f6-bfc8-ba68eb86dda8",
+        "name": "Ambush of Ghosts",
+        "mana_cost": "1BB",
+        "type": "Creature",
+        "subtypes": [
+             "Spirit"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Ambush%20of%20Ghosts.png",
+        "colors": [
+            "B"
+        ],
+        "set": "YPE",
+        "oracle_text": "Flying, deathtouch\nWhen you reveal this card, each opponent loses 2 life. You gain life equal to the life lost this way.",
+        "power": "1",
+        "toughness": "1"
+    },
+    {
+        "id": "9d9728ea-1c32-4d0d-ae50-3718c5a7a191",
+        "name": "Bingus",
         "mana_cost": "",
         "type": "Token Creature",
         "subtypes": [
-             "Saproling"
+             "Bingus"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Boneca%20Ambalabu.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Bingus.png",
         "colors": [
             ""
         ],
@@ -238,18 +572,92 @@
         "oracle_text": "",
         "power": "1",
         "toughness": "1"
+    },
+    {
+        "id": "65310c4b-66a1-4376-951f-dac9d599efab",
+        "name": "Eakeur",
+        "mana_cost": "",
+        "type": "Token Creature",
+        "subtypes": [
+             "Bingus"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Eakeur.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "Trample",
+        "power": "4",
+        "toughness": "4"
+    },
+    {
+        "id": "6bef28e9-8039-479e-9d81-bf816e8f324c",
+        "name": "Cat Horror",
+        "mana_cost": "",
+        "type": "Token Creature",
+        "subtypes": [
+             "Cat",
+             "Horror"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cat%20Horror.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "Flying",
+        "power": "6",
+        "toughness": "3"
+    },
+    {
+        "id": "cb1ad240-7ef1-4f63-bc4a-f4748fdee7a6",
+        "name": "Cat Zombie",
+        "mana_cost": "",
+        "type": "Token Creature",
+        "subtypes": [
+             "Cat",
+             "Zombie"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/Cat%20Zombie.png",
+        "colors": [
+            ""
+        ],
+        "set": "YPE",
+        "oracle_text": "Defender",
+        "power": "0",
+        "toughness": "3"
     }
 ]
 [MainSlot]
-4 Jared Hirt
-4 Erica, the Beguiler
-4 Aspiring Fireman
-4 Suspicious Schemer
-4 Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur
-4 Hunt Glavenus
-4 Glavenus
-4 Evan, Gluttonous Gulper
-4 Billions of Fans
-4 Lannen, No1 Infiniroom Fan
-4 Jayden, Akroan Commander
-4 Levi, Stock Broker
+4 Ominous Portal
+4 Key Killer
+4 An Intruder
+4 Speeder Troupe
+4 Bingus Chest
+4 Spawner Room
+4 Bingus Shop
+4 Crack in the Chamber
+4 Geoff, Conqueror of Rooms
+4 Steven, the First Guardian
+4 Chamber Room
+4 Ghastly Crypt
+4 Chonk
+4 Gwendolyn
+4 Well Timed Dodge
+4 Laser Blasted
+4 Shopkeep
+4 Dagabey, Burning the Tiles
+4 The Oculord, All-Seeing
+4 Amogamation
+4 Beelzebird
+4 Stevens Chamber
+4 I Really Really Really Really Really Want Billy
+4 Billy, Monster Kin
+4 Nekobingus, Untouchable
+4 Keynor, Collector of Keys
+4 Wacky Wizard
+4 Bonus Room
+4 Tentacle Room
+4 Josh, Cult Leader
+4 Venting Bingus
+4 Amorphous Ooze
+4 Ambush of Ghosts
