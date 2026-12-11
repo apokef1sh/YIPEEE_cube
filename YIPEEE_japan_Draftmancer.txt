@@ -147,14 +147,14 @@
     },
     {
         "id": "53d5de22-0949-4af1-ab69-81df193eddc1",
-        "name": "Betelgeuse RomanÃ©e-Conti",
+        "name": "Betelgeuse Romanée-Conti",
         "mana_cost": "2BBB",
         "type": "Legendary Creature",
         "subtypes": [
              "Human",
              "Cultist"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Betelgeuse%20RomanÃ©e-Conti.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Betelgeuse%20Romanée-Conti.png",
         "colors": [
             "B"
         ],
@@ -296,14 +296,14 @@
     },
     {
         "id": "97c95c02-909a-4070-90f1-2d503fa51a15",
-        "name": "Sirius RomanÃ©e-Conti",
+        "name": "Sirius Romanée-Conti",
         "mana_cost": "2UB",
         "type": "Legendary Creature",
         "subtypes": [
              "Elf",
              "Cultist"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sirius%20RomanÃ©e-Conti.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sirius%20Romanée-Conti.png",
         "colors": [
             "U",
             "B"
@@ -494,7 +494,7 @@
              "Human",
              "Sorcerer"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20L%20Mathers.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20L.%20Mathers.png",
         "colors": [
             "U",
             "B",
@@ -1566,7 +1566,7 @@
              "Human",
              "Rogue"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chrollo%20Lucilfer%20No%200.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chrollo%20Lucilfer%20No.%200.png",
         "colors": [
             "W",
             "U",
@@ -1656,7 +1656,7 @@
 4 Reinhardt, Sword Saint
 4 Subaru Natsuki
 4 Permafrost of Elior Forest
-4 Betelgeuse RomanÃ©e-Conti
+4 Betelgeuse Romanée-Conti
 4 Finger
 4 Lesser Spirits
 4 Emilia, Spirit User
@@ -1665,7 +1665,7 @@
 4 Unseen Hands
 4 Rem
 4 Ram
-4 Sirius RomanÃ©e-Conti
+4 Sirius Romanée-Conti
 4 Capella Emerada Lugunica
 4 Otto Suwen
 4 Frederica Baumann
