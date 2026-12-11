@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_carddatabase version="4">
+  <sets>
+    <set>
+      <name></name>
+      <longname></longname>
+      <settype>YPE</settype>
+    </set>
+  </sets>
+  <cards>
+
+    <card>
+      <name>Gon Freecss</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>2G</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Reach
+Whenever Gon attacks, you get an experience counter.
+Gon gets +X/+X, where X is the number of experience counters you have.</text>
+    </card>
+    <card>
+      <name>Killua Zoldyck</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2B</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human Assassin </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Deathtouch
+Whenever a creature dies, you get an experience counter.
+Killua gets +X/+X, where X is the number of experience counters you have.   </text>
+    </card>
+    <card>
+      <name>Kurapika Kurta</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WU</colors>
+        <manacost>2WU</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt></pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>{T}: Surveil 2 (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
+Whenever you get an experience counter for the first time each turn, draw a card.</text>
+    </card>
+    <card>
+      <name>Leorio Paradknight</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>First strike
+{W}, {T}: Regenerate target creature. If an opponent controls that creature, create a Treasure token.
+Whenever you target a creature for the first time each turn, you get an experience counter.               </text>
+    </card>
+    <card>
+      <name>Stand By</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>W</manacost>
+        <cmc>1</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Target attacking creature gains indestructible until end of turn.</text>
+    </card>
+    <card>
+      <name>Hisoka Morrow</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>UBR</colors>
+        <manacost>2UBR</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>5/5</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Bungee Gum—Whenever Hisoka attacks, look at the defending player’s hand. You may exile a nonland card from it face down.  You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell.           </text>
+    </card>
+    <card>
+      <name>Isaac Netero</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>3WWWW</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Human Monk </type>
+        <maintype>Creature</maintype>
+        <pt>8/8</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Lifelink, vigilance
+100-Type Guanyin Bodhisattva—Isaac Netero can block 100 creatures.
+Zero Hand—XX, {T}: Isaac Netero deals 2^X damage to target opponent. You lose twice X life.</text>
+    </card>
+    <card>
+      <name>Noggin-Lugging Tortoise</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>2GG</manacost>
+        <cmc>4</cmc>
+        <type>Creature - Turtle </type>
+        <maintype>Creature</maintype>
+        <pt>2/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Reach
+When this creature blocks, it gets +4/+0 until end of turn.</text>
+    </card>
+    <card>
+      <name>Zoldyck Hunting Dog</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2BBB</manacost>
+        <cmc>5</cmc>
+        <type>Creature - Dog  </type>
+        <maintype>Creature</maintype>
+        <pt>6/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Menace, vigilance
+When this creature deals combat damage, surveil 1.</text>
+    </card>
+    <card>
+      <name>Master of the Swamp</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>3UU</manacost>
+        <cmc>5</cmc>
+        <type>Creature - Leviathan </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Islandwalk
+Disguise 2UU (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
+When Master of the Swamp is turned face up, return up to one target creature to its owner’s hand.</text>
+    </card>
+    <card>
+      <name>Man-faced Ape</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>2G</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Shapeshifter </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Changeling (This card is every creature type.)
+Disguise 2UU (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
+When Man-faced Ape is turned face up, you may have it become a copy of target creature.       </text>
+    </card>
+    <card>
+      <name>Frog in Waiting</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>2G</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Frog </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Disguise 2GG (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
+When Frog in Waiting is turned face up, destroy target artifact or enchantment, then put X +1/+1 counters on Frog in Waiting where X is that permanent’s mana value.</text>
+    </card>
+    <card>
+      <name>Kiriko</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>1GG</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Rat Fox </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Disguise 1GG (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
+When Kiriko is turned face up, it gains +2/+0 and first strike until end of turn.</text>
+    </card>
+    <card>
+      <name>Hemotrophic Butterfly</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2B</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Insect </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying
+Whenever a nontoken creature dies, create a 1/1 black Insect creature token with flying.</text>
+    </card>
+    <card>
+      <name>Fisher Bird</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>G</manacost>
+        <cmc>1</cmc>
+        <type>Creature - Bird </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying
+{T}: Add {G}.
+When this creature enters, create a 1/1 blue Fish creature token.</text>
+    </card>
+    <card>
+      <name>Bira Fields</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {G} or {B}.
+BB, {T}: Target creature you control gains “Whenever this creature dies, draw a card”. Sacrifice that creature at the beginning of the next end step.</text>
+    </card>
+    <card>
+      <name>Six-Legged Flying Beast</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>4GG</manacost>
+        <cmc>6</cmc>
+        <type>Creature - Beast </type>
+        <maintype>Creature</maintype>
+        <pt>6/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying, trample</text>
+    </card>
+    <card>
+      <name>Hyper Puffball</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>1R</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Beast </type>
+        <maintype>Creature</maintype>
+        <pt>2/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Haste, double strike</text>
+    </card>
+    <card>
+      <name>Trick Tower Prisoners</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>1B</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Human Rogue </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Trick Tower Prisoners can’t be blocked by more than one creature.
+At the beginning of your upkeep, each opponent gets a poison counter.</text>
+    </card>
+    <card>
+      <name>Candle Game</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>B</manacost>
+        <cmc>1</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Target opponent reveals a card from their hand at random. You may have them discard that card. If you don’t, that player discards another card.
+Draw a card.</text>
+    </card>
+    <card>
+      <name>Feign Confidence</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>1R</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Target creature gets +3/+0 and trample until end of turn. When that creature is blocked this turn, it gets -3/-0 for each creature blocking it.</text>
+    </card>
+    <card>
+      <name>Involuntary Cardiectomy</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>BB</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Target creature gets -999/-0. At the beginning of the next end step, destroy that creature.</text>
+    </card>
+    <card>
+      <name>Heaven&apos;s Arena</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {C}.
+{T}: Add two mana of any one color. This ability can only be activated during combat.</text>
+    </card>
+    <card>
+      <name>Mental Manipulation</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>1B</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Choose one —
+• Remove target attacking or blocking creature from combat. Put two -1/-1 counters on it.
+• Target opponent reveals their hand. You choose a nonland card from it. That player discards that card.</text>
+    </card>
+    <card>
+      <name>Arena Fighters</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>2R</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Human Warrior </type>
+        <maintype>Creature</maintype>
+        <pt>3/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Haste
+Whenever a creature dealt damage by this creature this turn dies, create a Treasure token.</text>
+    </card>
+    <card>
+      <name>Ren</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Choose target creature you control. Add four mana in any combination of that creature’s colors. Spend this mana only to activate abilities. Until end of turn, you don’t lose this mana as steps and phases end.</text>
+    </card>
+    <card>
+      <name>Zushi, Student of Wing</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>1U</manacost>
+        <cmc>2</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Persist, ren 3 (At the beginning of your upkeep, add three {U}. Spend this mana only to activate abilities. This mana lasts until end of turn.)</text>
+    </card>
+    <card>
+      <name>Awakened Nen</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>4</manacost>
+        <cmc>4</cmc>
+        <type>Enchantment - Aura </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Enchant creature
+Enchanted creature gets +2/+2 and has ren 5. (At the beginning of your upkeep, add five mana in any combination of that creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)</text>
+    </card>
+    <card>
+      <name>Zetsu</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Target creature has shroud and loses all other abilities until end of turn.</text>
+    </card>
+    <card>
+      <name>Hypnosis Butterfly</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>2U</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Insect </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying
+When Hypnosis Butterfly enters, gain control of target creature you don’t control for as long as you control Hypnosis Butterfly.</text>
+    </card>
+    <card>
+      <name>Illumi, Total Control</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>2UUU</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Assassin </type>
+        <maintype>Creature</maintype>
+        <pt>5/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever a creature you control but don’t own dies, draw a card.
+3UU: When target creature dies this turn, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.
+4UUU: Gain control of target creature.</text>
+    </card>
+    <card>
+      <name>Kalluto, the Serpent&apos;s Bite</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>UR</colors>
+        <manacost>2UR</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Assassin </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>1U: Create a 0/1 colorless Construct artifact creature token.
+Sacrifice two artifact tokens: Draw a card.
+1UR, Sacrifice X artifact tokens: Kalluto deals X damage divided evenly, rounded down, among any number of targets.</text>
+    </card>
+    <card>
+      <name>Silva, Head of the Zoldyck</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>5RR</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Human Assassin </type>
+        <maintype>Creature</maintype>
+        <pt>6/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Double strike, ren 6 (At the beginning of your upkeep, add six {R}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+4RR: Silva deals damage equal to his power to each opponent.</text>
+    </card>
+    <card>
+      <name>Gun Toting Ant</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>2R</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Chimera Insect </type>
+        <maintype>Creature</maintype>
+        <pt>3/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>First strike
+Mayhem {R}</text>
+    </card>
+    <card>
+      <name>Heaven&apos;s Arena Referee</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>1R</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>At the beginning of your post-combat main phase, if you attacked with a creature this turn, create a Treasure token.</text>
+    </card>
+    <card>
+      <name>Bungee Gum</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2/B</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Until end of turn, target creature gains “Exhaust — {3/B}: Look at target opponent’s hand. You may exile a nonland card from it face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell.” (Activate each exhaust ability only once.)</text>
+    </card>
+    <card>
+      <name>Nen Box</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>1</manacost>
+        <cmc>1</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>{6}, Sacrifice Nen Box: Surveil 3, then draw 3 cards. (To surveil 3, look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+    </card>
+    <card>
+      <name>Promise Thread</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>3</manacost>
+        <cmc>3</cmc>
+        <type>Artifact - Equipment </type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Equipped creature can’t attack or block, and abilities of that creature don’t trigger.
+When the equipped creature’s controller activates an ability of a creature, sacrifice Promise Thread.
+{1}: Attach this Equipment to target creature an opponent controls. Activate only as a sorcery.</text>
+    </card>
+    <card>
+      <name>Sengi Guild</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>Sengi Guild enters tapped.
+{T}: Add {B}.
+4BB, {T}, Sacrifice Sengi Guild: Search your library for a card, put that card into your hand, then shuffle your library.</text>
+    </card>
+    <card>
+      <name>Trick Tower</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>Trick Tower enters tapped.
+{T}: Add one mana of any color.
+{5}, {T}: Turn a face up permanent you control face down. (It becomes a 2/2 creature.)</text>
+    </card>
+    <card>
+      <name>Water Divination</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>1</manacost>
+        <cmc>1</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Roll a six-sided dice. Target creature gains the indicated ability until end of turn.
+1 — Trample
+2 — Deathtouch
+3 — Haste
+4 — Lifelink
+5 — Flying
+6 — “At the beginning of your end step, search your library for a creature with five colors, exile it, then shuffle. This creature has all abilities of the exiled card.”</text>
+    </card>
+    <card>
+      <name>The Great Stamp</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>3R</manacost>
+        <cmc>4</cmc>
+        <type>Creature - Boar </type>
+        <maintype>Creature</maintype>
+        <pt>4/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Trample
+When The Great Stamp is dealt combat damage by a creature with first strike, destroy it.</text>
+    </card>
+
+    <!-->Tokens</-->
+
+    <card>
+      <name>Insect</name>
+      <set></set>
+      <prop>
+        <colors>B</colors>
+        <type>Token Creature - Insect </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying</text>
+      <token>1</token>
+    </card>
+    <card>
+      <name>Construct</name>
+      <set></set>
+      <prop>
+        <colors></colors>
+        <type>Token Artifact Creature - Construct </type>
+        <maintype>Creature</maintype>
+        <pt>0/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text></text>
+      <token>1</token>
+    </card>
+
+  </cards>
+</cockatrice_carddatabase>

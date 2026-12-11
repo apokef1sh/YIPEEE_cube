@@ -13,6 +13,17 @@ class Card:
 
 print("Input location of XML file")
 filepath = input(">").replace("\"", "")
+print("""Input image location:""")
+image_locations = ["Images","Cube 2 Images"]
+for i in range(0, len(image_locations)):
+    print(f"{i}: {image_locations[i]}")
+location_index = ""
+while not location_index.isdigit():
+    location_index = input(">")
+location_index = int(location_index)
+if location_index >= len(image_locations):
+    location_index = 0
+
 file = open(filepath, errors="ignore")
 filetext = file.read()
 cards = []
@@ -71,7 +82,7 @@ for card in cards:
         "name": "{card.name}",
         "mana_cost": "{card.manacost}",
         "type": "{card.type}",{subtype_text}
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Images/{card.name.replace(" ", "%20").replace(",", "")}.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/{image_locations[location_index]}/{card.name.replace(" ", "%20").replace(",", "")}.png",
         "colors": [
             "{colortext}"
         ],
