@@ -50,7 +50,7 @@ Killua gets +X/+X, where X is the number of experience counters you have.   </te
         <cmc>4</cmc>
         <type>Legendary Creature - Human Hunter </type>
         <maintype>Creature</maintype>
-        <pt></pt>
+        <pt>3/3</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>{T}: Surveil 2 (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
@@ -628,6 +628,82 @@ When the equipped creature’s controller activates an ability of a creature, sa
       <tablerow>2</tablerow>
       <text>Trample
 When The Great Stamp is dealt combat damage by a creature with first strike, destroy it.</text>
+    </card>
+    <card>
+      <name>Underworld Bidders</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>1BB</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Human Advisor </type>
+        <maintype>Creature</maintype>
+        <pt>1/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Exhaust — {T}, Sacrifice X Treasures: Gain control of target artifact with mana value X.</text>
+    </card>
+    <card>
+      <name>Squala&apos;s Dogs</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>1W</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Dog </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Lifelink, vigilance</text>
+    </card>
+    <card>
+      <name>Eleven Black Children</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Elemental </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>First strike
+2W: Create a token that’s a copy of this creature without this ability.
+This creature gets +1/+0 for each other creature named Eleven Black Children you control.</text>
+    </card>
+    <card>
+      <name>Nostrade Bodyguard</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>1W</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 3 (At the beginning of your upkeep, add three {W}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+When Nostrade Bodyguard attacks, populate. (Create a token that’s a copy of a creature token you control.)</text>
+    </card>
+    <card>
+      <name>Chrollo Lucilfer, No 0</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WUBRG</colors>
+        <manacost>WUBRG</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Rogue </type>
+        <maintype>Creature</maintype>
+        <pt>5/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+Chrollo has all abilities of creatures with bandit counters.
+Abilities of creatures with bandit counters on them don’t trigger and can’t be activated.
+WUBRG: Put a bandit counter on target creature.              </text>
     </card>
 
     <!-->Tokens</-->
