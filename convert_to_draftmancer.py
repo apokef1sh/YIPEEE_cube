@@ -14,7 +14,7 @@ class Card:
 print("Input location of XML file")
 filepath = input(">").replace("\"", "")
 print("""Input image location:""")
-image_locations = ["Images","Cube 2 Images"]
+image_locations = ["Images", "Cube 2 Images"]
 for i in range(0, len(image_locations)):
     print(f"{i}: {image_locations[i]}")
 location_index = ""
@@ -30,7 +30,7 @@ cards = []
 for new_card in filetext.split("<card>")[1:]:
     print("new card")
     card = Card()
-    card.name = new_card.split("<name>")[1].split("</name>")[0].replace("&apos;", "").replace("Ã©e", "é"),
+    card.name = new_card.split("<name>")[1].split("</name>")[0].replace("&apos;", "").replace("Ã©", "é")
     if "<manacost>" in new_card:
         card.manacost = new_card.split("<manacost>")[1].split("</manacost>")[0]
     types = new_card.split("<type>")[1].split("</type>")[0].replace(" //", "").split()

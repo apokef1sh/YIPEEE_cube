@@ -68,11 +68,11 @@ At the beginning of your upkeep, destroy all tapped creatures.
         <cmc>4</cmc>
         <type>Legendary Creature - Human Knight </type>
         <maintype>Creature</maintype>
-        <pt>4/4</pt>
+        <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>At the beginning of each combat create a 1/1 spirit token.
-Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample.       </text>
+      <text>At the beginning of your combat create a 1/1 white spirit token.
+Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once per a turn.            </text>
     </card>
     <card>
       <name>Beatrice, Stubborn Spirit</name>
@@ -126,7 +126,7 @@ Return by Death — Whenever Subaru dies, you get an experience counter. Return 
         <colors></colors>
         <manacost></manacost>
         <cmc>0</cmc>
-        <type>Legnedary Snow Land</type>
+        <type>Legendary Snow Land</type>
         <maintype>Land</maintype>
       </prop>
       <tablerow>0</tablerow>
@@ -161,12 +161,12 @@ Whenever Betelgeuse would die, you may sacrifice another cultist instead.</text>
         <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>{B}: Sacrifice this creature regenerate target creature (The next time this creature would be destroyed this turn, it isn’t. Instead tap it, remove all damage from it, and remove it from combat.)
+      <text>{B}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isn’t. Instead tap it, remove all damage from it, and remove it from combat.)
 When this creature is sacrificed, draw a card</text>
     </card>
     <card>
       <name>Lesser Spirits</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
         <manacost>1W</manacost>
@@ -190,8 +190,8 @@ When this creature is sacrificed, draw a card</text>
         <pt>1/3</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>{T}: Create a 1/1 white spirit creature token 
-Tap X Spirits: Emilia gets +X/+X until end of turn</text>
+      <text>{T}: Create a 0/1 white spirit creature token 
+Tap X Spirits: Emilia gets +X/+X until end of turn. Activate this ability once a turn.</text>
     </card>
     <card>
       <name>Explode Oneself</name>
@@ -239,18 +239,18 @@ Enchanted creature gets +2/+2 and has shadow. (That creature can block or be blo
 Enchanted creature can block as if it is untapped.</text>
     </card>
     <card>
-      <name>Rem </name>
+      <name>Rem</name>
       <set rarity="rare"></set>
       <prop>
         <colors>R</colors>
-        <manacost>1RR</manacost>
-        <cmc>3</cmc>
+        <manacost>2RR</manacost>
+        <cmc>4</cmc>
         <type>Legendary Creature - Oni </type>
         <maintype>Creature</maintype>
         <pt>4/4</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Whenever another Oni deals damage to a player, there is an additional combat phase after this phase. At the beginning of that phase untap all creatures that attacked this turn.
+      <text>Whenever an Oni deals damage to a player, there is an additional combat phase after this phase. At the beginning of that phase untap all creatures that attacked this turn.
 If there is another Oni on the battlefield, Rem gets +2/+2 and trample.</text>
     </card>
     <card>
@@ -266,7 +266,7 @@ If there is another Oni on the battlefield, Rem gets +2/+2 and trample.</text>
       </prop>
       <tablerow>2</tablerow>
       <text>El Fura — {T}: Ram deals 1 damage to target creature or player.
-If there is another Oni on the battlefield Ram gets +2/+2 and deathtouch.</text>
+If there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.</text>
     </card>
     <card>
       <name>Sirius Romanée-Conti</name>
@@ -331,40 +331,22 @@ If this Frederica Baumann was kicked, she enters with three +1/+1 counters and g
     </card>
     <card>
       <name>Garfiel Tinzel</name>
-      <set rarity="uncommon" splitterPath="/Garfiel Tinzel.jpg" ></set>
+      <set rarity="uncommon"></set>
       <prop>
-        <colors>RG</colors>
+        <colors>M</colors>
         <manacost>2RG</manacost>
         <cmc>4</cmc>
-        <type>Legendary Creature - Human Beast </type>
+        <type>Legendary Creature - Human Beast  // Legendary Creature - Cat Beast </type>
         <maintype>Creature</maintype>
-        <pt>2/2</pt>
+    <pt>2/2 // </pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Haste
 When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
 Sacrifice a land: Garfiel gains indestructible until end of turn.
 2RRGG: Transform Garfiel
----
-(Back): Garf, Golden Tiger</text>
-      <related attach="transform">Garf, Golden Tiger</related>
-    </card>
-    <card>
-      <name>Garf, Golden Tiger</name>
-      <set rarity="uncommon" splitterPath="/Garf, Golden Tiger.jpg" ></set>
-      <prop>
-        <colors>G</colors>
-        <manacost></manacost>
-        <cmc>4</cmc>
-        <type>Legendary Creature - Cat Beast </type>
-        <pt>5/5</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>Trample
-When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.
----
-(Front): Garfiel Tinzel</text>
-      <related attach="transform">Garfiel Tinzel</related>
+--- 
+</text>
     </card>
     <card>
       <name>Petra Leyte</name>
@@ -386,8 +368,8 @@ When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end o
       <set rarity="uncommon"></set>
       <prop>
         <colors>B</colors>
-        <manacost>6BB</manacost>
-        <cmc>8</cmc>
+        <manacost>5BB</manacost>
+        <cmc>7</cmc>
         <type>Legendary Creature - Human </type>
         <maintype>Creature</maintype>
         <pt>5/3</pt>
@@ -408,7 +390,7 @@ Whenever you sacrifice another creature, you gain 1 life and draw a card.</text>
         <maintype>Instant</maintype>
       </prop>
       <tablerow>3</tablerow>
-      <text>Kicker {B} (You may pay an additional {B} as you cast this spell.)
+      <text>Kicker 1B (You may pay an additional 1B as you cast this spell.)
 Destroy target creature. If this spell was kicked, instead destroy up to two target creatures.</text>
     </card>
     <card>
@@ -502,7 +484,7 @@ You can play the top card of your library.
 When this creature enters or becomes monstrous, create two 3/3 green beast creature tokens. </text>
     </card>
     <card>
-      <name>Shamack </name>
+      <name>Shamack</name>
       <set rarity="common"></set>
       <prop>
         <colors>G</colors>
@@ -551,8 +533,8 @@ Enchanted creature doesn’t untap during its controllers untap step.
       <set rarity="common"></set>
       <prop>
         <colors>W</colors>
-        <manacost>2W</manacost>
-        <cmc>3</cmc>
+        <manacost>3W</manacost>
+        <cmc>4</cmc>
         <type>Instant</type>
         <maintype>Instant</maintype>
       </prop>
@@ -576,7 +558,7 @@ When The White Whale enters exile target creature.
 Whenever a creature is destroyed, instead exile it.</text>
     </card>
     <card>
-      <name>Twin Shields </name>
+      <name>Twin Shields</name>
       <set rarity="common"></set>
       <prop>
         <colors></colors>
@@ -591,16 +573,16 @@ Equip {2}</text>
     </card>
     <card>
       <name>Conversation Mirror</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors></colors>
-        <manacost>2</manacost>
-        <cmc>2</cmc>
+        <manacost>3</manacost>
+        <cmc>3</cmc>
         <type>Artifact</type>
         <maintype>Artifact</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>{T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.
+      <text>{1}, {T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.
 {3}, {T},: Draw a card.</text>
     </card>
     <card>
@@ -608,8 +590,8 @@ Equip {2}</text>
       <set rarity="common"></set>
       <prop>
         <colors></colors>
-        <manacost>4</manacost>
-        <cmc>4</cmc>
+        <manacost>3</manacost>
+        <cmc>3</cmc>
         <type>Artifact</type>
         <maintype>Artifact</maintype>
       </prop>
@@ -702,12 +684,11 @@ Whenever a legendary creature dies, you get an experience counter.</text>
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>Indestructible
-When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield.</text>
+      <text>When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield.</text>
     </card>
     <card>
       <name>Sipon</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
         <manacost>1W</manacost>
@@ -716,7 +697,7 @@ When this enchantment enters, exile target creature an opponent controls until t
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>Tap X spirits: Add X mana of any one color. Activate this ability only once per a turn. </text>
+      <text>Tap X Spirits: Add X mana of any one color. Activate only once per a turn. </text>
     </card>
     <card>
       <name>Beako, Adorable Protector</name>
@@ -753,14 +734,14 @@ When this enchantment enters, exile target creature an opponent controls until t
       <set rarity="common"></set>
       <prop>
         <colors>G</colors>
-        <manacost>1G</manacost>
-        <cmc>2</cmc>
+        <manacost>G</manacost>
+        <cmc>1</cmc>
         <type>Creature - Human </type>
         <maintype>Creature</maintype>
-        <pt>2/2</pt>
+        <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>When this creature enters, create a Treasure token and Food token.</text>
+      <text>Whenever another creature enters, you may pay {G}. If you do, create a Food token.</text>
     </card>
     <card>
       <name>Regulus Corneas</name>
@@ -783,8 +764,8 @@ As long as there is a creature with a wife counter on the battlefield, Regulus c
       <set rarity="uncommon"></set>
       <prop>
         <colors>U</colors>
-        <manacost>3U</manacost>
-        <cmc>4</cmc>
+        <manacost>4U</manacost>
+        <cmc>5</cmc>
         <type>Instant</type>
         <maintype>Instant</maintype>
       </prop>
@@ -792,11 +773,98 @@ As long as there is a creature with a wife counter on the battlefield, Regulus c
       <text>Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)
 Counter target spell.</text>
     </card>
+    <card>
+      <name>Puck, Cute Companion</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>2U</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
+        <maintype>Creature</maintype>
+    <pt>1/2 // </pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
+When a creature with “Emilia” in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
+--- 
+When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.</text>
+    </card>
+    <card>
+      <name>Puck, Beast of The End</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>M</colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
+        <maintype>Creature</maintype>
+    <pt>1/2 // </pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.
+--- 
+</text>
+    </card>
+    <card>
+      <name>Garfiel Tinzel</name>
+      <set rarity="uncommon" splitterPath="/Garfiel Tinzel.jpg" ></set>
+      <prop>
+        <colors>RG</colors>
+        <manacost>2RG</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Beast </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Haste
+When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
+Sacrifice a land: Garfiel gains indestructible until end of turn.
+2RRGG: Transform Garfiel
+---
+(Back): Garf, Golden Tiger</text>
+      <related attach="transform">Garf, Golden Tiger</related>
+    </card>
+    <card>
+      <name>Garf, Golden Tiger</name>
+      <set rarity="uncommon" splitterPath="/Garf, Golden Tiger.jpg" ></set>
+      <prop>
+        <colors>G</colors>
+        <manacost></manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Cat Beast </type>
+        <pt>5/5</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Trample
+When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.
+---
+(Front): Garfiel Tinzel</text>
+      <related attach="transform">Garfiel Tinzel</related>
+    </card>
+    <card>
+      <name>Garf, Golden Tiger</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>RG</colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Creature - Cat Beast </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Trample
+When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.</text>
+    </card>
 
     <!-->Tokens</-->
 
     <card>
-      <name>Ice Soldier </name>
+      <name>Ice Soldier</name>
       <set></set>
       <prop>
         <colors></colors>
@@ -812,10 +880,10 @@ Counter target spell.</text>
       <name>Spirit</name>
       <set></set>
       <prop>
-        <colors></colors>
+        <colors>W</colors>
         <type>Token Creature - Spirit </type>
         <maintype>Creature</maintype>
-        <pt>1/1</pt>
+        <pt>0/1</pt>
       </prop>
       <tablerow>2</tablerow>
       <text></text>

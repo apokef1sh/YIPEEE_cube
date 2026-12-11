@@ -18,7 +18,7 @@ class Card:
 
 def get_card_from_json(jsontext: dict):
     card = Card()
-    card.name = jsontext["name"].replace("&", "&amp;")
+    card.name = jsontext["name"].replace("&", "&amp;").replace("Ã©", "é")
     card.manacost = jsontext["mana_cost"].replace("{", "").replace("}", "")
     cardtypes = jsontext["type"].split(" ")
     card.maintype = cardtypes[-1]
@@ -34,7 +34,7 @@ def get_card_from_json(jsontext: dict):
         card.pt = ""
     if "colors" in jsontext.keys():
         card.colors = "".join(jsontext["colors"])
-    card.image = jsontext["image"]
+    card.image = jsontext["image"].replace("Ã©", "é")
     card.oracle_text = jsontext["oracle_text"].replace("&", "&amp;")
     if "back" in jsontext.keys():
         card.transform = jsontext["back"]["name"]
@@ -42,9 +42,18 @@ def get_card_from_json(jsontext: dict):
     return card
 
 while True:
-    #print("Input location of draftmancer file.")
-    #filepath = input(">").replace("\"", "")
-    filepath = "C:/Users/apoke/Documents/YIPEEE_cube/YIPEEE_Draftmancer.txt"
+    print("Input location of draftmancer file.")
+    filepath = input(">").replace("\"", "")
+    print("""Input cube name:""")
+    cube_names = [("Yipeee Cube 1: The Beginning", "YPE"), ("Yipeee Cube 2: Cube, Japan", "YP2")]
+    for i in range(0, len(cube_names)):
+        print(f"{i}: {cube_names[i][0]}")
+    name_index = ""
+    while not name_index.isdigit():
+        name_index = input(">")
+    name_index = int(name_index)
+    if name_index >= len(cube_names):
+        name_index = 0
     file = open(filepath, errors="ignore")
     filetext = file.read()
     prompt = filetext.split("[CustomCards]")[1].split("[MainSlot]")[0]
@@ -61,12 +70,12 @@ while True:
             cardback.side = "back"
             cardback.transform = card.name
             cards.append(cardback)
-    fulltext = """<?xml version="1.0" encoding="UTF-8"?>
+    fulltext = f"""<?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_carddatabase version="4">
   <sets>
     <set>
-      <name>YPE</name>
-      <longname>Yipeee Cube 1: The Beginning</longname>
+      <name>{cube_names[name_index][1]}</name>
+      <longname>{cube_names[name_index][0]}</longname>
       <settype>Custom</settype>
     </set>
   </sets>
@@ -91,7 +100,7 @@ while True:
             tokentext = """
           <token>1</token>"""
             layout = "token"
-        if "Room" in card.type or "Hunt" in card.type:
+        if "Room" in card.type or "Hunt" in card.type and not "Hunter" in card.type:
             orientation = """
           <landscapeOrientation>1</landscapeOrientation>"""
         else:
@@ -112,7 +121,7 @@ while True:
             <side>{card.side}</side>
             <coloridentity>{card.colors}</coloridentity>
           </prop>
-          <set{setrarity} picURL="{card.image}">YPE</set>{transform}{orientation}{tokentext}
+          <set{setrarity} picURL="{card.image}">{cube_names[name_index][1]}</set>{transform}{orientation}{tokentext}
           <tablerow>2</tablerow>
           <text>{card.oracle_text}</text>
         </card>"""
@@ -121,7 +130,8 @@ while True:
   </cards>
 </cockatrice_carddatabase>"""
     print(fulltext)
-    with open("YipeeeXMLoutput.xml", "w", encoding="utf-8") as xmlfile:
+    filename = cube_names[i][0].replace(":", "")
+    with open(f"{filename}.xml", "w", encoding="utf-8") as xmlfile:
         xmlfile.write(fulltext)
         pass
     input("check em out")

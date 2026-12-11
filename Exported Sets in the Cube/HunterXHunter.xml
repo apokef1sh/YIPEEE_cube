@@ -104,14 +104,14 @@ Whenever you target a creature for the first time each turn, you get an experien
       <set rarity="rare"></set>
       <prop>
         <colors>W</colors>
-        <manacost>3WWWW</manacost>
+        <manacost>4WWW</manacost>
         <cmc>7</cmc>
         <type>Legendary Creature - Human Monk </type>
         <maintype>Creature</maintype>
         <pt>8/8</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Lifelink, vigilance
+      <text>Flying, lifelink, vigilance
 100-Type Guanyin Bodhisattva—Isaac Netero can block 100 creatures.
 Zero Hand—XX, {T}: Isaac Netero deals 2^X damage to target opponent. You lose twice X life.</text>
     </card>
@@ -264,7 +264,8 @@ BB, {T}: Target creature you control gains “Whenever this creature dies, draw 
         <pt>6/6</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Flying, trample</text>
+      <text>Flying, trample
+{T}, Sacrifice X creatures: Monstrosity X  (If this creature isn’t monstrous, put X +1/+1 counters on it and it becomes monstrous.)</text>
     </card>
     <card>
       <name>Hyper Puffball</name>
@@ -278,7 +279,8 @@ BB, {T}: Target creature you control gains “Whenever this creature dies, draw 
         <pt>2/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Haste, double strike</text>
+      <text>Haste, double strike
+When Hyper Puffball deals damage to a creature, remove it from combat.</text>
     </card>
     <card>
       <name>Trick Tower Prisoners</name>
@@ -473,7 +475,7 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
         <cmc>4</cmc>
         <type>Legendary Creature - Human Assassin </type>
         <maintype>Creature</maintype>
-        <pt>4/4</pt>
+        <pt>3/4</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>1U: Create a 0/1 colorless Construct artifact creature token.
@@ -704,6 +706,35 @@ When Nostrade Bodyguard attacks, populate. (Create a token that’s a copy of a 
 Chrollo has all abilities of creatures with bandit counters.
 Abilities of creatures with bandit counters on them don’t trigger and can’t be activated.
 WUBRG: Put a bandit counter on target creature.              </text>
+    </card>
+    <card>
+      <name>Risky Dice</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>{T}: Roll a d20.
+1 | You lose 10 life.
+2-20 | Add one mana of any color.</text>
+    </card>
+    <card>
+      <name>Paladin&apos;s Necklace</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Artifact - Equipment </type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Equipped creature has hexproof and “{5}: Destroy target enchantment. Activate only as a sorcery.”
+Equip {2}</text>
     </card>
 
     <!-->Tokens</-->
