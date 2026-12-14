@@ -56,9 +56,12 @@ while True:
         name_index = 0
     file = open(filepath, errors="ignore")
     filetext = file.read()
-    prompt = filetext.split("[CustomCards]")[1].split("[MainSlot]")[0]
+    if "[MainSlot]" in filetext:
+        prompt = filetext.split("[CustomCards]")[1].split("[MainSlot]")[0]
+    else:
+        prompt = filetext.split("[CustomCards]")[1].split("[Common(5)]")[0]
     #prompt = prompt.replace("\n", "").replace("  ", "")
-    #print(prompt)
+    print(prompt)
     jsonprompt = json.loads(prompt)
     #jsonprompt = json.load(file)
     cards = []

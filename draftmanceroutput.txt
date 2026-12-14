@@ -8,1007 +8,175 @@
 [
 
     {
-        "id": "0114896a-4ec6-4931-b70e-f7e1ded9adad",
-        "name": "Emilia, Frozen Witch",
-        "mana_cost": "URW",
-        "type": "Legendary Snow Creature",
-        "subtypes": [
-             "Elf",
-             "Witch"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Frozen%20Witch.png",
-        "colors": [
-            "U",
-            "R",
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever you attack with Emilia, you may pay {2}, if you do create three 1/1 blue Golem creature tokens player, tapped and attacking. \nSacrifice a Golem:  Target creature gains hexproof until end of turn.",
-        "power": "3",
-        "toughness": "3"
-    },
-    {
-        "id": "32a5592c-d2e4-49b3-9599-3745cdf18f7b",
-        "name": "Puck, Cute Companion",
-        "mana_cost": "2U",
-        "type": "Legendary Snow Creature",
-        "subtypes": [
-             "Cat",
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "El Huma â€” Whenever you attack, tap target creature an opponent controls and put a stun counter on it. \nWhen a creature with â€œEmiliaâ€ in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.\n---\n(Back): Puck, Beast of The End",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "7505ca03-ba48-4b5b-93cc-c3d6486767ec",
-        "name": "Puck, Beast of The End",
-        "mana_cost": "",
-        "type": "Legendary Snow Creature",
-        "subtypes": [
-             "Cat",
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Beast%20of%20The%20End.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "When this creature transforms into Puck, Beast of the End, tap each other creature.\nAt the beginning of your upkeep, destroy all tapped creatures.\n---\n(Front): Puck, Cute Companion",
-        "power": "10",
-        "toughness": "10"
-    },
-    {
-        "id": "04eeba1e-c162-45b7-8402-eb58d198a122",
-        "name": "Julius Juukulius, Spirit Knight",
-        "mana_cost": "3W",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Knight"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Julius%20Juukulius%20Spirit%20Knight.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "At the beginning of your combat create a 1/1 white spirit token.\nTap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once per a turn.            ",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "1317b963-95c9-43c4-938a-a465b46367eb",
-        "name": "Beatrice, Stubborn Spirit",
-        "mana_cost": "1U",
-        "type": "Creature",
-        "subtypes": [
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Beatrice%20Stubborn%20Spirit.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Beatrice, Stubborn Spirit enters the battlefield,  return target creature to its ownerâ€™s hand.\nWhenever Beatrice, Stubborn Spirit becomes the target of a spell, she phases out.",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "f157e49a-c676-42eb-9900-05883e3b6714",
-        "name": "Reinhardt, Sword Saint",
-        "mana_cost": "3WWW",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Knight"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Reinhardt%20Sword%20Saint.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Flash, Flying, Triple strike, Indestructible, Vigilance.\nWhenever Reinhardt, Sword Saint dies, return him to your hand instead. ",
-        "power": "6",
-        "toughness": "6"
-    },
-    {
-        "id": "c0f71fd4-b491-423a-abaa-6e7ba63085f5",
-        "name": "Subaru Natsuki",
-        "mana_cost": "2B",
+        "id": "1cf95f62-b8d8-420d-8501-da84c68c22a0",
+        "name": "Kashou Minaduki",
+        "mana_cost": "WUBRG",
         "type": "Legendary Creature",
         "subtypes": [
              "Human"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Subaru%20Natsuki.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "When Subaru enters the battlefield, if you have five or more experience counters you may search your library for a card, put that card into your hand, then shuffle.\nReturn by Death â€” Whenever Subaru dies, you get an experience counter. Return him to the battlefield at the beginning of the next upkeep.         ",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "e509070b-2f1d-45e1-99c5-c05f3ae86886",
-        "name": "Permafrost of Elior Forest",
-        "mana_cost": "",
-        "type": "Legendary Snow Land",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Permafrost%20of%20Elior%20Forest.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {U}\n{1}, {T}: Put a Stun counter on target creature"
-    },
-    {
-        "id": "a497388c-c2cc-4183-b413-77c73f324c5f",
-        "name": "Betelgeuse Romanée-Conti",
-        "mana_cost": "2BBB",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Cultist"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Betelgeuse%20Romanée-Conti.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nWhen Betelgeuse enters the battlefield, up to nine target creatures you control become cultists in addition to their other types.\nWhenever Betelgeuse would die, you may sacrifice another cultist instead.",
-        "power": "3",
-        "toughness": "3"
-    },
-    {
-        "id": "d4736876-04df-45f4-a9d3-6a0c2ef589d4",
-        "name": "Finger",
-        "mana_cost": "B",
-        "type": "Creature",
-        "subtypes": [
-             "Cultist"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Finger.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "{B}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isnâ€™t. Instead tap it, remove all damage from it, and remove it from combat.)\nWhen this creature is sacrificed, draw a card",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "257111c1-0304-4a87-a1de-951c5c881399",
-        "name": "Lesser Spirits",
-        "mana_cost": "1W",
-        "type": "Creature",
-        "subtypes": [
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lesser%20Spirits.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "At the beginning of each playerâ€™s upkeep, you may untap this creature.",
-        "power": "1",
-        "toughness": "2"
-    },
-    {
-        "id": "f83b46e6-65b1-49b5-a67c-bb8a48bcef3f",
-        "name": "Emilia, Spirit User",
-        "mana_cost": "WU",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Elf"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Spirit%20User.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Kashou%20Minaduki.png",
         "colors": [
             "W",
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Create a 0/1 white spirit creature token \nTap X Spirits: Emilia gets +X/+X until end of turn. Activate this ability once a turn.",
-        "power": "1",
-        "toughness": "3"
-    },
-    {
-        "id": "d43ad251-3e0c-4270-b314-c2f0a5050ffa",
-        "name": "Explode Oneself",
-        "mana_cost": "R",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Explode%20Oneself.png",
-        "colors": [
-            "R"
-        ],
-        "set": "YPE",
-        "oracle_text": "As an additional cost to cast this spell sacrifice a creature\nExplode Oneself deals X+2 damage divided evenly, rounded down among any number of targets. Where X is the power of the sacrificed creature."
-    },
-    {
-        "id": "2380b629-d953-4d21-b269-beff160998c0",
-        "name": "Patrashe",
-        "mana_cost": "2G",
-        "type": "Creature",
-        "subtypes": [
-             "Dragon",
-             "Mount"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Patrashe.png",
-        "colors": [
+            "U",
+            "B",
+            "R",
             "G"
         ],
         "set": "YPE",
-        "oracle_text": "Haste\nWhenever this creature attacks while saddled, search your library for a basic land card and put it into your hand.\nSaddle 1 ",
-        "power": "2",
-        "toughness": "4"
+        "oracle_text": "Landfall â€” Create a Food token.\nCats you control have haste.\n{T}: Target opponent gains control of target food you control. Create a treasure token.",
+        "power": "1",
+        "toughness": "3"
     },
     {
-        "id": "3d100f05-f16d-46f3-9ec8-d90b38977096",
-        "name": "Unseen Hands",
-        "mana_cost": "2B",
-        "type": "Enchantment",
+        "id": "7fa8d6e9-1cd5-4a97-9655-1112c2a39080",
+        "name": "Chocola & Vanilla",
+        "mana_cost": "3WB",
+        "type": "Legendary Creature",
         "subtypes": [
-             "Aura"
+             "Cat",
+             "Maid"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Unseen%20Hands.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chocola%20&%20Vanilla.png",
         "colors": [
+            "W",
             "B"
         ],
         "set": "YPE",
-        "oracle_text": "Enchant creature \nEnchanted creature gets +2/+2 and has shadow. (That creature can block or be blocked by only creatures with shadow.)\nEnchanted creature can block as if it is untapped."
-    },
-    {
-        "id": "41626ab1-1b46-4db4-aa9b-fd4f808744e9",
-        "name": "Rem",
-        "mana_cost": "2RR",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Oni"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Rem.png",
-        "colors": [
-            "R"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever an Oni deals damage to a player, there is an additional combat phase after this phase. At the beginning of that phase untap all creatures that attacked this turn.\nIf there is another Oni on the battlefield, Rem gets +2/+2 and trample.",
-        "power": "4",
-        "toughness": "4"
-    },
-    {
-        "id": "8ebfee80-3059-4c19-b599-110f976b4cb6",
-        "name": "Ram",
-        "mana_cost": "1U",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Oni"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ram.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "El Fura â€” {T}: Ram deals 1 damage to target creature or player.\nIf there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.",
-        "power": "2",
+        "oracle_text": "Affinity for Humans (This spell costs {1} less to cast for each Human you control.)\nWhen Chocola &amp; Vanilla enter the battlefield, create a food token\nOther Cats you control get +2/+2.\n{T}, Sacrifice a Food: Draw 2 Cards.",
+        "power": "0",
         "toughness": "2"
     },
     {
-        "id": "34d12cd5-0548-472c-a5e7-506797d87887",
-        "name": "Sirius Romanée-Conti",
-        "mana_cost": "2UB",
+        "id": "28bc4236-a254-44c5-b051-a2f70b3c25d8",
+        "name": "Maple & Cinnamon",
+        "mana_cost": "3GU",
         "type": "Legendary Creature",
         "subtypes": [
-             "Elf",
-             "Cultist"
+             "Cat",
+             "Maid"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sirius%20Romanée-Conti.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Maple%20&%20Cinnamon.png",
         "colors": [
-            "U",
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\n1U:Sirius becomes paired with target creature\nAs long as Sirius is paired with a creature both creatures get â€œWhen this creature dies destroy all creatures paired with this creature.â€",
-        "power": "4",
-        "toughness": "4"
-    },
-    {
-        "id": "2c46e4ce-1a7c-4d58-a8a2-cc2aada055c0",
-        "name": "Capella Emerada Lugunica",
-        "mana_cost": "2BGU",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Shapeshifter",
-             "Cultist"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Capella%20Emerada%20Lugunica.png",
-        "colors": [
-            "B",
             "G",
             "U"
         ],
         "set": "YPE",
-        "oracle_text": "Changeling (This card is every creature type.)\n2UB: Exile target creature card from a graveyard. Create a token thatâ€™s a copy of it, except it is a cultist in addition to its other types.\nBG: Each opponent mills 3 cards. For each creature card milled this way create a 1/1 green Insect creature token.",
-        "power": "5",
-        "toughness": "3"
-    },
-    {
-        "id": "50bc0215-4f6c-4dcd-9ff1-7032726e3298",
-        "name": "Otto Suwen",
-        "mana_cost": "1G",
-        "type": "Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Otto%20Suwen.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "At the beginning of your upkeep lose 1 life and create a 1/1 green Insect creature token.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "62e79b37-a5e6-40bc-8237-acba41f03b75",
-        "name": "Frederica Baumann",
-        "mana_cost": "1G",
-        "type": "Creature",
-        "subtypes": [
-             "Human",
-             "Beast"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Frederica%20Baumann.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Kicker 1W (You may pay an additional 1W as you cast this spell.)\nIf this Frederica Baumann was kicked, she enters with three +1/+1 counters and gains lifelink.",
-        "power": "2",
+        "oracle_text": "Ward {2}\nWhen Maple &amp; Cinnamon enter the battlefield, create a Food token.\nWhenever another Cat you control becomes tapped, untap Maple &amp; Cinnamon. \n{T}, Sacrifice a Food: Put a +1/+1 counter on up to 2 target creatures.",
+        "power": "0",
         "toughness": "2"
     },
     {
-        "id": "563fa5e0-322a-4f0e-b466-c40f8f8892c6",
-        "name": "Garfiel Tinzel",
-        "mana_cost": "2RG",
+        "id": "312b3c6f-d554-41f9-903d-9ef49f4a9cbf",
+        "name": "Coconut & Azuki",
+        "mana_cost": "3RG",
         "type": "Legendary Creature",
         "subtypes": [
-             "Human",
-             "Beast"
-             "Legendary",
-             "Creature",
-             "-",
              "Cat",
-             "Beast"
+             "Maid"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garfiel%20Tinzel.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Coconut%20&%20Azuki.png",
         "colors": [
             "R",
             "G"
         ],
         "set": "YPE",
-        "oracle_text": "Haste\nWhen Garfiel enters, put a +1/+1 counter on him for each mountain you control. \nSacrifice a land: Garfiel gains indestructible until end of turn.\n2RRGG: Transform Garfiel\n--- \n",
-        "power": "2",
-        "toughness": "2 "
-    },
-    {
-        "id": "4a29f5a0-2576-4d2f-882b-38935243c52d",
-        "name": "Petra Leyte",
-        "mana_cost": "G",
-        "type": "Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Petra%20Leyte.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}: Add {G}\n{T}: Give another creature +1/+1 until end of turn."
-    },
-    {
-        "id": "388d8a5a-42e0-40c0-a803-f08efd35cb50",
-        "name": "Elsa, Bowel Hunter",
-        "mana_cost": "5BB",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Elsa%20Bowel%20Hunter.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Deathtouch\nIf Elsa, Bowel Hunter would be destroyed, regenerate her. (The next time this creature would be destroyed this turn, it isnâ€™t. Instead tap it, remove all damage from it, and remove it from combat.)\nWhenever you sacrifice another creature, you gain 1 life and draw a card.",
+        "oracle_text": "When Coconut &amp; Azuki enter the battlefield, create a Food token, then Coconut &amp; Azuki fights target creature.\n{T}, Sacrifice a Food: Coconut &amp; Azuki deals 3 damage to any target.",
         "power": "5",
-        "toughness": "3"
+        "toughness": "5"
     },
     {
-        "id": "5f48443d-2524-4d37-a0be-1ea1659057c4",
-        "name": "Disemboweling",
-        "mana_cost": "1B",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Disemboweling.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Kicker 1B (You may pay an additional 1B as you cast this spell.)\nDestroy target creature. If this spell was kicked, instead destroy up to two target creatures."
-    },
-    {
-        "id": "e73116d2-1dd2-4255-8034-ee016e6ec906",
-        "name": "Eaten Alive",
-        "mana_cost": "B",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Eaten%20Alive.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "As an additional cost to cast this spell, sacrifice a creature or pay 3B.\nExile target creature or planeswalker."
-    },
-    {
-        "id": "efea7018-34de-40ad-bae9-1cb12ce5290f",
-        "name": "Restart",
-        "mana_cost": "1R",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Restart.png",
-        "colors": [
-            "R"
-        ],
-        "set": "YPE",
-        "oracle_text": "As an additional cost to cast this spell sacrifice a creature.\nEach player discards their hand and draws seven cards."
-    },
-    {
-        "id": "87d8d6d9-b5d5-444e-a68d-30bcfb0b76ba",
-        "name": "Fruitless Challenge",
-        "mana_cost": "1G",
-        "type": "Sorcery",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Fruitless%20Challenge.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Target creature gets -2/-2 until end of turn and fights target creature you control. "
-    },
-    {
-        "id": "27dcece8-7b0c-4c7a-b9da-3c0adaf0eac8",
-        "name": "Roswaal L Mathers",
-        "mana_cost": "2UBR",
+        "id": "46298887-fa5c-4c84-812c-e26ddfea1cb6",
+        "name": "Fraise",
+        "mana_cost": "3RW",
         "type": "Legendary Creature",
         "subtypes": [
-             "Human",
-             "Sorcerer"
+             "Cat",
+             "Maid"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20L%20Mathers.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Fraise.png",
         "colors": [
-            "U",
-            "B",
-            "R"
+            "R",
+            "W"
         ],
         "set": "YPE",
-        "oracle_text": "Prowess\nWhenever you cast a non-creature spell choose one that hasnâ€™t been chosen this turn â€”\nâ€¢ Scry 3.\nâ€¢ Draw a card.\nâ€¢ Roswaal deals 2 damage to any target.\nâ€¢ Target opponent discards a card.",
-        "power": "4",
-        "toughness": "4"
+        "oracle_text": "Whenever a nonartifact causes you to sacrifice a Food, create a Food token.",
+        "power": "0",
+        "toughness": "2"
     },
     {
-        "id": "b8494268-b79e-4cd9-a86b-0e53f8db7346",
-        "name": "Book of Wisdom",
-        "mana_cost": "6",
-        "type": "Legendary Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Book%20of%20Wisdom.png",
+        "id": "1b7f4fad-fa69-44c9-a728-356a75b9235c",
+        "name": "La Soleil",
+        "mana_cost": "",
+        "type": "Legendary land",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/La%20Soleil.png",
         "colors": [
             ""
         ],
         "set": "YPE",
-        "oracle_text": "You may look a the top of your library at any time.\nYou can play the top card of your library.\n{T}: Draw a card"
+        "oracle_text": "This land enters tapped.\n{T}: Add one mana of any colour to your mana pool.\n{3}, {T}: Create a Food Token."
     },
     {
-        "id": "49cf1570-342f-4652-a434-7733680ea910",
-        "name": "Boss Wolgram",
-        "mana_cost": "4G",
-        "type": "Creature",
+        "id": "3f6cfbd8-722c-4803-8c62-1b4fe2f94efe",
+        "name": "Shigure Minaduki",
+        "mana_cost": "2W",
+        "type": "Legendary Creature",
         "subtypes": [
-             "Beast"
+             "Human"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Boss%20Wolgram.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shigure%20Minaduki.png",
         "colors": [
-            "G"
+            "W"
         ],
         "set": "YPE",
-        "oracle_text": "4GG: Monstrosity 3 (If this creature isnâ€™t monstrous, put three +1/+1 counters on it and it becomes monstrous.)\nWhen this creature enters or becomes monstrous, create two 3/3 green beast creature tokens. ",
+        "oracle_text": "Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)\nWUBRG, {T}: Search your Library for a Cat card, reveal it then put that card in your hand, then shuffle.",
+        "power": "3",
+        "toughness": "3"
+    },
+    {
+        "id": "d7b6a4bd-70c0-436e-a90a-33455912ed46",
+        "name": "Milk",
+        "mana_cost": "GW",
+        "type": "Creature",
+        "subtypes": [
+             "Cat"
+        ],
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Milk.png",
+        "colors": [
+            "G",
+            "W"
+        ],
+        "set": "YPE",
+        "oracle_text": "Whenever a Cat enters the battlefield, gain 2 life.",
         "power": "1",
         "toughness": "1"
     },
     {
-        "id": "d37d2abb-1253-4479-8e08-71ea3250161c",
-        "name": "Shamack",
-        "mana_cost": "1G",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shamack.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Choose one â€”\nâ€¢ Target creature canâ€™t be blocked until end of turn.\nâ€¢ Prevent all combat damage that would be dealt this turn."
-    },
-    {
-        "id": "3c410c2d-6605-4954-8694-b17d6f888b02",
-        "name": "Encased in Ice",
-        "mana_cost": "1U",
-        "type": "Enchantment",
-        "subtypes": [
-             "Aura"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Encased%20in%20Ice.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Enchant creature\nWhen this aura enters, tap enchanted creature.\nEnchanted creature doesnâ€™t untap during its controllers untap step.\n{6}: Destroy Encased in Ice. Any player may activate this ability."
-    },
-    {
-        "id": "06ef0494-08a2-4791-8c00-5cab71b7c79f",
-        "name": "Felix Argyle",
-        "mana_cost": "W",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Cat",
-             "Knight"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Felix%20Argyle.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "{1}, {T}, Discard a card: Target creature gains â€œIf this creature would be destroyed, regenerate itâ€ until the end of your next turn.",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "2f5f99a7-3b92-4aae-9297-294c37a46ac4",
-        "name": "Erasure",
-        "mana_cost": "3W",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Erasure.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Exile target creature."
-    },
-    {
-        "id": "820e70ba-44a7-4cf7-859c-ad57799db207",
-        "name": "The White Whale",
-        "mana_cost": "5WW",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Beast",
-             "Whale"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/The%20White%20Whale.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Flying\nWhen The White Whale enters exile target creature.\nWhenever a creature is destroyed, instead exile it.",
-        "power": "8",
-        "toughness": "8"
-    },
-    {
-        "id": "59e4d54f-fd41-4c88-ae26-0e831e6f57b8",
-        "name": "Twin Shields",
+        "id": "949a5cdc-7c1e-44a2-b8c0-7a5e9831cf84",
+        "name": "Cat Toy",
         "mana_cost": "3",
         "type": "Artifact",
         "subtypes": [
              "Equipment"
         ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Twin%20Shields.png",
+        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Cat%20Toy.png",
         "colors": [
             ""
         ],
         "set": "YPE",
-        "oracle_text": "Equipped creature gets +1/+3 and has indestructible.\nEquip {2}"
-    },
-    {
-        "id": "b739c047-2e85-4656-b4a3-4c7fc1850948",
-        "name": "Conversation Mirror",
-        "mana_cost": "3",
-        "type": "Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Conversation%20Mirror.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "{1}, {T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.\n{3}, {T},: Draw a card."
-    },
-    {
-        "id": "e6b0d0cb-8854-4fe8-94ed-52e958f3b9ca",
-        "name": "Broadcast System",
-        "mana_cost": "3",
-        "type": "Artifact",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Broadcast%20System.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Non-legendary creatures you control get +1/+1.\n{T}: Add one mana of any color."
-    },
-    {
-        "id": "0e13959e-ef34-4f96-a9cd-73a8d4476e9a",
-        "name": "Sin Archbishops of Gluttony",
-        "mana_cost": "2WUB",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Cultist"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sin%20Archbishops%20of%20Gluttony.png",
-        "colors": [
-            "W",
-            "U",
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "If a creature card would be put into an opponentâ€™s graveyard from their hand or battlefield, instead exile it with a memory counter on it.\nThis creature has all activated abilities of all creature cards in exile with memory counters on them.       ",
-        "power": "4",
-        "toughness": "5"
-    },
-    {
-        "id": "90129dd1-8cf1-4882-a987-4dcc3c2172df",
-        "name": "Courtesan Bears",
-        "mana_cost": "3G",
-        "type": "Creature",
-        "subtypes": [
-             "Bear"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Courtesan%20Bears.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "This creature may only attack opponents who attacked you during their last turn.\nTrample\nBasic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
-        "power": "7",
-        "toughness": "3"
-    },
-    {
-        "id": "5385efb2-bc52-488d-9f18-8fbeaa2ef95a",
-        "name": "Headshot",
-        "mana_cost": "1B",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Headshot.png",
-        "colors": [
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Split second (As long as this spell is on the stack, players canâ€™t cast spells or activate abilities that arenâ€™t mana abilities.)\nDestroy target creature."
-    },
-    {
-        "id": "cbbe0321-a55e-4eb5-83df-70836d1b0015",
-        "name": "Land Dragon",
-        "mana_cost": "2R",
-        "type": "Creature",
-        "subtypes": [
-             "Dragon"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Land%20Dragon.png",
-        "colors": [
-            "R"
-        ],
-        "set": "YPE",
-        "oracle_text": "Haste\n{T}: Up to two target creatures you control gain haste until end of turn.",
-        "power": "0",
-        "toughness": "4"
-    },
-    {
-        "id": "fa944d64-3cf1-43f9-b500-5000ec012f85",
-        "name": "Involuntary Growth",
-        "mana_cost": "2UB",
-        "type": "Enchantment",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Involuntary%20Growth.png",
-        "colors": [
-            "U",
-            "B"
-        ],
-        "set": "YPE",
-        "oracle_text": "Once per a turn you may cast a spell with mana value equal to the number of experience counters you have.\nWhenever a legendary creature dies, you get an experience counter."
-    },
-    {
-        "id": "f3036619-0795-4254-b9d9-c666e3eb491f",
-        "name": "Forgotten",
-        "mana_cost": "2W",
-        "type": "Enchantment",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Forgotten.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield."
-    },
-    {
-        "id": "93ece363-eb91-42da-b89e-f61cf8e6ba09",
-        "name": "Sipon",
-        "mana_cost": "1W",
-        "type": "Enchantment",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sipon.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Tap X Spirits: Add X mana of any one color. Activate only once per a turn. "
-    },
-    {
-        "id": "4f52167f-b21a-4df8-a0ed-3ae7044508eb",
-        "name": "Beako, Adorable Protector",
-        "mana_cost": "2U",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Beako%20Adorable%20Protector.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "{T}, {U}: Return target creature to its owners hand.\n2U, {T}:Target creature phases out. (Treat it and anything attached to it as though they donâ€™t exist until its controllerâ€™s next turn.)",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "016230e8-86dd-4c65-81de-142f9e2caf45",
-        "name": "Augria Sand Dunes",
-        "mana_cost": "",
-        "type": "Legendary Land",
-        "subtypes": [
-             "Desert"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Augria%20Sand%20Dunes.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "This land enters tapped.\n{T}: Add {W} or {B}.\n3WW, {T}: Creatures canâ€™t attack until end of turn. "
-    },
-    {
-        "id": "45cc1240-388a-420f-8c37-85417661dca4",
-        "name": "Appa Merchant",
-        "mana_cost": "G",
-        "type": "Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Appa%20Merchant.png",
-        "colors": [
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Whenever another creature enters, you may pay {G}. If you do, create a Food token.",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "9d26f1e4-74e9-462f-b4a2-51dd6ed64d89",
-        "name": "Regulus Corneas",
-        "mana_cost": "2W",
-        "type": "Legnedary Creature",
-        "subtypes": [
-             "Human"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Regulus%20Corneas.png",
-        "colors": [
-            "W"
-        ],
-        "set": "YPE",
-        "oracle_text": "Vigilance\nWhen Regulus enters put a wife counter on another target creature.\nAs long as there is a creature with a wife counter on the battlefield, Regulus canâ€™t be destroyed.",
-        "power": "3",
-        "toughness": "1"
-    },
-    {
-        "id": "f48821ce-5f28-4de8-b5f0-be9d60c5efa7",
-        "name": "Spirit Barrier",
-        "mana_cost": "4U",
-        "type": "Instant",
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit%20Barrier.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)\nCounter target spell."
-    },
-    {
-        "id": "68f5a43c-c4b0-4eca-b861-7eb2d9224d86",
-        "name": "Puck, Cute Companion",
-        "mana_cost": "2U",
-        "type": "Legendary Snow Creature",
-        "subtypes": [
-             "Cat",
-             "Spirit"
-             "Legendary",
-             "Snow",
-             "Creature",
-             "-",
-             "Cat",
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png",
-        "colors": [
-            "U"
-        ],
-        "set": "YPE",
-        "oracle_text": "El Huma â€” Whenever you attack, tap target creature an opponent controls and put a stun counter on it. \nWhen a creature with â€œEmiliaâ€ in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.\n--- \nWhen this creature transforms into Puck, Beast of the End, tap each other creature.\nAt the beginning of your upkeep, destroy all tapped creatures.",
-        "power": "1",
-        "toughness": "2 "
-    },
-    {
-        "id": "f1f737c3-ac99-4df7-a38a-7d57c83e0ef0",
-        "name": "Puck, Beast of The End",
-        "mana_cost": "",
-        "type": "Legendary Snow Creature",
-        "subtypes": [
-             "Cat",
-             "Spirit"
-             "Legendary",
-             "Snow",
-             "Creature",
-             "-",
-             "Cat",
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Beast%20of%20The%20End.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "When this creature transforms into Puck, Beast of the End, tap each other creature.\nAt the beginning of your upkeep, destroy all tapped creatures.\n--- \n",
-        "power": "1",
-        "toughness": "2 "
-    },
-    {
-        "id": "5785a932-ed65-4f44-9fdd-d48e5486be89",
-        "name": "Garfiel Tinzel",
-        "mana_cost": "2RG",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Human",
-             "Beast"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garfiel%20Tinzel.png",
-        "colors": [
-            "R",
-            "G"
-        ],
-        "set": "YPE",
-        "oracle_text": "Haste\nWhen Garfiel enters, put a +1/+1 counter on him for each mountain you control. \nSacrifice a land: Garfiel gains indestructible until end of turn.\n2RRGG: Transform Garfiel\n---\n(Back): Garf, Golden Tiger",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "74ee47a6-5d9a-41cc-9d70-6acaabce14bb",
-        "name": "Garf, Golden Tiger",
-        "mana_cost": "",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Cat",
-             "Beast"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garf%20Golden%20Tiger.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Trample\nWhen this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.\n---\n(Front): Garfiel Tinzel",
-        "power": "5",
-        "toughness": "5"
-    },
-    {
-        "id": "a3e2c60d-55a0-4ba8-8982-ee35b5cbb499",
-        "name": "Garf, Golden Tiger",
-        "mana_cost": "",
-        "type": "Legendary Creature",
-        "subtypes": [
-             "Cat",
-             "Beast"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garf%20Golden%20Tiger.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "Trample\nWhen this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.",
-        "power": "2",
-        "toughness": "2"
-    },
-    {
-        "id": "3c5871a0-092f-4985-a7b6-95cf83077ccf",
-        "name": "Ice Soldier",
-        "mana_cost": "",
-        "type": "Token Creature",
-        "subtypes": [
-             "Golem"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ice%20Soldier.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "",
-        "power": "1",
-        "toughness": "1"
-    },
-    {
-        "id": "16a9b03a-45ef-4289-8175-16dd57d4a3a5",
-        "name": "Spirit",
-        "mana_cost": "",
-        "type": "Token Creature",
-        "subtypes": [
-             "Spirit"
-        ],
-        "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit.png",
-        "colors": [
-            ""
-        ],
-        "set": "YPE",
-        "oracle_text": "",
-        "power": "0",
-        "toughness": "1"
+        "oracle_text": "Whenever equipped creature attacks, put a stun counter on it.\n{2}: Attach Cat Toy to target creature an opponent controls. Activate only as a sorcery."
     }
 ]
-[MainSlot]
-4 Emilia, Frozen Witch
-4 Puck, Cute Companion
-4 Puck, Beast of The End
-4 Julius Juukulius, Spirit Knight
-4 Beatrice, Stubborn Spirit
-4 Reinhardt, Sword Saint
-4 Subaru Natsuki
-4 Permafrost of Elior Forest
-4 Betelgeuse Romanée-Conti
-4 Finger
-4 Lesser Spirits
-4 Emilia, Spirit User
-4 Explode Oneself
-4 Patrashe
-4 Unseen Hands
-4 Rem
-4 Ram
-4 Sirius Romanée-Conti
-4 Capella Emerada Lugunica
-4 Otto Suwen
-4 Frederica Baumann
-4 Garfiel Tinzel
-4 Petra Leyte
-4 Elsa, Bowel Hunter
-4 Disemboweling
-4 Eaten Alive
-4 Restart
-4 Fruitless Challenge
-4 Roswaal L Mathers
-4 Book of Wisdom
-4 Boss Wolgram
-4 Shamack
-4 Encased in Ice
-4 Felix Argyle
-4 Erasure
-4 The White Whale
-4 Twin Shields
-4 Conversation Mirror
-4 Broadcast System
-4 Sin Archbishops of Gluttony
-4 Courtesan Bears
-4 Headshot
-4 Land Dragon
-4 Involuntary Growth
-4 Forgotten
-4 Sipon
-4 Beako, Adorable Protector
-4 Augria Sand Dunes
-4 Appa Merchant
-4 Regulus Corneas
-4 Spirit Barrier
-4 Puck, Cute Companion
-4 Puck, Beast of The End
-4 Garfiel Tinzel
-4 Garf, Golden Tiger
-4 Garf, Golden Tiger
+[Common(5)]
+4 Milk
+4 Cat Toy
+[Uncommon(5)]
+4 La Soleil
+[Rare(3)]
+4 Chocola & Vanilla
+4 Maple & Cinnamon
+4 Coconut & Azuki
+4 Fraise
+4 Shigure Minaduki
+[Mythic(2)]
+4 Kashou Minaduki

@@ -97,7 +97,7 @@ Whenever you target a creature for the first time each turn, you get an experien
         <pt>5/5</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Bungee Gum—Whenever Hisoka attacks, look at the defending player’s hand. You may exile a nonland card from it face down.  You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell.           </text>
+      <text>Bungee Gum — Whenever Hisoka attacks, look at the defending player’s hand. You may exile a nonland card from it face down.  You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell.           </text>
     </card>
     <card>
       <name>Isaac Netero</name>
@@ -111,9 +111,9 @@ Whenever you target a creature for the first time each turn, you get an experien
         <pt>8/8</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Flying, lifelink, vigilance
-100-Type Guanyin Bodhisattva—Isaac Netero can block 100 creatures.
-Zero Hand—XX, {T}: Isaac Netero deals 2^X damage to target opponent. You lose twice X life.</text>
+      <text>Flying, vigilance
+100-Type Guanyin Bodhisattva — Isaac Netero can block 100 creatures.
+Zero Hand — XX, {T}: Isaac Netero deals 2^X damage to target opponent. You lose twice X life.</text>
     </card>
     <card>
       <name>Noggin-Lugging Tortoise</name>
@@ -209,7 +209,7 @@ When Kiriko is turned face up, it gains +2/+0 and first strike until end of turn
     </card>
     <card>
       <name>Hemotrophic Butterfly</name>
-      <set rarity="common"></set>
+      <set rarity="rare"></set>
       <prop>
         <colors>B</colors>
         <manacost>2B</manacost>
@@ -249,7 +249,8 @@ When this creature enters, create a 1/1 blue Fish creature token.</text>
         <maintype>Land</maintype>
       </prop>
       <tablerow>0</tablerow>
-      <text>{T}: Add {G} or {B}.
+      <text>Bira Fields enters tapped.
+{T}: Add {G} or {B}.
 BB, {T}: Target creature you control gains “Whenever this creature dies, draw a card”. Sacrifice that creature at the beginning of the next end step.</text>
     </card>
     <card>
@@ -368,7 +369,7 @@ Draw a card.</text>
     </card>
     <card>
       <name>Arena Fighters</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>R</colors>
         <manacost>2R</manacost>
@@ -452,7 +453,7 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
     </card>
     <card>
       <name>Illumi, Total Control</name>
-      <set rarity="common"></set>
+      <set rarity="mythic"></set>
       <prop>
         <colors>U</colors>
         <manacost>2UUU</manacost>
@@ -468,7 +469,7 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
     </card>
     <card>
       <name>Kalluto, the Serpent&apos;s Bite</name>
-      <set rarity="common"></set>
+      <set rarity="rare"></set>
       <prop>
         <colors>UR</colors>
         <manacost>2UR</manacost>
@@ -479,12 +480,12 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
       </prop>
       <tablerow>2</tablerow>
       <text>1U: Create a 0/1 colorless Construct artifact creature token.
-Sacrifice two artifact tokens: Draw a card.
+Sacrifice three artifacts: Draw a card.
 1UR, Sacrifice X artifact tokens: Kalluto deals X damage divided evenly, rounded down, among any number of targets.</text>
     </card>
     <card>
       <name>Silva, Head of the Zoldyck</name>
-      <set rarity="common"></set>
+      <set rarity="mythic"></set>
       <prop>
         <colors>R</colors>
         <manacost>5RR</manacost>
@@ -661,18 +662,17 @@ When The Great Stamp is dealt combat damage by a creature with first strike, des
     </card>
     <card>
       <name>Eleven Black Children</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
-        <manacost>2W</manacost>
-        <cmc>3</cmc>
+        <manacost>1W</manacost>
+        <cmc>2</cmc>
         <type>Creature - Elemental </type>
         <maintype>Creature</maintype>
         <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>First strike
-2W: Create a token that’s a copy of this creature without this ability.
+      <text>3W: Create a token that’s a copy of this creature without this ability.
 This creature gets +1/+0 for each other creature named Eleven Black Children you control.</text>
     </card>
     <card>
@@ -688,7 +688,7 @@ This creature gets +1/+0 for each other creature named Eleven Black Children you
       </prop>
       <tablerow>2</tablerow>
       <text>Ren 3 (At the beginning of your upkeep, add three {W}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-When Nostrade Bodyguard attacks, populate. (Create a token that’s a copy of a creature token you control.)</text>
+When Nostrade Bodyguard attacks, you may pay {4}, if you do, populate. (Create a token that’s a copy of a creature token you control.)</text>
     </card>
     <card>
       <name>Chrollo Lucilfer, No 0</name>
@@ -697,7 +697,7 @@ When Nostrade Bodyguard attacks, populate. (Create a token that’s a copy of a 
         <colors>WUBRG</colors>
         <manacost>WUBRG</manacost>
         <cmc>5</cmc>
-        <type>Legendary Creature - Human Rogue </type>
+        <type>Legendary Creature - Human Spider </type>
         <maintype>Creature</maintype>
         <pt>5/4</pt>
       </prop>
@@ -709,7 +709,7 @@ WUBRG: Put a bandit counter on target creature.              </text>
     </card>
     <card>
       <name>Risky Dice</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors></colors>
         <manacost>2</manacost>
@@ -719,7 +719,7 @@ WUBRG: Put a bandit counter on target creature.              </text>
       </prop>
       <tablerow>1</tablerow>
       <text>{T}: Roll a d20.
-1 | You lose 10 life.
+1 | You lose 9 life.
 2-20 | Add one mana of any color.</text>
     </card>
     <card>
@@ -735,6 +735,128 @@ WUBRG: Put a bandit counter on target creature.              </text>
       <tablerow>1</tablerow>
       <text>Equipped creature has hexproof and “{5}: Destroy target enchantment. Activate only as a sorcery.”
 Equip {2}</text>
+    </card>
+    <card>
+      <name>Kurapika, Chain Warden</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>4W</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Mercenary </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Lifelink, ren 4
+Emperor Time — At the beginning of your upkeep, you may pay 2 life. If you do, Kurapika is all colors until end of turn.
+2WWW: Create a legendary white Aura enchantment token named Chain Jail attached to target creature. The token has enchant creature and “Enchanted creature can’t attack or block and it’s activated abilities can’t be activated.”</text>
+    </card>
+    <card>
+      <name>Uvogin, No 11</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>RG</colors>
+        <manacost>3RRGG</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>8/8</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Trample, ren 6 (At the beginning of your upkeep, add six mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+Big Bang Impact — 6RRR: If Uvogin is attacking, untap him and there is an additional combat phase after this phase.</text>
+    </card>
+    <card>
+      <name>Nobunaga, No 1</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>2GG</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>5/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flash, ren 4 (At the beginning of your upkeep, add four {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+When Nobunaga enters, he fights target creature.
+{X}: Until end of turn, whenever an opponent casts a spell or activates an ability that targets a creature you control, they may pay {X}. If they don’t, counter that spell or ability. Activate only as a sorcery.</text>
+    </card>
+    <card>
+      <name>Feitan, No 2</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2BBB</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>3/5</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever Feitan is dealt damage, put that many pain counters on him.
+5BB: Remove all pain counters from Feitan. Until end of turn, Feitan gets +X/+X, where X is the number of pain counters removed. If X is 5 or higher, he gains menace until end of turn. If X is 10 or higher, each opponent loses life equal to his power.        </text>
+    </card>
+    <card>
+      <name>Machi, No 3</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>3B</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>3/5</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever an opponent activates an ability, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Nen Stitches — 4BB, {T}: Return target creature card from your graveyard to your hand.</text>
+    </card>
+    <card>
+      <name>Phinks, No 5</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>3G</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 3 (At the beginning of your upkeep, add three {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+Ripper Cyclotron — 1G: Phinks gets +1/+0 until end of turn.</text>
+    </card>
+    <card>
+      <name>Shalnark, No 6</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>UB</colors>
+        <manacost>3UB</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Autopilot — When Shalnark dies, if he had no counters on him, return him to the battlefield with three +1/+1 counters. He gains haste until end of turn. Sacrifice him at the beginning of your next end step.
+4UU: Gain control of target creature until end of turn.</text>
+    </card>
+    <card>
+      <name>Franklin, No 7</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>BR</colors>
+        <manacost>5BR</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>3/8</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can’t be zero.                 </text>
     </card>
 
     <!-->Tokens</-->
@@ -763,6 +885,19 @@ Equip {2}</text>
       </prop>
       <tablerow>2</tablerow>
       <text></text>
+      <token>1</token>
+    </card>
+    <card>
+      <name>Chain Jail</name>
+      <set></set>
+      <prop>
+        <colors>W</colors>
+        <type>Legendary Enchantment - Aura </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Enchant creature
+Enchanted creature can’t attack or block and it’s activated abilities can’t be activated.</text>
       <token>1</token>
     </card>
 

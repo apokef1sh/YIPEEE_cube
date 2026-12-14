@@ -4,60 +4,25 @@
     <set>
       <name></name>
       <longname></longname>
-      <settype>YPE</settype>
+      <settype>YP2</settype>
     </set>
   </sets>
   <cards>
 
     <card>
       <name>Emilia, Frozen Witch</name>
-      <set rarity="rare"></set>
+      <set rarity="mythic"></set>
       <prop>
         <colors>WUR</colors>
-        <manacost>URW</manacost>
-        <cmc>3</cmc>
-        <type>Legendary Snow Creature - Elf Witch </type>
+        <manacost>1URW</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Snow Creature - Elf Sorcerer </type>
         <maintype>Creature</maintype>
         <pt>3/3</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Whenever you attack with Emilia, you may pay {2}, if you do create three 1/1 blue Golem creature tokens player, tapped and attacking. 
-Sacrifice a Golem:  Target creature gains hexproof until end of turn.</text>
-    </card>
-    <card>
-      <name>Puck, Cute Companion</name>
-      <set rarity="mythic" splitterPath="/Puck, Cute Companion.jpg" ></set>
-      <prop>
-        <colors>U</colors>
-        <manacost>2U</manacost>
-        <cmc>3</cmc>
-        <type>Legendary Snow Creature - Cat Spirit </type>
-        <maintype>Creature</maintype>
-        <pt>1/2</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
-When a creature with “Emilia” in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
----
-(Back): Puck, Beast of The End</text>
-      <related attach="transform">Puck, Beast of The End</related>
-    </card>
-    <card>
-      <name>Puck, Beast of The End</name>
-      <set rarity="mythic" splitterPath="/Puck, Beast of The End.jpg" ></set>
-      <prop>
-        <colors>U</colors>
-        <manacost></manacost>
-        <cmc>3</cmc>
-        <type>Legendary Snow Creature - Cat Spirit </type>
-        <pt>10/10</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
-At the beginning of your upkeep, destroy all tapped creatures.
----
-(Front): Puck, Cute Companion</text>
-      <related attach="transform">Puck, Cute Companion</related>
+      <text>Whenever you attack with Emilia, you may pay {2}, if you do create three 1/1 blue Golem creature tokens, that are tapped and attacking.
+Sacrifice a Golem:  Target creature gains your choice of first strike or hexproof. Activate only once each turn.</text>
     </card>
     <card>
       <name>Julius Juukulius, Spirit Knight</name>
@@ -71,11 +36,11 @@ At the beginning of your upkeep, destroy all tapped creatures.
         <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>At the beginning of your combat create a 1/1 white spirit token.
-Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once per a turn.            </text>
+      <text>At the beginning of your combat create a 0/1 white spirit token.
+Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once each turn.            </text>
     </card>
     <card>
-      <name>Beatrice, Stubborn Spirit</name>
+      <name>Stubborn Spirit Girl</name>
       <set rarity="common"></set>
       <prop>
         <colors>U</colors>
@@ -86,22 +51,22 @@ Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is tr
         <pt>1/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>When Beatrice, Stubborn Spirit enters the battlefield,  return target creature to its owner’s hand.
-Whenever Beatrice, Stubborn Spirit becomes the target of a spell, she phases out.</text>
+      <text>When Stubborn Spirit Girl enters the battlefield,  return target creature to its owner’s hand.
+Whenever Stubborn Spirit Girl becomes the target of a spell, she phases out.</text>
     </card>
     <card>
       <name>Reinhardt, Sword Saint</name>
       <set rarity="mythic"></set>
       <prop>
         <colors>W</colors>
-        <manacost>3WWW</manacost>
-        <cmc>6</cmc>
+        <manacost>4WWW</manacost>
+        <cmc>7</cmc>
         <type>Legendary Creature - Human Knight </type>
         <maintype>Creature</maintype>
         <pt>6/6</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Flash, Flying, Triple strike, Indestructible, Vigilance.
+      <text>Flash, flying, triple strike, indestructible, vigilance. (This creature deals first-strike, regular, and last-strike combat damage.)
 Whenever Reinhardt, Sword Saint dies, return him to your hand instead. </text>
     </card>
     <card>
@@ -126,12 +91,12 @@ Return by Death — Whenever Subaru dies, you get an experience counter. Return 
         <colors></colors>
         <manacost></manacost>
         <cmc>0</cmc>
-        <type>Legendary Snow Land</type>
+        <type>Legendary Snow Land - Forest </type>
         <maintype>Land</maintype>
       </prop>
       <tablerow>0</tablerow>
-      <text>{T}: Add {U}
-{1}, {T}: Put a Stun counter on target creature</text>
+      <text>{T}: Add {G} or {U}
+{U}, {T}: Put a Stun counter on target creature</text>
     </card>
     <card>
       <name>Betelgeuse Romanée-Conti</name>
@@ -146,7 +111,7 @@ Return by Death — Whenever Subaru dies, you get an experience counter. Return 
       </prop>
       <tablerow>2</tablerow>
       <text>Shadow (This creature can block or be blocked by only creatures with shadow.)
-When Betelgeuse enters the battlefield, up to nine target creatures you control become cultists in addition to their other types.
+When Betelgeuse enters the battlefield, you may choose up to nine creatures you control, they become cultists in addition to their other types.
 Whenever Betelgeuse would die, you may sacrifice another cultist instead.</text>
     </card>
     <card>
@@ -161,7 +126,7 @@ Whenever Betelgeuse would die, you may sacrifice another cultist instead.</text>
         <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>{B}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isn’t. Instead tap it, remove all damage from it, and remove it from combat.)
+      <text>{B}, {T}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isn’t. Instead tap it, remove all damage from it, and remove it from combat.)
 When this creature is sacrificed, draw a card</text>
     </card>
     <card>
@@ -191,7 +156,8 @@ When this creature is sacrificed, draw a card</text>
       </prop>
       <tablerow>2</tablerow>
       <text>{T}: Create a 0/1 white spirit creature token 
-Tap X Spirits: Emilia gets +X/+X until end of turn. Activate this ability once a turn.</text>
+Tap X Spirits: Emilia gets +X/+X until end of turn. Activate only once each turn.
+(Emilia, Spirit User is a Royal Candidate)      </text>
     </card>
     <card>
       <name>Explode Oneself</name>
@@ -245,7 +211,7 @@ Enchanted creature can block as if it is untapped.</text>
         <colors>R</colors>
         <manacost>2RR</manacost>
         <cmc>4</cmc>
-        <type>Legendary Creature - Oni </type>
+        <type>Legendary Creature - Oni Maid </type>
         <maintype>Creature</maintype>
         <pt>4/4</pt>
       </prop>
@@ -260,7 +226,7 @@ If there is another Oni on the battlefield, Rem gets +2/+2 and trample.</text>
         <colors>U</colors>
         <manacost>1U</manacost>
         <cmc>2</cmc>
-        <type>Legendary Creature - Oni </type>
+        <type>Legendary Creature - Oni Maid </type>
         <maintype>Creature</maintype>
         <pt>2/2</pt>
       </prop>
@@ -270,7 +236,7 @@ If there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.</text
     </card>
     <card>
       <name>Sirius Romanée-Conti</name>
-      <set rarity="rare"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>UB</colors>
         <manacost>2UB</manacost>
@@ -301,8 +267,8 @@ As long as Sirius is paired with a creature both creatures get “When this crea
 BG: Each opponent mills 3 cards. For each creature card milled this way create a 1/1 green Insect creature token.</text>
     </card>
     <card>
-      <name>Otto Suwen</name>
-      <set rarity="rare"></set>
+      <name>Bug Boy</name>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>G</colors>
         <manacost>1G</manacost>
@@ -321,7 +287,7 @@ BG: Each opponent mills 3 cards. For each creature card milled this way create a
         <colors>G</colors>
         <manacost>1G</manacost>
         <cmc>2</cmc>
-        <type>Creature - Human Beast </type>
+        <type>Legendary Creature - Human Beast Maid </type>
         <maintype>Creature</maintype>
         <pt>2/2</pt>
       </prop>
@@ -331,7 +297,7 @@ If this Frederica Baumann was kicked, she enters with three +1/+1 counters and g
     </card>
     <card>
       <name>Garfiel Tinzel</name>
-      <set rarity="uncommon"></set>
+      <set rarity="rare"></set>
       <prop>
         <colors>M</colors>
         <manacost>2RG</manacost>
@@ -344,12 +310,12 @@ If this Frederica Baumann was kicked, she enters with three +1/+1 counters and g
       <text>Haste
 When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
 Sacrifice a land: Garfiel gains indestructible until end of turn.
-2RRGG: Transform Garfiel
+2RRGG: Transform Garfiel.
 --- 
 </text>
     </card>
     <card>
-      <name>Petra Leyte</name>
+      <name>Village Kids</name>
       <set rarity="common"></set>
       <prop>
         <colors>G</colors>
@@ -357,7 +323,7 @@ Sacrifice a land: Garfiel gains indestructible until end of turn.
         <cmc>1</cmc>
         <type>Creature - Human </type>
         <maintype>Creature</maintype>
-        <pt></pt>
+        <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>{T}: Add {G}
@@ -365,14 +331,14 @@ Sacrifice a land: Garfiel gains indestructible until end of turn.
     </card>
     <card>
       <name>Elsa, Bowel Hunter</name>
-      <set rarity="uncommon"></set>
+      <set rarity="mythic"></set>
       <prop>
         <colors>B</colors>
         <manacost>5BB</manacost>
         <cmc>7</cmc>
         <type>Legendary Creature - Human </type>
         <maintype>Creature</maintype>
-        <pt>5/3</pt>
+        <pt>5/4</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Deathtouch
@@ -466,7 +432,7 @@ Whenever you cast a non-creature spell choose one that hasn’t been chosen this
       <tablerow>1</tablerow>
       <text>You may look a the top of your library at any time.
 You can play the top card of your library.
-{T}: Draw a card</text>
+{2}, {T}: Draw a card</text>
     </card>
     <card>
       <name>Boss Wolgram</name>
@@ -503,8 +469,8 @@ When this creature enters or becomes monstrous, create two 3/3 green beast creat
       <set rarity="common"></set>
       <prop>
         <colors>U</colors>
-        <manacost>1U</manacost>
-        <cmc>2</cmc>
+        <manacost>U</manacost>
+        <cmc>1</cmc>
         <type>Enchantment - Aura </type>
         <maintype>Enchantment</maintype>
       </prop>
@@ -518,32 +484,20 @@ Enchanted creature doesn’t untap during its controllers untap step.
       <name>Felix Argyle</name>
       <set rarity="rare"></set>
       <prop>
-        <colors>W</colors>
-        <manacost>W</manacost>
-        <cmc>1</cmc>
+        <colors>WB</colors>
+        <manacost>1WB</manacost>
+        <cmc>3</cmc>
         <type>Legendary Creature - Human Cat Knight </type>
         <maintype>Creature</maintype>
         <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>{1}, {T}, Discard a card: Target creature gains “If this creature would be destroyed, regenerate it” until the end of your next turn.</text>
-    </card>
-    <card>
-      <name>Erasure</name>
-      <set rarity="common"></set>
-      <prop>
-        <colors>W</colors>
-        <manacost>3W</manacost>
-        <cmc>4</cmc>
-        <type>Instant</type>
-        <maintype>Instant</maintype>
-      </prop>
-      <tablerow>3</tablerow>
-      <text>Exile target creature.</text>
+      <text>At the beginning of every end step, if three or more creatures died this turn, return a creature card that was put there this turn to your hand.
+Whenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              </text>
     </card>
     <card>
       <name>The White Whale</name>
-      <set rarity="uncommon"></set>
+      <set rarity="rare"></set>
       <prop>
         <colors>W</colors>
         <manacost>5WW</manacost>
@@ -587,7 +541,7 @@ Equip {2}</text>
     </card>
     <card>
       <name>Broadcast System</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors></colors>
         <manacost>3</manacost>
@@ -596,12 +550,12 @@ Equip {2}</text>
         <maintype>Artifact</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>Non-legendary creatures you control get +1/+1.
+      <text>{T}: Non-legendary creatures you control get +1/+1 until end of turn.
 {T}: Add one mana of any color.</text>
     </card>
     <card>
       <name>Sin Archbishops of Gluttony</name>
-      <set rarity="uncommon"></set>
+      <set rarity="rare"></set>
       <prop>
         <colors>WUB</colors>
         <manacost>2WUB</manacost>
@@ -615,7 +569,7 @@ Equip {2}</text>
 This creature has all activated abilities of all creature cards in exile with memory counters on them.       </text>
     </card>
     <card>
-      <name>Courtesan Bears</name>
+      <name>Courtesan Bear</name>
       <set rarity="common"></set>
       <prop>
         <colors>G</colors>
@@ -697,10 +651,10 @@ Whenever a legendary creature dies, you get an experience counter.</text>
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>Tap X Spirits: Add X mana of any one color. Activate only once per a turn. </text>
+      <text>Tap X Spirits: Add X mana of any one color. Activate only each turn. </text>
     </card>
     <card>
-      <name>Beako, Adorable Protector</name>
+      <name>Beatrice, Adorable Protector</name>
       <set rarity="rare"></set>
       <prop>
         <colors>U</colors>
@@ -711,7 +665,7 @@ Whenever a legendary creature dies, you get an experience counter.</text>
         <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>{T}, {U}: Return target creature to its owners hand.
+      <text>{U}, {T}: Return target creature to its owners hand.
 2U, {T}:Target creature phases out. (Treat it and anything attached to it as though they don’t exist until its controller’s next turn.)</text>
     </card>
     <card>
@@ -727,7 +681,7 @@ Whenever a legendary creature dies, you get an experience counter.</text>
       <tablerow>0</tablerow>
       <text>This land enters tapped.
 {T}: Add {W} or {B}.
-3WW, {T}: Creatures can’t attack until end of turn. </text>
+4WW, {T}, Sacrifice Augria Sand Dunes: Creatures can’t attack until the beginning of your next turn. </text>
     </card>
     <card>
       <name>Appa Merchant</name>
@@ -741,7 +695,7 @@ Whenever a legendary creature dies, you get an experience counter.</text>
         <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Whenever another creature enters, you may pay {G}. If you do, create a Food token.</text>
+      <text>Whenever another creature enters the battlefield under your opponents control, you may pay {G}. If you do, create a Food token.</text>
     </card>
     <card>
       <name>Regulus Corneas</name>
@@ -750,7 +704,7 @@ Whenever a legendary creature dies, you get an experience counter.</text>
         <colors>W</colors>
         <manacost>2W</manacost>
         <cmc>3</cmc>
-        <type>Legnedary Creature - Human </type>
+        <type>Legendary Creature - Human </type>
         <maintype>Creature</maintype>
         <pt>3/1</pt>
       </prop>
@@ -793,9 +747,9 @@ At the beginning of your upkeep, destroy all tapped creatures.</text>
     </card>
     <card>
       <name>Puck, Beast of The End</name>
-      <set rarity="mythic"></set>
+      <set rarity=""></set>
       <prop>
-        <colors>M</colors>
+        <colors>U</colors>
         <manacost></manacost>
         <cmc>0</cmc>
         <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
@@ -809,56 +763,335 @@ At the beginning of your upkeep, destroy all tapped creatures.
 </text>
     </card>
     <card>
-      <name>Garfiel Tinzel</name>
-      <set rarity="uncommon" splitterPath="/Garfiel Tinzel.jpg" ></set>
-      <prop>
-        <colors>RG</colors>
-        <manacost>2RG</manacost>
-        <cmc>4</cmc>
-        <type>Legendary Creature - Human Beast </type>
-        <maintype>Creature</maintype>
-        <pt>2/2</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>Haste
-When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
-Sacrifice a land: Garfiel gains indestructible until end of turn.
-2RRGG: Transform Garfiel
----
-(Back): Garf, Golden Tiger</text>
-      <related attach="transform">Garf, Golden Tiger</related>
-    </card>
-    <card>
       <name>Garf, Golden Tiger</name>
-      <set rarity="uncommon" splitterPath="/Garf, Golden Tiger.jpg" ></set>
-      <prop>
-        <colors>G</colors>
-        <manacost></manacost>
-        <cmc>4</cmc>
-        <type>Legendary Creature - Cat Beast </type>
-        <pt>5/5</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>Trample
-When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.
----
-(Front): Garfiel Tinzel</text>
-      <related attach="transform">Garfiel Tinzel</related>
-    </card>
-    <card>
-      <name>Garf, Golden Tiger</name>
-      <set rarity="uncommon"></set>
+      <set rarity=""></set>
       <prop>
         <colors>RG</colors>
         <manacost></manacost>
         <cmc>0</cmc>
         <type>Legendary Creature - Cat Beast </type>
         <maintype>Creature</maintype>
-        <pt>2/2</pt>
+        <pt>4/4</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Trample
 When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.</text>
+    </card>
+    <card>
+      <name>Felt, Blessed by the Wind </name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>1R</manacost>
+        <cmc>2</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>1/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Haste
+Whenever Felt deals combat damage to a player gain control of artifact that player control’s until end of turn. Untap it. If that player doesn’t control an artifact create a Treasure instead.</text>
+    </card>
+    <card>
+      <name>Royal Insignia</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>As an additional cost to cast Royal Insignia, reveal a Royal Candidate card from your hand. (Royal Candidates include: Anastasia, Crusch, Emilia, Felt and Priscilla).
+{T}: Add one mana of any color.</text>
+    </card>
+    <card>
+      <name>Preistella</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>This land enters tapped.
+{T}: Add {U} or {W}.
+UUU, {T}: Tap all non-legendary creatures.</text>
+    </card>
+    <card>
+      <name>Arlam</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land - Town </type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {C}
+{T}, Sacrifice Arlam: Search your library for a basic Forest, Mountain or Swamp card, put it onto the battlefield tapped.</text>
+    </card>
+    <card>
+      <name>Loothouse</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>This land enters tapped.
+{T}: Add {R}
+{3}, {T}, Sacrifice a nontoken artifact: Create X+1 Treasures where X is the mana value of the sacrificed artifact.</text>
+    </card>
+    <card>
+      <name>Lv1 Goons</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>R</manacost>
+        <cmc>1</cmc>
+        <type>Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>2/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Kicker 2R
+When Lv.1 Goons enters the battlefield, it deals 1 damage to target creature. If it was kicked, also gain control of target artifact.</text>
+    </card>
+    <card>
+      <name>Old Man Rom</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>2R</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>4/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>{T}, Sacrifice a nontoken artifact: Create Treasures equal to the artifact’s mana value.</text>
+    </card>
+    <card>
+      <name>Anastasia Hoshin</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>UR</colors>
+        <manacost>2UR</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>1/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>{T}, Sacrifice a Treasure: Gain control of target permanent until end of turn.
+{T}, Sacrifice five Treasures: Gain control of target permanent.         </text>
+    </card>
+    <card>
+      <name>EMT</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>UU</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Counter target instant, sorcery or activated ability.</text>
+    </card>
+    <card>
+      <name>Helpful Handkerchief</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>1</manacost>
+        <cmc>1</cmc>
+        <type>Artifact - Equipment </type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Equipped creature gets +1/+0 and “{1}: Sacrifice this creature.”
+Equip {1}</text>
+    </card>
+    <card>
+      <name>Gospel</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>2</manacost>
+        <cmc>2</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>{T}: Add {C}. If you control a cultist, instead add one mana of any color.</text>
+    </card>
+    <card>
+      <name>Crusch Karsten</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WRG</colors>
+        <manacost>3RGW</manacost>
+        <cmc>6</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>3/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Reach
+During your combat phase, your opponents can’t cast spells or activate abilities of creatures.
+Other creatures you control get +1/+1 and have haste.</text>
+    </card>
+    <card>
+      <name>Otto Suwen</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>WG</colors>
+        <manacost>1GW</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>At the beginning of each players upkeep choose one —
+• That player draws a card.
+• That player creates two Treasure tokens.
+• That player creates a two 1/1 green insect creature tokens.</text>
+    </card>
+    <card>
+      <name>Cut a Deal</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>1W</manacost>
+        <cmc>2</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Counter target spell that targets a permanent you control. That spell’s controller chooses a nonbasic card from your sideboard and adds it to their hand.</text>
+    </card>
+    <card>
+      <name>Roswaal Manor</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>This land enters tapped.
+{T}: Add {R} or {U} or {B}
+4UR, {T}, Sacrifice this land: Search your library for a Maid creature card, reveal it and put it into your hand.</text>
+    </card>
+    <card>
+      <name>Royal Capital</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land - Town </type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {C}
+{1}, {T}: Add one mana of any color</text>
+    </card>
+    <card>
+      <name>Witch&apos;s Graveyard</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>This land enters tapped.
+{T}: Add {W} or {U} or {R}
+4URW, {T}, Sacrifice this land: Search your library for a Sorcerer creature card, reveal it and put it into your hand.</text>
+    </card>
+    <card>
+      <name>Echidna, Witch of Greed</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WUB</colors>
+        <manacost>1WUB</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Sorcerer </type>
+        <maintype>Creature</maintype>
+        <pt>2/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>At the beginning of your upkeep, each opponent reveals a random card from their hand. Exile them until end of turn. You may play those cards as long as they remain exiled.</text>
+    </card>
+    <card>
+      <name>Shaula</name>
+      <set rarity=""></set>
+      <prop>
+        <colors>BR</colors>
+        <manacost>BR</manacost>
+        <cmc>2</cmc>
+        <type>Legendary Creature - Scorpion </type>
+        <maintype>Creature</maintype>
+        <pt></pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature enters you may destroy target creature without haste.</text>
+    </card>
+    <card>
+      <name>Pricilla</name>
+      <set rarity=""></set>
+      <prop>
+        <colors>BR</colors>
+        <manacost>BR</manacost>
+        <cmc>2</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt></pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text></text>
+    </card>
+    <card>
+      <name>Petra Leyte</name>
+      <set rarity=""></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Creature - Human Maid </type>
+        <maintype>Creature</maintype>
+        <pt></pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text></text>
+    </card>
+    <card>
+      <name>Lilianna Masquerade</name>
+      <set rarity=""></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type></type>
+        <maintype></maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text></text>
     </card>
 
     <!-->Tokens</-->

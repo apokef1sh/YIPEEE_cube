@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_carddatabase version="4">
+  <sets>
+    <set>
+      <name></name>
+      <longname></longname>
+      <settype>YP2</settype>
+    </set>
+  </sets>
+  <cards>
+
+    <card>
+      <name>Kashou Minaduki</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WUBRG</colors>
+        <manacost>WUBRG</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>1/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Landfall — Create a Food token.
+Cats you control have haste.
+{T}: Target opponent gains control of target food you control. Create a treasure token.</text>
+    </card>
+    <card>
+      <name>Chocola &amp; Vanilla</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WB</colors>
+        <manacost>3WB</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Cat Maid </type>
+        <maintype>Creature</maintype>
+        <pt>0/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Affinity for Humans (This spell costs {1} less to cast for each Human you control.)
+When Chocola &amp; Vanilla enter the battlefield, create a food token
+Other Cats you control get +2/+2.
+{T}, Sacrifice a Food: Draw 2 Cards.</text>
+    </card>
+    <card>
+      <name>Maple &amp; Cinnamon</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>UG</colors>
+        <manacost>3GU</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Cat Maid </type>
+        <maintype>Creature</maintype>
+        <pt>0/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ward {2}
+When Maple &amp; Cinnamon enter the battlefield, create a Food token.
+Whenever another Cat you control becomes tapped, untap Maple &amp; Cinnamon. 
+{T}, Sacrifice a Food: Put a +1/+1 counter on up to 2 target creatures.</text>
+    </card>
+    <card>
+      <name>Coconut &amp; Azuki</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>RG</colors>
+        <manacost>3RG</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Cat Maid </type>
+        <maintype>Creature</maintype>
+        <pt>5/5</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When Coconut &amp; Azuki enter the battlefield, create a Food token, then Coconut &amp; Azuki fights target creature.
+{T}, Sacrifice a Food: Coconut &amp; Azuki deals 3 damage to any target.</text>
+    </card>
+    <card>
+      <name>Fraise</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WR</colors>
+        <manacost>3RW</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Cat Maid </type>
+        <maintype>Creature</maintype>
+        <pt>0/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever a nonartifact causes you to sacrifice a Food, create a Food token.</text>
+    </card>
+    <card>
+      <name>La Soleil</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary land</type>
+        <maintype>land</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>This land enters tapped.
+{T}: Add one mana of any colour to your mana pool.
+{3}, {T}: Create a Food Token.</text>
+    </card>
+    <card>
+      <name>Shigure Minaduki</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)
+WUBRG, {T}: Search your Library for a Cat card, reveal it then put that card in your hand, then shuffle.</text>
+    </card>
+    <card>
+      <name>Milk</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>WG</colors>
+        <manacost>GW</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Cat </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever a Cat enters the battlefield, gain 2 life.</text>
+    </card>
+    <card>
+      <name>Cat Toy</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>3</manacost>
+        <cmc>3</cmc>
+        <type>Artifact - Equipment </type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Whenever equipped creature attacks, put a stun counter on it.
+{2}: Attach Cat Toy to target creature an opponent controls. Activate only as a sorcery.</text>
+    </card>
+
+    <!-->Tokens</-->
+
+
+  </cards>
+</cockatrice_carddatabase>

@@ -7,6 +7,7 @@ class Card:
         self.subtypes = ""
         self.oracle_text = ""
         self.pt = ""
+        self.rarity = ""
 
     def __str__(self):
         return f"name: {card.name}, manacost: {card.manacost}, type: {card.type}, subtypes: {card.subtypes}, oracle text: {card.oracle_text}"
@@ -30,9 +31,11 @@ cards = []
 for new_card in filetext.split("<card>")[1:]:
     print("new card")
     card = Card()
-    card.name = new_card.split("<name>")[1].split("</name>")[0].replace("&apos;", "").replace("Ã©", "é")
+    card.name = new_card.split("<name>")[1].split("</name>")[0].replace("&apos;", "").replace("Ã©", "é").replace(" No ", " No. ").replace("&amp;", "&")
     if "<manacost>" in new_card:
         card.manacost = new_card.split("<manacost>")[1].split("</manacost>")[0]
+    if "<set rarity=" in new_card:
+        card.rarity = new_card.split("<set rarity=\"")[1].split("\">")[0]
     types = new_card.split("<type>")[1].split("</type>")[0].replace(" //", "").split()
     if ("-" in types):
         card.type = " ".join(types[:(types.index("-"))])
@@ -92,9 +95,21 @@ for card in cards:
     if not cards[len(cards)-1] == card:
         fulltext = fulltext + ","
 fulltext = fulltext + """\n]
-[MainSlot]\n"""
+[Common(5)]\n"""
 for card in cards:
-    if "Token" not in card.type:
+    if "Token" not in card.type and card.rarity == "common":
+        fulltext = fulltext +f"4 {card.name}\n"
+fulltext = fulltext + """[Uncommon(5)]\n"""
+for card in cards:
+    if "Token" not in card.type and card.rarity == "uncommon":
+        fulltext = fulltext +f"4 {card.name}\n"
+fulltext = fulltext + """[Rare(3)]\n"""
+for card in cards:
+    if "Token" not in card.type and card.rarity == "rare":
+        fulltext = fulltext +f"4 {card.name}\n"
+fulltext = fulltext + """[Mythic(2)]\n"""
+for card in cards:
+    if "Token" not in card.type and card.rarity == "mythic":
         fulltext = fulltext +f"4 {card.name}\n"
 # print(fulltext)
 with open("draftmanceroutput.txt", "w", encoding="utf-8") as draftmancerfile:
