@@ -4,7 +4,7 @@
     <set>
       <name></name>
       <longname></longname>
-      <settype>YPE</settype>
+      <settype>YP2</settype>
     </set>
   </sets>
   <cards>
@@ -277,7 +277,7 @@ BB, {T}: Target creature you control gains “Whenever this creature dies, draw 
         <cmc>2</cmc>
         <type>Creature - Beast </type>
         <maintype>Creature</maintype>
-        <pt>2/1</pt>
+        <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Haste, double strike
@@ -407,7 +407,7 @@ Whenever a creature dealt damage by this creature this turn dies, create a Treas
         <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Persist, ren 3 (At the beginning of your upkeep, add three {U}. Spend this mana only to activate abilities. This mana lasts until end of turn.)</text>
+      <text>Ren 3 (At the beginning of your upkeep, add three {U}. Spend this mana only to activate abilities. This mana lasts until end of turn.)</text>
     </card>
     <card>
       <name>Awakened Nen</name>
@@ -464,7 +464,7 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
       </prop>
       <tablerow>2</tablerow>
       <text>Whenever a creature you control but don’t own dies, draw a card.
-3UU: When target creature dies this turn, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.
+3U: When target creature an opponent controls dies this turn, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.
 4UUU: Gain control of target creature.</text>
     </card>
     <card>
@@ -505,7 +505,7 @@ Sacrifice three artifacts: Draw a card.
         <colors>R</colors>
         <manacost>2R</manacost>
         <cmc>3</cmc>
-        <type>Creature - Chimera Insect </type>
+        <type>Creature - Chimera Ant Fish </type>
         <maintype>Creature</maintype>
         <pt>3/1</pt>
       </prop>
@@ -776,11 +776,10 @@ Big Bang Impact — 6RRR: If Uvogin is attacking, untap him and there is an addi
         <cmc>4</cmc>
         <type>Legendary Creature - Human Spider </type>
         <maintype>Creature</maintype>
-        <pt>5/3</pt>
+        <pt>5/2</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Flash, ren 4 (At the beginning of your upkeep, add four {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-When Nobunaga enters, he fights target creature.
 {X}: Until end of turn, whenever an opponent casts a spell or activates an ability that targets a creature you control, they may pay {X}. If they don’t, counter that spell or ability. Activate only as a sorcery.</text>
     </card>
     <card>
@@ -796,7 +795,7 @@ When Nobunaga enters, he fights target creature.
       </prop>
       <tablerow>2</tablerow>
       <text>Whenever Feitan is dealt damage, put that many pain counters on him.
-5BB: Remove all pain counters from Feitan. Until end of turn, Feitan gets +X/+X, where X is the number of pain counters removed. If X is 5 or higher, he gains menace until end of turn. If X is 10 or higher, each opponent loses life equal to his power.        </text>
+Pain Packer — 5BB: Remove all pain counters from Feitan. Until end of turn, Feitan gets +X/+X, where X is the number of pain counters removed. If X is 5 or higher, he gains menace until end of turn. If X is 10 or higher, each opponent loses life equal to his power.        </text>
     </card>
     <card>
       <name>Machi, No 3</name>
@@ -807,7 +806,7 @@ When Nobunaga enters, he fights target creature.
         <cmc>4</cmc>
         <type>Legendary Creature - Human Spider </type>
         <maintype>Creature</maintype>
-        <pt>3/5</pt>
+        <pt>3/4</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Whenever an opponent activates an ability, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
@@ -840,7 +839,7 @@ Ripper Cyclotron — 1G: Phinks gets +1/+0 until end of turn.</text>
         <pt>3/3</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Autopilot — When Shalnark dies, if he had no counters on him, return him to the battlefield with three +1/+1 counters. He gains haste until end of turn. Sacrifice him at the beginning of your next end step.
+      <text>Autopilot — When Shalnark dies, if he had no counters on him, return him to the battlefield under your control with three +1/+1 counters. He gains haste until end of turn. Sacrifice him at the beginning of your next end step.
 4UU: Gain control of target creature until end of turn.</text>
     </card>
     <card>
@@ -857,6 +856,314 @@ Ripper Cyclotron — 1G: Phinks gets +1/+0 until end of turn.</text>
       <tablerow>2</tablerow>
       <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can’t be zero.                 </text>
+    </card>
+    <card>
+      <name>Shizuku, No 8</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WB</colors>
+        <manacost>2WB</manacost>
+        <cmc>4</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Create Blinky, a legendary 1/1 black Construct enchantment creature token with “When this creature enters, exile all other artifacts and enchantments until this creature leaves the battlefield. Put a +1/+1 counter on this creature for each card exiled this way.”       </text>
+    </card>
+    <card>
+      <name>Rising Sun</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>2/R2/R</manacost>
+        <cmc>4</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Until end of turn, target creature gains “Exhaust — {32/R}: Destroy all creatures. This creature deals damage equal to the combined power of those creatures to any target.” (Activate each exhaust ability only once.)</text>
+    </card>
+    <card>
+      <name>Kortopi, No 12</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WU</colors>
+        <manacost>3WU</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>2/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 2 (At the beginning of your upkeep, add two mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+3WW: Create a copy of target artifact or enchantment you control, except it isn’t legendary and it’s a construct in addition to its other types. Exile it at the beginning of your next upkeep.</text>
+    </card>
+    <card>
+      <name>Pakunoda, No 9</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>WUBRG</colors>
+        <manacost>WUBRG</manacost>
+        <cmc>5</cmc>
+        <type>Legendary Creature - Human Spider </type>
+        <maintype>Creature</maintype>
+        <pt>2/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>First strike, ren 2
+Whenever a creature leaves the battlefield, if it had counters on it, put those counters on Pakunoda.
+{3}: Move a counter from Pakunoda to another target permanent.</text>
+    </card>
+    <card>
+      <name>Meteor City</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {C}.
+{4}: Exile the top card of your library. You may play that card this turn.</text>
+    </card>
+    <card>
+      <name>Chimera Ant Queen</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WUBRG</colors>
+        <manacost>2WUBRG</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Chimera Ant </type>
+        <maintype>Creature</maintype>
+        <pt>3/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Chimera Ants you control have evolve.
+Whenever a creature an opponent controls dies, if it was dealt damage this turn by a creature you control, create a token that’s a copy of it, except its a Chimera Ant in addition to its other types.</text>
+    </card>
+    <card>
+      <name>Neferpitou, Willbreaker</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>WUBRG</colors>
+        <manacost>2WUBRG</manacost>
+        <cmc>7</cmc>
+        <type>Legendary Creature - Chimera Ant Cat </type>
+        <maintype>Creature</maintype>
+        <pt>7/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Reach, ren 5
+When Neferpitou enters, each creature you don’t control loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1.
+Terpsichora — {3}: Neferpitou gets +1/+1 and flying until end of turn.</text>
+    </card>
+    <card>
+      <name>Menthuthuyoupi, Fleshrender</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>8B</manacost>
+        <cmc>9</cmc>
+        <type>Legendary Creature - Chimera Ant Shapeshifter </type>
+        <maintype>Creature</maintype>
+        <pt>9/9</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 12 (At the beginning of your upkeep, add twelve {B}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+2BBB: Youpi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put two +1/+1 counters on him.                  </text>
+    </card>
+    <card>
+      <name>Shaiapouf, Mindscraper</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>1UU</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Chimera Ant Insect </type>
+        <maintype>Creature</maintype>
+        <pt>1/2</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying, ren 2
+Spiritual Message — 4U: Look at the top three cards of target opponent’s library and exile one face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell. Put the rest on the top or bottom of their library in any order.               </text>
+    </card>
+    <card>
+      <name>Hunter License</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>3</manacost>
+        <cmc>3</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>{T}: Add {C}. If you control a Hunter, add one mana of any color instead.
+{T}: Target opponent gains control of Hunter License, then create two Treasure tokens.</text>
+    </card>
+    <card>
+      <name>NGL Village</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land - Town </type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>NGL Village enters tapped.
+{T}: Add {G} or {W}.
+3G, {T}, Sacrifice NGL Village: Destroy target artifact or enchantment. It’s controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle.</text>
+    </card>
+    <card>
+      <name>Soul of the Spider</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>WUB</colors>
+        <manacost>WUB</manacost>
+        <cmc>3</cmc>
+        <type>Enchantment</type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>When a Spider enters the battlefield under your control, you may search your library for a Spider with a different name, reveal it, and put it into your hand. </text>
+    </card>
+    <card>
+      <name>Indoor Fish</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>3U</manacost>
+        <cmc>4</cmc>
+        <type>Enchantment Creature - Fish Construct </type>
+        <maintype>Creature</maintype>
+        <pt>2/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Flying, wither
+Combat damage is dealt to Indoor Fish in the form of -1/-1 counters.
+-1/-1 counters don’t affect the power and toughness of creatures.</text>
+    </card>
+    <card>
+      <name>Squadron Leader</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>1G</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Chimera Ant </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When a Chimera Ant you control attacks, it gets +1/+1 until end of turn.</text>
+    </card>
+    <card>
+      <name>Illumi&apos;s Needle</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>U</manacost>
+        <cmc>1</cmc>
+        <type>Enchantment - Aura </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Enchant creature
+Enchanted creature can’t attack.
+Whenever enchanted creature is dealt damage, Illumi’s Needle deals that much damage to that creature’s controller.</text>
+    </card>
+    <card>
+      <name>The Reign of the Ants</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>BG</colors>
+        <manacost>2BG</manacost>
+        <cmc>4</cmc>
+        <type>Enchantment - Saga </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Search your library for a Chimera Ant card, reveal it, then put it into your hand.
+II — You may sacrifice a Food. If you do, draw two cards.
+III — Destroy all non-Chimera Ant creatures. Create a Food token for each card destroyed this way.</text>
+    </card>
+    <card>
+      <name>Greed Island SD Card</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost>1</manacost>
+        <cmc>1</cmc>
+        <type>Artifact</type>
+        <maintype>Artifact</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>{4}, {T}, Sacrifice Greed Island SD Card: Search your library for a land card, put it on the battlefield, then shuffle. Only spend mana from creatures to activate this ability.</text>
+    </card>
+    <card>
+      <name>Shiso Tree</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {G}.
+{T}, Remove a charge counter from Shiso Tree: Add one mana of any color.
+Whenever a creature enters under your control, put a charge counter on Shiso Tree.</text>
+    </card>
+    <card>
+      <name>Masadora, the Magic City</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land - Town </type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>Masadora enters tapped unless you’ve cast a noncreature spell this turn.
+{T}: Add {U} or {R}.
+{T}, Sacrifice a Treasure: Add three mana of any one color. Spend this mana only to cast instants and sorcery spells.</text>
+    </card>
+    <card>
+      <name>Lighthouse Hideout</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type> Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add {C}.
+{T}: Look at the top card of your library. You may exile it.</text>
+    </card>
+    <card>
+      <name>Harbormaster</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>4U</manacost>
+        <cmc>5</cmc>
+        <type>Creature - Human  </type>
+        <maintype>Creature</maintype>
+        <pt>3/4</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature enters, look at the top 3 cards of your library. You may reveal an instant or sorcery from among them and put it into your hand. Put the rest on the bottom of your library in any order.
+6U: Return Harbormaster to your hand.</text>
     </card>
 
     <!-->Tokens</-->
@@ -892,12 +1199,25 @@ Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Des
       <set></set>
       <prop>
         <colors>W</colors>
-        <type>Legendary Enchantment - Aura </type>
+        <type>Token Legendary Enchantment - Aura </type>
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
       <text>Enchant creature
 Enchanted creature can’t attack or block and it’s activated abilities can’t be activated.</text>
+      <token>1</token>
+    </card>
+    <card>
+      <name>Blinky</name>
+      <set></set>
+      <prop>
+        <colors>B</colors>
+        <type>Token Legendary Enchantment Creature - Construct </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When Blinky enters, exile all other artifacts and enchantments until Blinky leaves the battlefield. Put a +1/+1 counter on Blinky for each card exiled this way.</text>
       <token>1</token>
     </card>
 

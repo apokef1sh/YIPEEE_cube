@@ -9,1380 +9,6 @@
   </sets>
   <cards>
         <card>
-          <name>Emilia, Frozen Witch</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>URW</colors>
-            <manacost>1URW</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Snow Creature - Elf Sorcerer</type>
-            <maintype>Creature</maintype>
-            <pt>3/3</pt>
-            <side>front</side>
-            <coloridentity>URW</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Frozen%20Witch.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Whenever you attack with Emilia, you may pay {2}, if you do create three 1/1 blue Golem creature tokens, that are tapped and attacking.
-Sacrifice a Golem:  Target creature gains your choice of first strike or hexproof. Activate only once each turn.</text>
-        </card>
-        <card>
-          <name>Julius Juukulius, Spirit Knight</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>3W</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Human Knight</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Julius%20Juukulius%20Spirit%20Knight.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of your combat create a 0/1 white spirit token.
-Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once each turn.            </text>
-        </card>
-        <card>
-          <name>Stubborn Spirit Girl</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>1U</manacost>
-            <cmc>2</cmc>
-            <type>Creature - Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>1/2</pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Stubborn%20Spirit%20Girl.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>When Stubborn Spirit Girl enters the battlefield,  return target creature to its ownerÃ¢â‚¬â„¢s hand.
-Whenever Stubborn Spirit Girl becomes the target of a spell, she phases out.</text>
-        </card>
-        <card>
-          <name>Reinhardt, Sword Saint</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>4WWW</manacost>
-            <cmc>7</cmc>
-            <type>Legendary Creature - Human Knight</type>
-            <maintype>Creature</maintype>
-            <pt>6/6</pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Reinhardt%20Sword%20Saint.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Flash, flying, triple strike, indestructible, vigilance. (This creature deals first-strike, regular, and last-strike combat damage.)
-Whenever Reinhardt, Sword Saint dies, return him to your hand instead. </text>
-        </card>
-        <card>
-          <name>Subaru Natsuki</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>2B</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Subaru%20Natsuki.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>When Subaru enters the battlefield, if you have five or more experience counters you may search your library for a card, put that card into your hand, then shuffle.
-Return by Death Ã¢â‚¬â€ Whenever Subaru dies, you get an experience counter. Return him to the battlefield at the beginning of the next upkeep.         </text>
-        </card>
-        <card>
-          <name>Permafrost of Elior Forest</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Snow Land - Forest</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Permafrost%20of%20Elior%20Forest.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Add {G} or {U}
-{U}, {T}: Put a Stun counter on target creature</text>
-        </card>
-        <card>
-          <name>Betelgeuse Romanée-Conti</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>2BBB</manacost>
-            <cmc>5</cmc>
-            <type>Legendary Creature - Human Cultist</type>
-            <maintype>Creature</maintype>
-            <pt>3/3</pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Betelgeuse%20Romanée-Conti.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Shadow (This creature can block or be blocked by only creatures with shadow.)
-When Betelgeuse enters the battlefield, you may choose up to nine creatures you control, they become cultists in addition to their other types.
-Whenever Betelgeuse would die, you may sacrifice another cultist instead.</text>
-        </card>
-        <card>
-          <name>Finger</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>B</manacost>
-            <cmc>1</cmc>
-            <type>Creature - Cultist</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Finger.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{B}, {T}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isnÃ¢â‚¬â„¢t. Instead tap it, remove all damage from it, and remove it from combat.)
-When this creature is sacrificed, draw a card</text>
-        </card>
-        <card>
-          <name>Lesser Spirits</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>1W</manacost>
-            <cmc>2</cmc>
-            <type>Creature - Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>1/2</pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lesser%20Spirits.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of each playerÃ¢â‚¬â„¢s upkeep, you may untap this creature.</text>
-        </card>
-        <card>
-          <name>Emilia, Spirit User</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>WU</colors>
-            <manacost>WU</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Elf</type>
-            <maintype>Creature</maintype>
-            <pt>1/3</pt>
-            <side>front</side>
-            <coloridentity>WU</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Spirit%20User.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Create a 0/1 white spirit creature token 
-Tap X Spirits: Emilia gets +X/+X until end of turn. Activate only once each turn.
-(Emilia, Spirit User is a Royal Candidate)      </text>
-        </card>
-        <card>
-          <name>Explode Oneself</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>R</manacost>
-            <cmc>1</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Explode%20Oneself.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>As an additional cost to cast this spell sacrifice a creature
-Explode Oneself deals X+2 damage divided evenly, rounded down among any number of targets. Where X is the power of the sacrificed creature.</text>
-        </card>
-        <card>
-          <name>Patrashe</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>2G</manacost>
-            <cmc>3</cmc>
-            <type>Creature - Dragon Mount</type>
-            <maintype>Creature</maintype>
-            <pt>2/4</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Patrashe.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Haste
-Whenever this creature attacks while saddled, search your library for a basic land card and put it into your hand.
-Saddle 1 </text>
-        </card>
-        <card>
-          <name>Unseen Hands</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>2B</manacost>
-            <cmc>3</cmc>
-            <type>Enchantment - Aura</type>
-            <maintype>Enchantment</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Unseen%20Hands.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Enchant creature 
-Enchanted creature gets +2/+2 and has shadow. (That creature can block or be blocked by only creatures with shadow.)
-Enchanted creature can block as if it is untapped.</text>
-        </card>
-        <card>
-          <name>Rem</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>2RR</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Oni Maid</type>
-            <maintype>Creature</maintype>
-            <pt>4/4</pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Rem.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Whenever an Oni deals damage to a player, there is an additional combat phase after this phase. At the beginning of that phase untap all creatures that attacked this turn.
-If there is another Oni on the battlefield, Rem gets +2/+2 and trample.</text>
-        </card>
-        <card>
-          <name>Ram</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>1U</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Oni Maid</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ram.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>El Fura Ã¢â‚¬â€ {T}: Ram deals 1 damage to target creature or player.
-If there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.</text>
-        </card>
-        <card>
-          <name>Sirius Romanée-Conti</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>UB</colors>
-            <manacost>2UB</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Elf Cultist</type>
-            <maintype>Creature</maintype>
-            <pt>4/4</pt>
-            <side>front</side>
-            <coloridentity>UB</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sirius%20Romanée-Conti.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)
-1U:Sirius becomes paired with target creature
-As long as Sirius is paired with a creature both creatures get Ã¢â‚¬Å“When this creature dies destroy all creatures paired with this creature.Ã¢â‚¬</text>
-        </card>
-        <card>
-          <name>Capella Emerada Lugunica</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>BGU</colors>
-            <manacost>2BGU</manacost>
-            <cmc>5</cmc>
-            <type>Legendary Creature - Shapeshifter Cultist</type>
-            <maintype>Creature</maintype>
-            <pt>5/3</pt>
-            <side>front</side>
-            <coloridentity>BGU</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Capella%20Emerada%20Lugunica.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Changeling (This card is every creature type.)
-2UB: Exile target creature card from a graveyard. Create a token thatÃ¢â‚¬â„¢s a copy of it, except it is a cultist in addition to its other types.
-BG: Each opponent mills 3 cards. For each creature card milled this way create a 1/1 green Insect creature token.</text>
-        </card>
-        <card>
-          <name>Bug Boy</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>1G</manacost>
-            <cmc>2</cmc>
-            <type>Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Bug%20Boy.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of your upkeep lose 1 life and create a 1/1 green Insect creature token.</text>
-        </card>
-        <card>
-          <name>Frederica Baumann</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>1G</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Human Beast Maid</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Frederica%20Baumann.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Kicker 1W (You may pay an additional 1W as you cast this spell.)
-If this Frederica Baumann was kicked, she enters with three +1/+1 counters and gains lifelink.</text>
-        </card>
-        <card>
-          <name>Garfiel Tinzel</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>RG</colors>
-            <manacost>2RG</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Human Beast</type>
-            <maintype>Creature</maintype>
-            <pt>2/2 </pt>
-            <side>front</side>
-            <coloridentity>RG</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garfiel%20Tinzel.png">YP2</set>
-          <related attach="transform">Garf, Golden Tiger</related>
-          <tablerow>2</tablerow>
-          <text>Haste
-When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
-Sacrifice a land: Garfiel gains indestructible until end of turn.
-2RRGG: Transform Garfiel.
---- 
-</text>
-        </card>
-        <card>
-          <name>Garf, Golden Tiger</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Creature - Cat Beast</type>
-            <maintype>Creature</maintype>
-            <pt>4/4</pt>
-            <side>back</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garf%20Golden%20Tiger.png">YP2</set>
-          <related attach="transform">Garfiel Tinzel</related>
-          <tablerow>2</tablerow>
-          <text>Trample
-When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.</text>
-        </card>
-        <card>
-          <name>Village Kids</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>G</manacost>
-            <cmc>1</cmc>
-            <type>Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Village%20Kids.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Add {G}
-{T}: Give another creature +1/+1 until end of turn.</text>
-        </card>
-        <card>
-          <name>Elsa, Bowel Hunter</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>5BB</manacost>
-            <cmc>7</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>5/4</pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Elsa%20Bowel%20Hunter.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Deathtouch
-If Elsa, Bowel Hunter would be destroyed, regenerate her. (The next time this creature would be destroyed this turn, it isnÃ¢â‚¬â„¢t. Instead tap it, remove all damage from it, and remove it from combat.)
-Whenever you sacrifice another creature, you gain 1 life and draw a card.</text>
-        </card>
-        <card>
-          <name>Disemboweling</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>1B</manacost>
-            <cmc>2</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Disemboweling.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Kicker 1B (You may pay an additional 1B as you cast this spell.)
-Destroy target creature. If this spell was kicked, instead destroy up to two target creatures.</text>
-        </card>
-        <card>
-          <name>Eaten Alive</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>B</manacost>
-            <cmc>1</cmc>
-            <type>Sorcery</type>
-            <maintype>Sorcery</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Eaten%20Alive.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>As an additional cost to cast this spell, sacrifice a creature or pay 3B.
-Exile target creature or planeswalker.</text>
-        </card>
-        <card>
-          <name>Restart</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>1R</manacost>
-            <cmc>2</cmc>
-            <type>Sorcery</type>
-            <maintype>Sorcery</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Restart.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>As an additional cost to cast this spell sacrifice a creature.
-Each player discards their hand and draws seven cards.</text>
-        </card>
-        <card>
-          <name>Fruitless Challenge</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>1G</manacost>
-            <cmc>2</cmc>
-            <type>Sorcery</type>
-            <maintype>Sorcery</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Fruitless%20Challenge.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Target creature gets -2/-2 until end of turn and fights target creature you control. </text>
-        </card>
-        <card>
-          <name>Roswaal L Mathers</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>UBR</colors>
-            <manacost>2UBR</manacost>
-            <cmc>5</cmc>
-            <type>Legendary Creature - Human Sorcerer</type>
-            <maintype>Creature</maintype>
-            <pt>4/4</pt>
-            <side>front</side>
-            <coloridentity>UBR</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20L%20Mathers.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Prowess
-Whenever you cast a non-creature spell choose one that hasnÃ¢â‚¬â„¢t been chosen this turn Ã¢â‚¬â€
-Ã¢â‚¬Â¢ Scry 3.
-Ã¢â‚¬Â¢ Draw a card.
-Ã¢â‚¬Â¢ Roswaal deals 2 damage to any target.
-Ã¢â‚¬Â¢ Target opponent discards a card.</text>
-        </card>
-        <card>
-          <name>Book of Wisdom</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>6</manacost>
-            <cmc>6</cmc>
-            <type>Legendary Artifact</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Book%20of%20Wisdom.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>You may look a the top of your library at any time.
-You can play the top card of your library.
-{2}, {T}: Draw a card</text>
-        </card>
-        <card>
-          <name>Boss Wolgram</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>4G</manacost>
-            <cmc>5</cmc>
-            <type>Creature - Beast</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Boss%20Wolgram.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>4GG: Monstrosity 3 (If this creature isnÃ¢â‚¬â„¢t monstrous, put three +1/+1 counters on it and it becomes monstrous.)
-When this creature enters or becomes monstrous, create two 3/3 green beast creature tokens. </text>
-        </card>
-        <card>
-          <name>Shamack</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>1G</manacost>
-            <cmc>2</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shamack.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Choose one Ã¢â‚¬â€
-Ã¢â‚¬Â¢ Target creature canÃ¢â‚¬â„¢t be blocked until end of turn.
-Ã¢â‚¬Â¢ Prevent all combat damage that would be dealt this turn.</text>
-        </card>
-        <card>
-          <name>Encased in Ice</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>U</manacost>
-            <cmc>1</cmc>
-            <type>Enchantment - Aura</type>
-            <maintype>Enchantment</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Encased%20in%20Ice.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Enchant creature
-When this aura enters, tap enchanted creature.
-Enchanted creature doesnÃ¢â‚¬â„¢t untap during its controllers untap step.
-{6}: Destroy Encased in Ice. Any player may activate this ability.</text>
-        </card>
-        <card>
-          <name>Felix Argyle</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>WB</colors>
-            <manacost>1WB</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Human Cat Knight</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>WB</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Felix%20Argyle.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of every end step, if three or more creatures died this turn, return a creature card that was put there this turn to your hand.
-Whenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              </text>
-        </card>
-        <card>
-          <name>The White Whale</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>5WW</manacost>
-            <cmc>7</cmc>
-            <type>Legendary Creature - Beast Whale</type>
-            <maintype>Creature</maintype>
-            <pt>8/8</pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/The%20White%20Whale.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Flying
-When The White Whale enters exile target creature.
-Whenever a creature is destroyed, instead exile it.</text>
-        </card>
-        <card>
-          <name>Twin Shields</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>3</manacost>
-            <cmc>3</cmc>
-            <type>Artifact - Equipment</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Twin%20Shields.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Equipped creature gets +1/+3 and has indestructible.
-Equip {2}</text>
-        </card>
-        <card>
-          <name>Conversation Mirror</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>3</manacost>
-            <cmc>3</cmc>
-            <type>Artifact</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Conversation%20Mirror.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{1}, {T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.
-{3}, {T},: Draw a card.</text>
-        </card>
-        <card>
-          <name>Broadcast System</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>3</manacost>
-            <cmc>3</cmc>
-            <type>Artifact</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Broadcast%20System.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Non-legendary creatures you control get +1/+1 until end of turn.
-{T}: Add one mana of any color.</text>
-        </card>
-        <card>
-          <name>Sin Archbishops of Gluttony</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>WUB</colors>
-            <manacost>2WUB</manacost>
-            <cmc>5</cmc>
-            <type>Legendary Creature - Human Cultist</type>
-            <maintype>Creature</maintype>
-            <pt>4/5</pt>
-            <side>front</side>
-            <coloridentity>WUB</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sin%20Archbishops%20of%20Gluttony.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>If a creature card would be put into an opponentÃ¢â‚¬â„¢s graveyard from their hand or battlefield, instead exile it with a memory counter on it.
-This creature has all activated abilities of all creature cards in exile with memory counters on them.       </text>
-        </card>
-        <card>
-          <name>Courtesan Bear</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>3G</manacost>
-            <cmc>4</cmc>
-            <type>Creature - Bear</type>
-            <maintype>Creature</maintype>
-            <pt>7/3</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Courtesan%20Bear.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This creature may only attack opponents who attacked you during their last turn.
-Trample
-Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-        </card>
-        <card>
-          <name>Headshot</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>B</colors>
-            <manacost>1B</manacost>
-            <cmc>2</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>B</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Headshot.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Split second (As long as this spell is on the stack, players canÃ¢â‚¬â„¢t cast spells or activate abilities that arenÃ¢â‚¬â„¢t mana abilities.)
-Destroy target creature.</text>
-        </card>
-        <card>
-          <name>Land Dragon</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>2R</manacost>
-            <cmc>3</cmc>
-            <type>Creature - Dragon</type>
-            <maintype>Creature</maintype>
-            <pt>0/4</pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Land%20Dragon.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Haste
-{T}: Up to two target creatures you control gain haste until end of turn.</text>
-        </card>
-        <card>
-          <name>Involuntary Growth</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>UB</colors>
-            <manacost>2UB</manacost>
-            <cmc>4</cmc>
-            <type>Enchantment</type>
-            <maintype>Enchantment</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>UB</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Involuntary%20Growth.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Once per a turn you may cast a spell with mana value equal to the number of experience counters you have.
-Whenever a legendary creature dies, you get an experience counter.</text>
-        </card>
-        <card>
-          <name>Forgotten</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>2W</manacost>
-            <cmc>3</cmc>
-            <type>Enchantment</type>
-            <maintype>Enchantment</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Forgotten.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield.</text>
-        </card>
-        <card>
-          <name>Sipon</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>1W</manacost>
-            <cmc>2</cmc>
-            <type>Enchantment</type>
-            <maintype>Enchantment</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sipon.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Tap X Spirits: Add X mana of any one color. Activate only each turn. </text>
-        </card>
-        <card>
-          <name>Beatrice, Adorable Protector</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>2U</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Beatrice%20Adorable%20Protector.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{U}, {T}: Return target creature to its owners hand.
-2U, {T}:Target creature phases out. (Treat it and anything attached to it as though they donÃ¢â‚¬â„¢t exist until its controllerÃ¢â‚¬â„¢s next turn.)</text>
-        </card>
-        <card>
-          <name>Augria Sand Dunes</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Land - Desert</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Augria%20Sand%20Dunes.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This land enters tapped.
-{T}: Add {W} or {B}.
-4WW, {T}, Sacrifice Augria Sand Dunes: Creatures canÃ¢â‚¬â„¢t attack until the beginning of your next turn. </text>
-        </card>
-        <card>
-          <name>Appa Merchant</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>G</colors>
-            <manacost>G</manacost>
-            <cmc>1</cmc>
-            <type>Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>G</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Appa%20Merchant.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Whenever another creature enters the battlefield under your opponents control, you may pay {G}. If you do, create a Food token.</text>
-        </card>
-        <card>
-          <name>Regulus Corneas</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>2W</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>3/1</pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Regulus%20Corneas.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Vigilance
-When Regulus enters put a wife counter on another target creature.
-As long as there is a creature with a wife counter on the battlefield, Regulus canÃ¢â‚¬â„¢t be destroyed.</text>
-        </card>
-        <card>
-          <name>Spirit Barrier</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>4U</manacost>
-            <cmc>5</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit%20Barrier.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)
-Counter target spell.</text>
-        </card>
-        <card>
-          <name>Puck, Cute Companion</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>2U</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Snow Creature - Cat Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>1/2 </pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png">YP2</set>
-          <related attach="transform">Puck, Beast of The End</related>
-          <tablerow>2</tablerow>
-          <text>El Huma Ã¢â‚¬â€ Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
-When a creature with Ã¢â‚¬Å“EmiliaÃ¢â‚¬ in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
---- 
-When this creature transforms into Puck, Beast of the End, tap each other creature.
-At the beginning of your upkeep, destroy all tapped creatures.</text>
-        </card>
-        <card>
-          <name>Puck, Beast of The End</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Snow Creature - Cat Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>1/2 </pt>
-            <side>back</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Beast%20of%20The%20End.png">YP2</set>
-          <related attach="transform">Puck, Cute Companion</related>
-          <tablerow>2</tablerow>
-          <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
-At the beginning of your upkeep, destroy all tapped creatures.
---- 
-</text>
-        </card>
-        <card>
-          <name>Felt, Blessed by the Wind</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>1R</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/2</pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Felt%20Blessed%20by%20the%20Wind%20.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Haste
-Whenever Felt deals combat damage to a player gain control of artifact that player controlÃ¢â‚¬â„¢s until end of turn. Untap it. If that player doesnÃ¢â‚¬â„¢t control an artifact create a Treasure instead.</text>
-        </card>
-        <card>
-          <name>Royal Insignia</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>2</manacost>
-            <cmc>2</cmc>
-            <type>Artifact</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Royal%20Insignia.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>As an additional cost to cast Royal Insignia, reveal a Royal Candidate card from your hand. (Royal Candidates include: Anastasia, Crusch, Emilia, Felt and Priscilla).
-{T}: Add one mana of any color.</text>
-        </card>
-        <card>
-          <name>Preistella</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Land</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Preistella.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This land enters tapped.
-{T}: Add {U} or {W}.
-UUU, {T}: Tap all non-legendary creatures.</text>
-        </card>
-        <card>
-          <name>Arlam</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Land - Town</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Arlam.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Add {C}
-{T}, Sacrifice Arlam: Search your library for a basic Forest, Mountain or Swamp card, put it onto the battlefield tapped.</text>
-        </card>
-        <card>
-          <name>Loothouse</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Land</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Loothouse.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This land enters tapped.
-{T}: Add {R}
-{3}, {T}, Sacrifice a nontoken artifact: Create X+1 Treasures where X is the mana value of the sacrificed artifact.</text>
-        </card>
-        <card>
-          <name>Lv1 Goons</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>R</manacost>
-            <cmc>1</cmc>
-            <type>Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>2/2</pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lv1%20Goons.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Kicker 2R
-When Lv.1 Goons enters the battlefield, it deals 1 damage to target creature. If it was kicked, also gain control of target artifact.</text>
-        </card>
-        <card>
-          <name>Old Man Rom</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>R</colors>
-            <manacost>2R</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>4/4</pt>
-            <side>front</side>
-            <coloridentity>R</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Old%20Man%20Rom.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}, Sacrifice a nontoken artifact: Create Treasures equal to the artifactÃ¢â‚¬â„¢s mana value.</text>
-        </card>
-        <card>
-          <name>Anastasia Hoshin</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>UR</colors>
-            <manacost>2UR</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/2</pt>
-            <side>front</side>
-            <coloridentity>UR</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Anastasia%20Hoshin.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}, Sacrifice a Treasure: Gain control of target permanent until end of turn.
-{T}, Sacrifice five Treasures: Gain control of target permanent.         </text>
-        </card>
-        <card>
-          <name>EMT</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>U</colors>
-            <manacost>UU</manacost>
-            <cmc>2</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>U</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/EMT.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Counter target instant, sorcery or activated ability.</text>
-        </card>
-        <card>
-          <name>Helpful Handkerchief</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>1</manacost>
-            <cmc>1</cmc>
-            <type>Artifact - Equipment</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Helpful%20Handkerchief.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Equipped creature gets +1/+0 and Ã¢â‚¬Å“{1}: Sacrifice this creature.Ã¢â‚¬
-Equip {1}</text>
-        </card>
-        <card>
-          <name>Gospel</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost>2</manacost>
-            <cmc>2</cmc>
-            <type>Artifact</type>
-            <maintype>Artifact</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Gospel.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Add {C}. If you control a cultist, instead add one mana of any color.</text>
-        </card>
-        <card>
-          <name>Crusch Karsten</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>RGW</colors>
-            <manacost>3RGW</manacost>
-            <cmc>6</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>3/4</pt>
-            <side>front</side>
-            <coloridentity>RGW</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Crusch%20Karsten.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Reach
-During your combat phase, your opponents canÃ¢â‚¬â„¢t cast spells or activate abilities of creatures.
-Other creatures you control get +1/+1 and have haste.</text>
-        </card>
-        <card>
-          <name>Otto Suwen</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>GW</colors>
-            <manacost>1GW</manacost>
-            <cmc>3</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity>GW</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Otto%20Suwen.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of each players upkeep choose one Ã¢â‚¬â€
-Ã¢â‚¬Â¢ That player draws a card.
-Ã¢â‚¬Â¢ That player creates two Treasure tokens.
-Ã¢â‚¬Â¢ That player creates a two 1/1 green insect creature tokens.</text>
-        </card>
-        <card>
-          <name>Cut a Deal</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>W</colors>
-            <manacost>1W</manacost>
-            <cmc>2</cmc>
-            <type>Instant</type>
-            <maintype>Instant</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>W</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Cut%20a%20Deal.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>Counter target spell that targets a permanent you control. That spellÃ¢â‚¬â„¢s controller chooses a nonbasic card from your sideboard and adds it to their hand.</text>
-        </card>
-        <card>
-          <name>Roswaal Manor</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Land</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20Manor.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This land enters tapped.
-{T}: Add {R} or {U} or {B}
-4UR, {T}, Sacrifice this land: Search your library for a Maid creature card, reveal it and put it into your hand.</text>
-        </card>
-        <card>
-          <name>Royal Capital</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Land - Town</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Royal%20Capital.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>{T}: Add {C}
-{1}, {T}: Add one mana of any color</text>
-        </card>
-        <card>
-          <name>Witchs Graveyard</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Land</type>
-            <maintype>Land</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Witchs%20Graveyard.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>This land enters tapped.
-{T}: Add {W} or {U} or {R}
-4URW, {T}, Sacrifice this land: Search your library for a Sorcerer creature card, reveal it and put it into your hand.</text>
-        </card>
-        <card>
-          <name>Echidna, Witch of Greed</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>WUB</colors>
-            <manacost>1WUB</manacost>
-            <cmc>4</cmc>
-            <type>Legendary Creature - Human Sorcerer</type>
-            <maintype>Creature</maintype>
-            <pt>2/3</pt>
-            <side>front</side>
-            <coloridentity>WUB</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Echidna%20Witch%20of%20Greed.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>At the beginning of your upkeep, each opponent reveals a random card from their hand. Exile them until end of turn. You may play those cards as long as they remain exiled.</text>
-        </card>
-        <card>
-          <name>Shaula</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>BR</colors>
-            <manacost>BR</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Scorpion</type>
-            <maintype>Creature</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>BR</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shaula.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text>When this creature enters you may destroy target creature without haste.</text>
-        </card>
-        <card>
-          <name>Pricilla</name>
-          <prop>
-            <layout>normal</layout>
-            <colors>BR</colors>
-            <manacost>BR</manacost>
-            <cmc>2</cmc>
-            <type>Legendary Creature - Human</type>
-            <maintype>Creature</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity>BR</coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Pricilla.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text></text>
-        </card>
-        <card>
-          <name>Petra Leyte</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Legendary Creature - Human Maid</type>
-            <maintype>Creature</maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Petra%20Leyte.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text></text>
-        </card>
-        <card>
-          <name>Lilianna Masquerade</name>
-          <prop>
-            <layout>normal</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type></type>
-            <maintype></maintype>
-            <pt></pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lilianna%20Masquerade.png">YP2</set>
-          <tablerow>2</tablerow>
-          <text></text>
-        </card>
-        <card>
-          <name>Ice Soldier</name>
-          <prop>
-            <layout>token</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Token Creature - Golem</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ice%20Soldier.png">YP2</set>
-          <token>1</token>
-          <tablerow>2</tablerow>
-          <text></text>
-        </card>
-        <card>
-          <name>Spirit</name>
-          <prop>
-            <layout>token</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Token Creature - Spirit</type>
-            <maintype>Creature</maintype>
-            <pt>0/1</pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit.png">YP2</set>
-          <token>1</token>
-          <tablerow>2</tablerow>
-          <text></text>
-        </card>
-        <card>
           <name>Gon Freecss</name>
           <prop>
             <layout>normal</layout>
@@ -2218,7 +844,7 @@ This creature gets +1/+0 for each other creature named Eleven Black Children you
 When Nostrade Bodyguard attacks, you may pay {4}, if you do, populate. (Create a token thatÃ¢â‚¬â„¢s a copy of a creature token you control.)</text>
         </card>
         <card>
-          <name>Chrollo Lucilfer, No. 0</name>
+          <name>Chrollo Lucilfer, No 0</name>
           <prop>
             <layout>normal</layout>
             <colors>WUBRG</colors>
@@ -2230,7 +856,7 @@ When Nostrade Bodyguard attacks, you may pay {4}, if you do, populate. (Create a
             <side>front</side>
             <coloridentity>WUBRG</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chrollo%20Lucilfer%20No.%200.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chrollo%20Lucilfer%20No%200.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creatureÃ¢â‚¬â„¢s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 Chrollo has all abilities of creatures with bandit counters.
@@ -2294,7 +920,7 @@ Emperor Time Ã¢â‚¬â€ At the beginning of your upkeep, you may pay 2 lif
 2WWW: Create a legendary white Aura enchantment token named Chain Jail attached to target creature. The token has enchant creature and Ã¢â‚¬Å“Enchanted creature canÃ¢â‚¬â„¢t attack or block and itÃ¢â‚¬â„¢s activated abilities canÃ¢â‚¬â„¢t be activated.Ã¢â‚¬</text>
         </card>
         <card>
-          <name>Uvogin, No. 11</name>
+          <name>Uvogin, No 11</name>
           <prop>
             <layout>normal</layout>
             <colors>RG</colors>
@@ -2306,13 +932,13 @@ Emperor Time Ã¢â‚¬â€ At the beginning of your upkeep, you may pay 2 lif
             <side>front</side>
             <coloridentity>RG</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Uvogin%20No.%2011.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Uvogin%20No%2011.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Trample, ren 6 (At the beginning of your upkeep, add six mana in any combination of this creatureÃ¢â‚¬â„¢s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 Big Bang Impact Ã¢â‚¬â€ 6RRR: If Uvogin is attacking, untap him and there is an additional combat phase after this phase.</text>
         </card>
         <card>
-          <name>Nobunaga, No. 1</name>
+          <name>Nobunaga, No 1</name>
           <prop>
             <layout>normal</layout>
             <colors>G</colors>
@@ -2324,14 +950,14 @@ Big Bang Impact Ã¢â‚¬â€ 6RRR: If Uvogin is attacking, untap him and the
             <side>front</side>
             <coloridentity>G</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Nobunaga%20No.%201.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Nobunaga%20No%201.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Flash, ren 4 (At the beginning of your upkeep, add four {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 When Nobunaga enters, he fights target creature.
 {X}: Until end of turn, whenever an opponent casts a spell or activates an ability that targets a creature you control, they may pay {X}. If they donÃ¢â‚¬â„¢t, counter that spell or ability. Activate only as a sorcery.</text>
         </card>
         <card>
-          <name>Feitan, No. 2</name>
+          <name>Feitan, No 2</name>
           <prop>
             <layout>normal</layout>
             <colors>B</colors>
@@ -2343,13 +969,13 @@ When Nobunaga enters, he fights target creature.
             <side>front</side>
             <coloridentity>B</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Feitan%20No.%202.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Feitan%20No%202.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Whenever Feitan is dealt damage, put that many pain counters on him.
 5BB: Remove all pain counters from Feitan. Until end of turn, Feitan gets +X/+X, where X is the number of pain counters removed. If X is 5 or higher, he gains menace until end of turn. If X is 10 or higher, each opponent loses life equal to his power.        </text>
         </card>
         <card>
-          <name>Machi, No. 3</name>
+          <name>Machi, No 3</name>
           <prop>
             <layout>normal</layout>
             <colors>B</colors>
@@ -2361,13 +987,13 @@ When Nobunaga enters, he fights target creature.
             <side>front</side>
             <coloridentity>B</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Machi%20No.%203.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Machi%20No%203.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Whenever an opponent activates an ability, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
 Nen Stitches Ã¢â‚¬â€ 4BB, {T}: Return target creature card from your graveyard to your hand.</text>
         </card>
         <card>
-          <name>Phinks, No. 5</name>
+          <name>Phinks, No 5</name>
           <prop>
             <layout>normal</layout>
             <colors>G</colors>
@@ -2379,13 +1005,13 @@ Nen Stitches Ã¢â‚¬â€ 4BB, {T}: Return target creature card from your gr
             <side>front</side>
             <coloridentity>G</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Phinks%20No.%205.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Phinks%20No%205.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Ren 3 (At the beginning of your upkeep, add three {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 Ripper Cyclotron Ã¢â‚¬â€ 1G: Phinks gets +1/+0 until end of turn.</text>
         </card>
         <card>
-          <name>Shalnark, No. 6</name>
+          <name>Shalnark, No 6</name>
           <prop>
             <layout>normal</layout>
             <colors>UB</colors>
@@ -2397,13 +1023,13 @@ Ripper Cyclotron Ã¢â‚¬â€ 1G: Phinks gets +1/+0 until end of turn.</text
             <side>front</side>
             <coloridentity>UB</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shalnark%20No.%206.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shalnark%20No%206.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Autopilot Ã¢â‚¬â€ When Shalnark dies, if he had no counters on him, return him to the battlefield with three +1/+1 counters. He gains haste until end of turn. Sacrifice him at the beginning of your next end step.
 4UU: Gain control of target creature until end of turn.</text>
         </card>
         <card>
-          <name>Franklin, No. 7</name>
+          <name>Franklin, No 7</name>
           <prop>
             <layout>normal</layout>
             <colors>BR</colors>
@@ -2415,46 +1041,10 @@ Ripper Cyclotron Ã¢â‚¬â€ 1G: Phinks gets +1/+0 until end of turn.</text
             <side>front</side>
             <coloridentity>BR</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Franklin%20No.%207.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Franklin%20No%207.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creatureÃ¢â‚¬â„¢s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 Double Machine Gun Ã¢â‚¬â€ XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X canÃ¢â‚¬â„¢t be zero.                 </text>
-        </card>
-        <card>
-          <name>Insect</name>
-          <prop>
-            <layout>token</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Token Creature - Insect</type>
-            <maintype>Creature</maintype>
-            <pt>1/1</pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Insect.png">YP2</set>
-          <token>1</token>
-          <tablerow>2</tablerow>
-          <text>Flying</text>
-        </card>
-        <card>
-          <name>Construct</name>
-          <prop>
-            <layout>token</layout>
-            <colors></colors>
-            <manacost></manacost>
-            <cmc>0</cmc>
-            <type>Token Artifact Creature - Construct</type>
-            <maintype>Creature</maintype>
-            <pt>0/1</pt>
-            <side>front</side>
-            <coloridentity></coloridentity>
-          </prop>
-          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Construct.png">YP2</set>
-          <token>1</token>
-          <tablerow>2</tablerow>
-          <text></text>
         </card>
         <card>
           <name>Chain Jail</name>
@@ -2494,7 +1084,7 @@ Cats you control have haste.
 {T}: Target opponent gains control of target food you control. Create a treasure token.</text>
         </card>
         <card>
-          <name>Chocola &amp; Vanilla</name>
+          <name>Chocola  Vanilla</name>
           <prop>
             <layout>normal</layout>
             <colors>WB</colors>
@@ -2506,7 +1096,7 @@ Cats you control have haste.
             <side>front</side>
             <coloridentity>WB</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chocola%20&%20Vanilla.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Chocola%20%20Vanilla.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Affinity for Humans (This spell costs {1} less to cast for each Human you control.)
 When Chocola &amp;amp; Vanilla enter the battlefield, create a food token
@@ -2514,7 +1104,7 @@ Other Cats you control get +2/+2.
 {T}, Sacrifice a Food: Draw 2 Cards.</text>
         </card>
         <card>
-          <name>Maple &amp; Cinnamon</name>
+          <name>Maple  Cinnamon</name>
           <prop>
             <layout>normal</layout>
             <colors>GU</colors>
@@ -2526,7 +1116,7 @@ Other Cats you control get +2/+2.
             <side>front</side>
             <coloridentity>GU</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Maple%20&%20Cinnamon.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Maple%20%20Cinnamon.png">YP2</set>
           <tablerow>2</tablerow>
           <text>Ward {2}
 When Maple &amp;amp; Cinnamon enter the battlefield, create a Food token.
@@ -2534,7 +1124,7 @@ Whenever another Cat you control becomes tapped, untap Maple &amp;amp; Cinnamon.
 {T}, Sacrifice a Food: Put a +1/+1 counter on up to 2 target creatures.</text>
         </card>
         <card>
-          <name>Coconut &amp; Azuki</name>
+          <name>Coconut  Azuki</name>
           <prop>
             <layout>normal</layout>
             <colors>RG</colors>
@@ -2546,7 +1136,7 @@ Whenever another Cat you control becomes tapped, untap Maple &amp;amp; Cinnamon.
             <side>front</side>
             <coloridentity>RG</coloridentity>
           </prop>
-          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Coconut%20&%20Azuki.png">YP2</set>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Coconut%20%20Azuki.png">YP2</set>
           <tablerow>2</tablerow>
           <text>When Coconut &amp;amp; Azuki enter the battlefield, create a Food token, then Coconut &amp;amp; Azuki fights target creature.
 {T}, Sacrifice a Food: Coconut &amp;amp; Azuki deals 3 damage to any target.</text>
@@ -2639,6 +1229,1419 @@ WUBRG, {T}: Search your Library for a Cat card, reveal it then put that card in 
           <tablerow>2</tablerow>
           <text>Whenever equipped creature attacks, put a stun counter on it.
 {2}: Attach Cat Toy to target creature an opponent controls. Activate only as a sorcery.</text>
+        </card>
+        <card>
+          <name>Emilia, Frozen Witch</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>URW</colors>
+            <manacost>1URW</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Snow Creature - Elf Sorcerer</type>
+            <maintype>Creature</maintype>
+            <pt>3/3</pt>
+            <side>front</side>
+            <coloridentity>URW</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Frozen%20Witch.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Whenever you attack with Emilia, you may pay {2}, if you do create three 1/1 blue Golem creature tokens, that are tapped and attacking.
+Sacrifice a Golem:  Target creature gains your choice of first strike or hexproof. Activate only once each turn.</text>
+        </card>
+        <card>
+          <name>Julius Juukulius, Spirit Knight</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>3W</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Human Knight</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Julius%20Juukulius%20Spirit%20Knight.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of your combat create a 0/1 white spirit token.
+Tap X Spirits: If X is 2 or greater, he gets +2/+2 until end of turn, this is true for the following as well. If X is 5 or greater, he get lifelink. If X is 8 or greater, he gets double strike. If X is 10 or greater he gets +5/+5 and trample. Activate only once each turn.            </text>
+        </card>
+        <card>
+          <name>Stubborn Spirit Girl</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>1U</manacost>
+            <cmc>2</cmc>
+            <type>Creature - Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Stubborn%20Spirit%20Girl.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>When Stubborn Spirit Girl enters the battlefield,  return target creature to its ownerÃ¢â‚¬â„¢s hand.
+Whenever Stubborn Spirit Girl becomes the target of a spell, she phases out.</text>
+        </card>
+        <card>
+          <name>Reinhardt, Sword Saint</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>4WWW</manacost>
+            <cmc>7</cmc>
+            <type>Legendary Creature - Human Knight</type>
+            <maintype>Creature</maintype>
+            <pt>6/6</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Reinhardt%20Sword%20Saint.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Flash, flying, triple strike, indestructible, vigilance. (This creature deals first-strike, regular, and last-strike combat damage.)
+Whenever Reinhardt, Sword Saint dies, return him to your hand instead. </text>
+        </card>
+        <card>
+          <name>Subaru Natsuki</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>2B</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Subaru%20Natsuki.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>When Subaru enters the battlefield, if you have five or more experience counters you may search your library for a card, put that card into your hand, then shuffle.
+Return by Death Ã¢â‚¬â€ Whenever Subaru dies, you get an experience counter. Return him to the battlefield at the beginning of the next upkeep.         </text>
+        </card>
+        <card>
+          <name>Permafrost of Elior Forest</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Snow Land - Forest</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Permafrost%20of%20Elior%20Forest.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Add {G} or {U}
+{U}, {T}: Put a Stun counter on target creature</text>
+        </card>
+        <card>
+          <name>Betelgeuse Romanée-Conti</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>2BBB</manacost>
+            <cmc>5</cmc>
+            <type>Legendary Creature - Human Cultist</type>
+            <maintype>Creature</maintype>
+            <pt>3/3</pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Betelgeuse%20Romanée-Conti.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Shadow (This creature can block or be blocked by only creatures with shadow.)
+When Betelgeuse enters the battlefield, you may choose up to nine creatures you control, they become cultists in addition to their other types.
+Whenever Betelgeuse would die, you may sacrifice another cultist instead.</text>
+        </card>
+        <card>
+          <name>Finger</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>B</manacost>
+            <cmc>1</cmc>
+            <type>Creature - Cultist</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Finger.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{B}, {T}, Sacrifice this creature: Regenerate target creature. (The next time this creature would be destroyed this turn, it isnÃ¢â‚¬â„¢t. Instead tap it, remove all damage from it, and remove it from combat.)
+When this creature is sacrificed, draw a card</text>
+        </card>
+        <card>
+          <name>Lesser Spirits</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>1W</manacost>
+            <cmc>2</cmc>
+            <type>Creature - Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lesser%20Spirits.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of each playerÃ¢â‚¬â„¢s upkeep, you may untap this creature.</text>
+        </card>
+        <card>
+          <name>Emilia, Spirit User</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>WU</colors>
+            <manacost>WU</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Elf</type>
+            <maintype>Creature</maintype>
+            <pt>1/3</pt>
+            <side>front</side>
+            <coloridentity>WU</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Emilia%20Spirit%20User.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Create a 0/1 white spirit creature token 
+Tap X Spirits: Emilia gets +X/+X until end of turn. Activate only once each turn.
+(Emilia, Spirit User is a Royal Candidate)      </text>
+        </card>
+        <card>
+          <name>Explode Oneself</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>R</manacost>
+            <cmc>1</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Explode%20Oneself.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>As an additional cost to cast this spell sacrifice a creature
+Explode Oneself deals X+2 damage divided evenly, rounded down among any number of targets. Where X is the power of the sacrificed creature.</text>
+        </card>
+        <card>
+          <name>Patrashe</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>2G</manacost>
+            <cmc>3</cmc>
+            <type>Creature - Dragon Mount</type>
+            <maintype>Creature</maintype>
+            <pt>2/4</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Patrashe.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Haste
+Whenever this creature attacks while saddled, search your library for a basic land card and put it into your hand.
+Saddle 1 </text>
+        </card>
+        <card>
+          <name>Unseen Hands</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>2B</manacost>
+            <cmc>3</cmc>
+            <type>Enchantment - Aura</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Unseen%20Hands.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Enchant creature 
+Enchanted creature gets +2/+2 and has shadow. (That creature can block or be blocked by only creatures with shadow.)
+Enchanted creature can block as if it is untapped.</text>
+        </card>
+        <card>
+          <name>Rem</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>2RR</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Oni Maid</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Rem.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Whenever an Oni deals damage to a player, there is an additional combat phase after this phase. At the beginning of that phase untap all creatures that attacked this turn.
+If there is another Oni on the battlefield, Rem gets +2/+2 and trample.</text>
+        </card>
+        <card>
+          <name>Ram</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>1U</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Oni Maid</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ram.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>El Fura Ã¢â‚¬â€ {T}: Ram deals 1 damage to target creature or player.
+If there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.</text>
+        </card>
+        <card>
+          <name>Sirius Romanée-Conti</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UB</colors>
+            <manacost>2UB</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Elf Cultist</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>UB</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sirius%20Romanée-Conti.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)
+1U:Sirius becomes paired with target creature
+As long as Sirius is paired with a creature both creatures get Ã¢â‚¬Å“When this creature dies destroy all creatures paired with this creature.Ã¢â‚¬</text>
+        </card>
+        <card>
+          <name>Capella Emerada Lugunica</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>BGU</colors>
+            <manacost>2BGU</manacost>
+            <cmc>5</cmc>
+            <type>Legendary Creature - Shapeshifter Cultist</type>
+            <maintype>Creature</maintype>
+            <pt>5/3</pt>
+            <side>front</side>
+            <coloridentity>BGU</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Capella%20Emerada%20Lugunica.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Changeling (This card is every creature type.)
+2UB: Exile target creature card from a graveyard. Create a token thatÃ¢â‚¬â„¢s a copy of it, except it is a cultist in addition to its other types.
+BG: Each opponent mills 3 cards. For each creature card milled this way create a 1/1 green Insect creature token.</text>
+        </card>
+        <card>
+          <name>Bug Boy</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>1G</manacost>
+            <cmc>2</cmc>
+            <type>Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Bug%20Boy.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of your upkeep lose 1 life and create a 1/1 green Insect creature token.</text>
+        </card>
+        <card>
+          <name>Frederica Baumann</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>1G</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Human Beast Maid</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Frederica%20Baumann.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Kicker 1W (You may pay an additional 1W as you cast this spell.)
+If this Frederica Baumann was kicked, she enters with three +1/+1 counters and gains lifelink.</text>
+        </card>
+        <card>
+          <name>Village Kids</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>G</manacost>
+            <cmc>1</cmc>
+            <type>Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Village%20Kids.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Add {G}
+{T}: Give another creature +1/+1 until end of turn.</text>
+        </card>
+        <card>
+          <name>Elsa, Bowel Hunter</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>5BB</manacost>
+            <cmc>7</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>5/4</pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Elsa%20Bowel%20Hunter.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Deathtouch
+If Elsa, Bowel Hunter would be destroyed, regenerate her. (The next time this creature would be destroyed this turn, it isnÃ¢â‚¬â„¢t. Instead tap it, remove all damage from it, and remove it from combat.)
+Whenever you sacrifice another creature, you gain 1 life and draw a card.</text>
+        </card>
+        <card>
+          <name>Disemboweling</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>1B</manacost>
+            <cmc>2</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Disemboweling.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Kicker 1B (You may pay an additional 1B as you cast this spell.)
+Destroy target creature. If this spell was kicked, instead destroy up to two target creatures.</text>
+        </card>
+        <card>
+          <name>Eaten Alive</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>B</manacost>
+            <cmc>1</cmc>
+            <type>Sorcery</type>
+            <maintype>Sorcery</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Eaten%20Alive.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>As an additional cost to cast this spell, sacrifice a creature or pay 3B.
+Exile target creature or planeswalker.</text>
+        </card>
+        <card>
+          <name>Restart</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>1R</manacost>
+            <cmc>2</cmc>
+            <type>Sorcery</type>
+            <maintype>Sorcery</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Restart.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>As an additional cost to cast this spell sacrifice a creature.
+Each player discards their hand and draws seven cards.</text>
+        </card>
+        <card>
+          <name>Fruitless Challenge</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>1G</manacost>
+            <cmc>2</cmc>
+            <type>Sorcery</type>
+            <maintype>Sorcery</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Fruitless%20Challenge.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Target creature gets -2/-2 until end of turn and fights target creature you control. </text>
+        </card>
+        <card>
+          <name>Roswaal L Mathers</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UBR</colors>
+            <manacost>2UBR</manacost>
+            <cmc>5</cmc>
+            <type>Legendary Creature - Human Sorcerer</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>UBR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20L%20Mathers.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Prowess
+Whenever you cast a non-creature spell choose one that hasnÃ¢â‚¬â„¢t been chosen this turn Ã¢â‚¬â€
+Ã¢â‚¬Â¢ Scry 3.
+Ã¢â‚¬Â¢ Draw a card.
+Ã¢â‚¬Â¢ Roswaal deals 2 damage to any target.
+Ã¢â‚¬Â¢ Target opponent discards a card.</text>
+        </card>
+        <card>
+          <name>Book of Wisdom</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>6</manacost>
+            <cmc>6</cmc>
+            <type>Legendary Artifact</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Book%20of%20Wisdom.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>You may look a the top of your library at any time.
+You can play the top card of your library.
+{2}, {T}: Draw a card</text>
+        </card>
+        <card>
+          <name>Boss Wolgram</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>4G</manacost>
+            <cmc>5</cmc>
+            <type>Creature - Beast</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Boss%20Wolgram.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>4GG: Monstrosity 3 (If this creature isnÃ¢â‚¬â„¢t monstrous, put three +1/+1 counters on it and it becomes monstrous.)
+When this creature enters or becomes monstrous, create two 3/3 green beast creature tokens. </text>
+        </card>
+        <card>
+          <name>Shamack</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>1G</manacost>
+            <cmc>2</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shamack.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Choose one Ã¢â‚¬â€
+Ã¢â‚¬Â¢ Target creature canÃ¢â‚¬â„¢t be blocked until end of turn.
+Ã¢â‚¬Â¢ Prevent all combat damage that would be dealt this turn.</text>
+        </card>
+        <card>
+          <name>Encased in Ice</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>U</manacost>
+            <cmc>1</cmc>
+            <type>Enchantment - Aura</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Encased%20in%20Ice.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Enchant creature
+When this aura enters, tap enchanted creature.
+Enchanted creature doesnÃ¢â‚¬â„¢t untap during its controllers untap step.
+{6}: Destroy Encased in Ice. Any player may activate this ability.</text>
+        </card>
+        <card>
+          <name>Felix Argyle</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>WB</colors>
+            <manacost>1WB</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Human Cat Knight</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>WB</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Felix%20Argyle.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of every end step, if three or more creatures died this turn, return a creature card that was put there this turn to your hand.
+Whenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              </text>
+        </card>
+        <card>
+          <name>The White Whale</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>5WW</manacost>
+            <cmc>7</cmc>
+            <type>Legendary Creature - Beast Whale</type>
+            <maintype>Creature</maintype>
+            <pt>8/8</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/The%20White%20Whale.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Flying
+When The White Whale enters exile target creature.
+Whenever a creature is destroyed, instead exile it.</text>
+        </card>
+        <card>
+          <name>Twin Shields</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>3</manacost>
+            <cmc>3</cmc>
+            <type>Artifact - Equipment</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Twin%20Shields.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Equipped creature gets +1/+3 and has indestructible.
+Equip {2}</text>
+        </card>
+        <card>
+          <name>Conversation Mirror</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>3</manacost>
+            <cmc>3</cmc>
+            <type>Artifact</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Conversation%20Mirror.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{1}, {T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.
+{3}, {T},: Draw a card.</text>
+        </card>
+        <card>
+          <name>Broadcast System</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>3</manacost>
+            <cmc>3</cmc>
+            <type>Artifact</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Broadcast%20System.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Non-legendary creatures you control get +1/+1 until end of turn.
+{T}: Add one mana of any color.</text>
+        </card>
+        <card>
+          <name>Sin Archbishops of Gluttony</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>WUB</colors>
+            <manacost>2WUB</manacost>
+            <cmc>5</cmc>
+            <type>Legendary Creature - Human Cultist</type>
+            <maintype>Creature</maintype>
+            <pt>4/5</pt>
+            <side>front</side>
+            <coloridentity>WUB</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sin%20Archbishops%20of%20Gluttony.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>If a creature card would be put into an opponentÃ¢â‚¬â„¢s graveyard from their hand or battlefield, instead exile it with a memory counter on it.
+This creature has all activated abilities of all creature cards in exile with memory counters on them.       </text>
+        </card>
+        <card>
+          <name>Courtesan Bear</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>3G</manacost>
+            <cmc>4</cmc>
+            <type>Creature - Bear</type>
+            <maintype>Creature</maintype>
+            <pt>7/3</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Courtesan%20Bear.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This creature may only attack opponents who attacked you during their last turn.
+Trample
+Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+        </card>
+        <card>
+          <name>Headshot</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>B</colors>
+            <manacost>1B</manacost>
+            <cmc>2</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>B</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Headshot.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Split second (As long as this spell is on the stack, players canÃ¢â‚¬â„¢t cast spells or activate abilities that arenÃ¢â‚¬â„¢t mana abilities.)
+Destroy target creature.</text>
+        </card>
+        <card>
+          <name>Land Dragon</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>2R</manacost>
+            <cmc>3</cmc>
+            <type>Creature - Dragon</type>
+            <maintype>Creature</maintype>
+            <pt>0/4</pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Land%20Dragon.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Haste
+{T}: Up to two target creatures you control gain haste until end of turn.</text>
+        </card>
+        <card>
+          <name>Involuntary Growth</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UB</colors>
+            <manacost>2UB</manacost>
+            <cmc>4</cmc>
+            <type>Enchantment</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>UB</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Involuntary%20Growth.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Once per a turn you may cast a spell with mana value equal to the number of experience counters you have.
+Whenever a legendary creature dies, you get an experience counter.</text>
+        </card>
+        <card>
+          <name>Forgotten</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>2W</manacost>
+            <cmc>3</cmc>
+            <type>Enchantment</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Forgotten.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield.</text>
+        </card>
+        <card>
+          <name>Sipon</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>1W</manacost>
+            <cmc>2</cmc>
+            <type>Enchantment</type>
+            <maintype>Enchantment</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Sipon.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Tap X Spirits: Add X mana of any one color. Activate only each turn. </text>
+        </card>
+        <card>
+          <name>Beatrice, Adorable Protector</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>2U</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Beatrice%20Adorable%20Protector.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{U}, {T}: Return target creature to its owners hand.
+2U, {T}:Target creature phases out. (Treat it and anything attached to it as though they donÃ¢â‚¬â„¢t exist until its controllerÃ¢â‚¬â„¢s next turn.)</text>
+        </card>
+        <card>
+          <name>Augria Sand Dunes</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Land - Desert</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Augria%20Sand%20Dunes.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This land enters tapped.
+{T}: Add {W} or {B}.
+4WW, {T}, Sacrifice Augria Sand Dunes: Creatures canÃ¢â‚¬â„¢t attack until the beginning of your next turn. </text>
+        </card>
+        <card>
+          <name>Appa Merchant</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>G</colors>
+            <manacost>G</manacost>
+            <cmc>1</cmc>
+            <type>Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>G</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Appa%20Merchant.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Whenever another creature enters the battlefield under your opponents control, you may pay {G}. If you do, create a Food token.</text>
+        </card>
+        <card>
+          <name>Regulus Corneas</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>2W</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>3/1</pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Regulus%20Corneas.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Vigilance
+When Regulus enters put a wife counter on another target creature.
+As long as there is a creature with a wife counter on the battlefield, Regulus canÃ¢â‚¬â„¢t be destroyed.</text>
+        </card>
+        <card>
+          <name>Spirit Barrier</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>4U</manacost>
+            <cmc>5</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit%20Barrier.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)
+Counter target spell.</text>
+        </card>
+        <card>
+          <name>Puck, Cute Companion</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>2U</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Snow Creature - Cat Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png">YP2</set>
+          <related attach="transform">Puck, Beast of The End</related>
+          <tablerow>2</tablerow>
+          <text>El Huma Ã¢â‚¬â€ Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
+When a creature with Ã¢â‚¬Å“EmiliaÃ¢â‚¬ in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
+--- 
+When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.</text>
+        </card>
+        <card>
+          <name>Puck, Beast of The End</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Snow Creature - Cat Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>back</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Beast%20of%20The%20End.png">YP2</set>
+          <related attach="transform">Puck, Cute Companion</related>
+          <tablerow>2</tablerow>
+          <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.
+--- 
+</text>
+        </card>
+        <card>
+          <name>Felt, Blessed by the Wind</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>1R</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Felt%20Blessed%20by%20the%20Wind.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Haste
+Whenever Felt deals combat damage to a player gain control of artifact that player controlÃ¢â‚¬â„¢s until end of turn. Untap it. If that player doesnÃ¢â‚¬â„¢t control an artifact create a Treasure instead.</text>
+        </card>
+        <card>
+          <name>Royal Insignia</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>2</manacost>
+            <cmc>2</cmc>
+            <type>Artifact</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Royal%20Insignia.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>As an additional cost to cast Royal Insignia, reveal a Royal Candidate card from your hand. (Royal Candidates include: Anastasia, Crusch, Emilia, Felt and Priscilla).
+{T}: Add one mana of any color.</text>
+        </card>
+        <card>
+          <name>Preistella</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Land</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Preistella.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This land enters tapped.
+{T}: Add {U} or {W}.
+UUU, {T}: Tap all non-legendary creatures.</text>
+        </card>
+        <card>
+          <name>Arlam</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Land - Town</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Arlam.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Add {C}
+{T}, Sacrifice Arlam: Search your library for a basic Forest, Mountain or Swamp card, put it onto the battlefield tapped.</text>
+        </card>
+        <card>
+          <name>Loothouse</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Land</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Loothouse.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This land enters tapped.
+{T}: Add {R}
+{3}, {T}, Sacrifice a nontoken artifact: Create X+1 Treasures where X is the mana value of the sacrificed artifact.</text>
+        </card>
+        <card>
+          <name>Lv1 Goons</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>R</manacost>
+            <cmc>1</cmc>
+            <type>Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lv1%20Goons.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Kicker 2R
+When Lv.1 Goons enters the battlefield, it deals 1 damage to target creature. If it was kicked, also gain control of target artifact.</text>
+        </card>
+        <card>
+          <name>Old Man Rom</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>R</colors>
+            <manacost>2R</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>front</side>
+            <coloridentity>R</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Old%20Man%20Rom.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}, Sacrifice a nontoken artifact: Create Treasures equal to the artifactÃ¢â‚¬â„¢s mana value.</text>
+        </card>
+        <card>
+          <name>Anastasia Hoshin</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>UR</colors>
+            <manacost>2UR</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/2</pt>
+            <side>front</side>
+            <coloridentity>UR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Anastasia%20Hoshin.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}, Sacrifice a Treasure: Gain control of target permanent until end of turn.
+{T}, Sacrifice five Treasures: Gain control of target permanent.         </text>
+        </card>
+        <card>
+          <name>EMT</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>U</colors>
+            <manacost>UU</manacost>
+            <cmc>2</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>U</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/EMT.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Counter target instant, sorcery or activated ability.</text>
+        </card>
+        <card>
+          <name>Helpful Handkerchief</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>1</manacost>
+            <cmc>1</cmc>
+            <type>Artifact - Equipment</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Helpful%20Handkerchief.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Equipped creature gets +1/+0 and Ã¢â‚¬Å“{1}: Sacrifice this creature.Ã¢â‚¬
+Equip {1}</text>
+        </card>
+        <card>
+          <name>Gospel</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost>2</manacost>
+            <cmc>2</cmc>
+            <type>Artifact</type>
+            <maintype>Artifact</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Gospel.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Add {C}. If you control a cultist, instead add one mana of any color.</text>
+        </card>
+        <card>
+          <name>Crusch Karsten</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>RGW</colors>
+            <manacost>3RGW</manacost>
+            <cmc>6</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>3/4</pt>
+            <side>front</side>
+            <coloridentity>RGW</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Crusch%20Karsten.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Reach
+During your combat phase, your opponents canÃ¢â‚¬â„¢t cast spells or activate abilities of creatures.
+Other creatures you control get +1/+1 and have haste.</text>
+        </card>
+        <card>
+          <name>Otto Suwen</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>GW</colors>
+            <manacost>1GW</manacost>
+            <cmc>3</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity>GW</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Otto%20Suwen.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of each players upkeep choose one Ã¢â‚¬â€
+Ã¢â‚¬Â¢ That player draws a card.
+Ã¢â‚¬Â¢ That player creates two Treasure tokens.
+Ã¢â‚¬Â¢ That player creates a two 1/1 green insect creature tokens.</text>
+        </card>
+        <card>
+          <name>Cut a Deal</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>W</colors>
+            <manacost>1W</manacost>
+            <cmc>2</cmc>
+            <type>Instant</type>
+            <maintype>Instant</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>W</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Cut%20a%20Deal.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>Counter target spell that targets a permanent you control. That spellÃ¢â‚¬â„¢s controller chooses a nonbasic card from your sideboard and adds it to their hand.</text>
+        </card>
+        <card>
+          <name>Roswaal Manor</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Land</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Roswaal%20Manor.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This land enters tapped.
+{T}: Add {R} or {U} or {B}
+4UR, {T}, Sacrifice this land: Search your library for a Maid creature card, reveal it and put it into your hand.</text>
+        </card>
+        <card>
+          <name>Royal Capital</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Land - Town</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Royal%20Capital.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>{T}: Add {C}
+{1}, {T}: Add one mana of any color</text>
+        </card>
+        <card>
+          <name>Witchs Graveyard</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Land</type>
+            <maintype>Land</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Witchs%20Graveyard.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>This land enters tapped.
+{T}: Add {W} or {U} or {R}
+4URW, {T}, Sacrifice this land: Search your library for a Sorcerer creature card, reveal it and put it into your hand.</text>
+        </card>
+        <card>
+          <name>Echidna, Witch of Greed</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>WUB</colors>
+            <manacost>1WUB</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Human Sorcerer</type>
+            <maintype>Creature</maintype>
+            <pt>2/3</pt>
+            <side>front</side>
+            <coloridentity>WUB</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Echidna%20Witch%20of%20Greed.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>At the beginning of your upkeep, each opponent reveals a random card from their hand. Exile them until end of turn. You may play those cards as long as they remain exiled.</text>
+        </card>
+        <card>
+          <name>Shaula</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>BR</colors>
+            <manacost>BR</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Scorpion</type>
+            <maintype>Creature</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>BR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Shaula.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text>When this creature enters you may destroy target creature without haste.</text>
+        </card>
+        <card>
+          <name>Pricilla</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>BR</colors>
+            <manacost>BR</manacost>
+            <cmc>2</cmc>
+            <type>Legendary Creature - Human</type>
+            <maintype>Creature</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity>BR</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Pricilla.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Petra Leyte</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Creature - Human Maid</type>
+            <maintype>Creature</maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Petra%20Leyte.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Lilianna Masquerade</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type></type>
+            <maintype></maintype>
+            <pt></pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Lilianna%20Masquerade.png">YP2</set>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Garfiel Tinzel</name>
+          <prop>
+            <layout>normal</layout>
+            <colors>RG</colors>
+            <manacost>2RG</manacost>
+            <cmc>4</cmc>
+            <type>Legendary Creature - Human Beast</type>
+            <maintype>Creature</maintype>
+            <pt>2/2</pt>
+            <side>front</side>
+            <coloridentity>RG</coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garfiel%20Tinzel.png">YP2</set>
+          <related attach="transform">Garf, Golden Tiger</related>
+          <tablerow>2</tablerow>
+          <text>Haste
+When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
+Sacrifice a land: Garfiel gains indestructible until end of turn.
+2RRGG: Transform Garfiel.
+--- 
+</text>
+        </card>
+        <card>
+          <name>Garf, Golden Tiger</name>
+          <prop>
+            <layout>normal</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Legendary Creature - Cat Beast</type>
+            <maintype>Creature</maintype>
+            <pt>4/4</pt>
+            <side>back</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set rarity="common" picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Garf%20Golden%20Tiger.png">YP2</set>
+          <related attach="transform">Garfiel Tinzel</related>
+          <tablerow>2</tablerow>
+          <text>Trample
+When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.</text>
+        </card>
+                
+        <!-->Tokens</-->
+
+        <card>
+          <name>Insect</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Creature - Insect</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Insect.png">YP2</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text>Flying</text>
+        </card>
+        <card>
+          <name>Construct</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Artifact Creature - Construct</type>
+            <maintype>Creature</maintype>
+            <pt>0/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Construct.png">YP2</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Ice Soldier</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Creature - Golem</type>
+            <maintype>Creature</maintype>
+            <pt>1/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Ice%20Soldier.png">YP2</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text></text>
+        </card>
+        <card>
+          <name>Spirit</name>
+          <prop>
+            <layout>token</layout>
+            <colors></colors>
+            <manacost></manacost>
+            <cmc>0</cmc>
+            <type>Token Creature - Spirit</type>
+            <maintype>Creature</maintype>
+            <pt>0/1</pt>
+            <side>front</side>
+            <coloridentity></coloridentity>
+          </prop>
+          <set picURL="https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Spirit.png">YP2</set>
+          <token>1</token>
+          <tablerow>2</tablerow>
+          <text></text>
         </card>
   </cards>
 </cockatrice_carddatabase>

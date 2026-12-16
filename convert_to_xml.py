@@ -59,7 +59,7 @@ while True:
     if "[MainSlot]" in filetext:
         prompt = filetext.split("[CustomCards]")[1].split("[MainSlot]")[0]
     else:
-        prompt = filetext.split("[CustomCards]")[1].split("[Common(5)]")[0]
+        prompt = filetext.split("[CustomCards]")[1].split("[Mythic(1)]")[0]
     #prompt = prompt.replace("\n", "").replace("  ", "")
     print(prompt)
     jsonprompt = json.loads(prompt)
@@ -73,6 +73,7 @@ while True:
             cardback.side = "back"
             cardback.transform = card.name
             cards.append(cardback)
+    cards = list(sorted(cards, key=lambda x: "Token" in x.type))
     fulltext = f"""<?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_carddatabase version="4">
   <sets>
@@ -83,6 +84,7 @@ while True:
     </set>
   </sets>
   <cards>"""
+    tokentime = False
     for card in cards:
         cmc = 0
         if card.manacost != "":
@@ -103,6 +105,12 @@ while True:
             tokentext = """
           <token>1</token>"""
             layout = "token"
+            if not tokentime:
+                tokentime = True
+                fulltext = fulltext + """
+                
+        <!-->Tokens</-->
+"""
         if "Room" in card.type or "Hunt" in card.type and not "Hunter" in card.type:
             orientation = """
           <landscapeOrientation>1</landscapeOrientation>"""
