@@ -95,10 +95,10 @@ Whenever another Cat you control becomes tapped, untap Maple &amp; Cinnamon.
         <colors></colors>
         <manacost></manacost>
         <cmc>0</cmc>
-        <type>Legendary land</type>
-        <maintype>land</maintype>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
       </prop>
-      <tablerow>1</tablerow>
+      <tablerow>0</tablerow>
       <text>This land enters tapped.
 {T}: Add one mana of any colour to your mana pool.
 {3}, {T}: Create a Food Token.</text>
@@ -145,6 +145,33 @@ WUBRG, {T}: Search your Library for a Cat card, reveal it then put that card in 
       <tablerow>1</tablerow>
       <text>Whenever equipped creature attacks, put a stun counter on it.
 {2}: Attach Cat Toy to target creature an opponent controls. Activate only as a sorcery.</text>
+    </card>
+    <card>
+      <name>Sekai Connect</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>3R</manacost>
+        <cmc>4</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Reveal cards from the top of your library until you reveal a Cat card. Put that card into your hand and the rest on the bottom of your library in a random order.</text>
+    </card>
+    <card>
+      <name>Cacao</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>1U</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Cat </type>
+        <maintype>Creature</maintype>
+        <pt>0/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When Cacao enters the battlefield, you may exile another target Cat you control, then return that card to the battlefield under your control.</text>
     </card>
 
     <!-->Tokens</-->

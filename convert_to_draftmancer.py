@@ -56,7 +56,6 @@ for file_path in directory.glob("*.xml"):
                     card.subtypes = " ".join(types[:(types.index("//"))][(types.index("-") + 1):])
             else:
                 card.side = 1
-                print("this card is on the back side and im putting it in that folder")
                 if "-" not in types:
                     card.type = " ".join(types)
                 else:
@@ -138,17 +137,21 @@ fulltext = fulltext + """\n]
 for card in cards:
     if "Token" not in card.type and card.rarity == "mythic":
         fulltext = fulltext +f"4 {card.name}\n"
-fulltext = fulltext + """[Rare(4)]\n"""
+fulltext = fulltext + """[Rare(3)]\n"""
 for card in cards:
     if "Token" not in card.type and card.rarity == "rare":
         fulltext = fulltext +f"4 {card.name}\n"
+fulltext = fulltext + """[Land(2)]\n"""
+for card in cards:
+    if "Token" not in card.type and "Land" in card.type and card.rarity in ["uncommon", "common"]:
+        fulltext = fulltext +f"4 {card.name}\n"
 fulltext = fulltext + """[Uncommon(5)]\n"""
 for card in cards:
-    if "Token" not in card.type and card.rarity == "uncommon":
+    if "Token" not in card.type and "Land" not in card.type and card.rarity == "uncommon":
         fulltext = fulltext +f"4 {card.name}\n"
 fulltext = fulltext + """[Common(5)]\n"""
 for card in cards:
-    if "Token" not in card.type and card.rarity == "common":
+    if "Token" not in card.type and "Land" not in card.type and card.rarity == "common":
         fulltext = fulltext +f"4 {card.name}\n"
 # print(fulltext)
 with open("draftmanceroutput.txt", "w", encoding="utf-8") as draftmancerfile:

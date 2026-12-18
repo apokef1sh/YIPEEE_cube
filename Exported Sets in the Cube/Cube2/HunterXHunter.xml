@@ -464,7 +464,7 @@ When Hypnosis Butterfly enters, gain control of target creature you don’t cont
       </prop>
       <tablerow>2</tablerow>
       <text>Whenever a creature you control but don’t own dies, draw a card.
-3U: When target creature an opponent controls dies this turn, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.
+3U, {T}: When target creature an opponent controls dies this turn, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.
 4UUU: Gain control of target creature.</text>
     </card>
     <card>
@@ -672,7 +672,7 @@ When The Great Stamp is dealt combat damage by a creature with first strike, des
         <pt>1/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>3W: Create a token that’s a copy of this creature without this ability.
+      <text>3W, {T}: Create a token that’s a copy of this creature without this ability.
 This creature gets +1/+0 for each other creature named Eleven Black Children you control.</text>
     </card>
     <card>
@@ -699,13 +699,13 @@ When Nostrade Bodyguard attacks, you may pay {4}, if you do, populate. (Create a
         <cmc>5</cmc>
         <type>Legendary Creature - Human Spider </type>
         <maintype>Creature</maintype>
-        <pt>5/4</pt>
+        <pt>4/4</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-Chrollo has all abilities of creatures with bandit counters.
+      <text>Ren 4
+Chrollo has all abilities of creatures with bandit counters except ren abilities.
 Abilities of creatures with bandit counters on them don’t trigger and can’t be activated.
-WUBRG: Put a bandit counter on target creature.              </text>
+WUBRG: Put a bandit counter on target creature.       </text>
     </card>
     <card>
       <name>Risky Dice</name>
@@ -869,7 +869,7 @@ Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Des
         <pt>3/3</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Create Blinky, a legendary 1/1 black Construct enchantment creature token with “When this creature enters, exile all other artifacts and enchantments until this creature leaves the battlefield. Put a +1/+1 counter on this creature for each card exiled this way.”       </text>
+      <text>When Shizuku enters, create Blinky, a legendary 1/1 black Construct enchantment creature token with “When this creature enters, exile all other artifacts and enchantments until this creature leaves the battlefield. Put a +1/+1 counter on this creature for each card exiled this way.”       </text>
     </card>
     <card>
       <name>Rising Sun</name>
@@ -957,8 +957,8 @@ Whenever a creature an opponent controls dies, if it was dealt damage this turn 
       </prop>
       <tablerow>2</tablerow>
       <text>Reach, ren 5
-When Neferpitou enters, each creature you don’t control loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1.
-Terpsichora — {3}: Neferpitou gets +1/+1 and flying until end of turn.</text>
+When Neferpitou enters, each creature you don’t control loses all abilities and gets -X/-X until end of turn, where X is the number of creature cards in all graveyards.
+Doctor Blythe — 2WUB: Return target creature from a graveyard to the battlefield under your control. Exile it at the beginning of the next end step.</text>
     </card>
     <card>
       <name>Menthuthuyoupi, Fleshrender</name>
@@ -973,7 +973,7 @@ Terpsichora — {3}: Neferpitou gets +1/+1 and flying until end of turn.</text>
       </prop>
       <tablerow>2</tablerow>
       <text>Ren 12 (At the beginning of your upkeep, add twelve {B}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-2BBB: Youpi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put two +1/+1 counters on him.                  </text>
+3BBB: Youpi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put a +1/+1 counter on him.                  </text>
     </card>
     <card>
       <name>Shaiapouf, Mindscraper</name>
@@ -1069,7 +1069,7 @@ Combat damage is dealt to Indoor Fish in the form of -1/-1 counters.
         <colors>U</colors>
         <manacost>U</manacost>
         <cmc>1</cmc>
-        <type>Enchantment - Aura </type>
+        <type>Tribal Enchantment - Aura Construct </type>
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
@@ -1088,7 +1088,7 @@ Whenever enchanted creature is dealt damage, Illumi’s Needle deals that much d
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+      <text>
 I — Search your library for a Chimera Ant card, reveal it, then put it into your hand.
 II — You may sacrifice a Food. If you do, draw two cards.
 III — Destroy all non-Chimera Ant creatures. Create a Food token for each card destroyed this way.</text>
@@ -1163,7 +1163,75 @@ Whenever a creature enters under your control, put a charge counter on Shiso Tre
       </prop>
       <tablerow>2</tablerow>
       <text>When this creature enters, look at the top 3 cards of your library. You may reveal an instant or sorcery from among them and put it into your hand. Put the rest on the bottom of your library in any order.
-6U: Return Harbormaster to your hand.</text>
+6U, {T}: Return Harbormaster to your hand.</text>
+    </card>
+    <card>
+      <name>Bounce Back</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>2UU</manacost>
+        <cmc>4</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Counter target instant or sorcery spell or activated ability, then copy the spell or ability countered this way. You may choose new targets for the copy.</text>
+    </card>
+    <card>
+      <name>Meteoric Volleyball</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>RR</manacost>
+        <cmc>2</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Meteoric Volleyball deals 6 damage to target creature. If that creature is dealt excess damage this way add that much {R}. Spend this mana only to activate abilities.</text>
+    </card>
+    <card>
+      <name>Book!</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>3U</manacost>
+        <cmc>4</cmc>
+        <type>Tribal Enchantment - Construct </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Your maximum hand size is 100.
+Once per turn, when you draw a card, you may reveal it. If you reveal a noncreature card this way, draw a card. </text>
+    </card>
+    <card>
+      <name>Greed Island Player</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>UR</colors>
+        <manacost>2UR</manacost>
+        <cmc>4</cmc>
+        <type>Creature - Human Mercenary </type>
+        <maintype>Creature</maintype>
+        <pt>2/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature enters, you may draw 2 cards. Then discard a card unless you discard a land card.
+Whenever you cast a noncreature spell, Greed Island Player deals 1 damage to target opponent.</text>
+    </card>
+    <card>
+      <name>Conjurer Training</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
+        <type>Enchantment</type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>When a Construct enters the battlefield under your control, you get an experience counter, then you may put a +1/+1 counter on target creature.</text>
     </card>
 
     <!-->Tokens</-->
