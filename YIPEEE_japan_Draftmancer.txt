@@ -6,8 +6,6 @@
 }
 [CustomCards]
 [
-[CustomCards]
-[
 
         {
             "id": "c7b4a19e-100d-462f-8b35-6064f7ec2f14",
