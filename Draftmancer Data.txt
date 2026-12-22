@@ -1,0 +1,7 @@
+[Settings]
+{
+    "name": "Yipeee Cube 2: Cube, Japan",
+    "colorBalance": false,
+    "cardBack": "https://lh3.googleusercontent.com/d/1p6BQ9NAWpVMY8vPDJjhU2kvC98-P9joA"
+}
+[CustomCards]

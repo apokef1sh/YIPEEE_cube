@@ -35,7 +35,7 @@ def get_card_from_json(jsontext: dict):
     if "colors" in jsontext.keys():
         card.colors = "".join(jsontext["colors"])
     card.image = jsontext["image"].replace("Ã©", "é")
-    card.oracle_text = jsontext["oracle_text"].replace("&", "&amp;")
+    card.oracle_text = jsontext["oracle_text"].replace("&", "&amp;").replace("Ã¢â‚¬Â¢", "•").replace("â€™", "'").replace("â€œ", "\\\"").replace("Ã¢â‚¬", "\\\"").replace("â€”", "—").replace("â€ ", "\\\"")
     if "back" in jsontext.keys():
         card.transform = jsontext["back"]["name"]
         print(card.transform)

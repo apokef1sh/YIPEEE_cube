@@ -39,11 +39,18 @@ for file_path in directory.glob("*.xml"):
         print("new card")
         card = Card()
         card.name = new_card.split("<name>")[1].split("</name>")[0].replace("&apos;", "").replace("Ã©", "é").replace("&amp;", "")
+        if len([card2 for card2 in cards if card2.name == card.name]) > 0 and "<token>1" in filetext:
+            newcardnum = 1
+            if card.name[-1:].isdigit():
+                newcardnum = int(card.name[-1:])
+                newcardnum += 1
+                card.name = card.name[:-1]
+            card.name = card.name+str(newcardnum)
         if "<manacost>" in new_card:
             card.manacost = new_card.split("<manacost>")[1].split("</manacost>")[0]
         if "<set rarity=" in new_card:
             card.rarity = new_card.split("<set rarity=\"")[1].split("\">")[0]
-        card.oracle_text = new_card.split("<text>")[1].split("</text>")[0]
+        card.oracle_text = new_card.split("<text>")[1].split("</text>")[0].replace("â€™", "'").replace("â€œ", "\\\"").replace("â€œ", "\\\"").replace("â€”", "—").replace("â€ ", "\\\"")
         types = new_card.split("<type>")[1].split("</type>")[0].split()
         card.exact_type_line = types
         if "//" in types:
@@ -128,7 +135,7 @@ for card in cards:
         if len(cards_side2) > 0:
             card.back_text = f"""
             "back": {get_card_as_string(cards_side2[0])},"""
-            cards_side2.remove(cards_side2[0])
+            del cards_side2[0]
     fulltext = fulltext + get_card_as_string(card)
     if not cards[len(cards)-1] == card:
         fulltext = fulltext + ","

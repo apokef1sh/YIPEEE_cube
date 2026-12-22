@@ -297,8 +297,8 @@ BG: Each opponent mills 3 cards. For each creature card milled this way create a
 If this Frederica Baumann was kicked, she enters with three +1/+1 counters and gains lifelink.</text>
     </card>
     <card>
-      <name>Garfiel Tinzel</name>
-      <set rarity="rare"></set>
+      <name>Garf, Golden Tiger</name>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>M</colors>
         <manacost>2RG</manacost>
@@ -308,10 +308,9 @@ If this Frederica Baumann was kicked, she enters with three +1/+1 counters and g
     <pt>2/2 // </pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Haste
-When Garfiel enters, put a +1/+1 counter on him for each mountain you control. 
-Sacrifice a land: Garfiel gains indestructible until end of turn.
-2RRGG: Transform Garfiel.
+      <text>Kicker 2RG (You may pay an additional 2RG as you cast this spell.)
+When Garf enters, if he was kicked, put X +1/+1 counters on him and he gains trample. X is the number of forests and mountains you control. 
+Sacrifice a land: Garf, Golden Tiger becomes indestructible until end of turn.
 --- 
 </text>
     </card>
@@ -700,7 +699,7 @@ Whenever a legendary creature dies, you get an experience counter.</text>
     </card>
     <card>
       <name>Regulus, Little King</name>
-      <set rarity="mythic"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
         <manacost>4W</manacost>
@@ -745,38 +744,6 @@ When a creature with “Emilia” in its name dies, you may pay 2UU, if you do, 
 --- 
 When this creature transforms into Puck, Beast of the End, tap each other creature.
 At the beginning of your upkeep, destroy all tapped creatures.</text>
-    </card>
-    <card>
-      <name>Puck, Beast of The End</name>
-      <set rarity=""></set>
-      <prop>
-        <colors>U</colors>
-        <manacost></manacost>
-        <cmc>0</cmc>
-        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
-        <maintype>Creature</maintype>
-    <pt>10/10 // </pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
-At the beginning of your upkeep, destroy all tapped creatures.
---- 
-</text>
-    </card>
-    <card>
-      <name>Garf, Golden Tiger</name>
-      <set rarity=""></set>
-      <prop>
-        <colors>RG</colors>
-        <manacost></manacost>
-        <cmc>0</cmc>
-        <type>Legendary Creature - Cat Beast </type>
-        <maintype>Creature</maintype>
-        <pt>4/4</pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>Trample
-When this creature transforms into Garf, Golden Tiger, it gets +2/+2 until end of turn and fights target creature.</text>
     </card>
     <card>
       <name>Felt, Blessed by the Wind</name>
@@ -1082,8 +1049,8 @@ Sacrifice a Treasure: Regenerate Priscilla, Sun Princess. You may </text>
         <pt>0/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>When Petra Leyte enters Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)
-{T}: Add {U}</text>
+      <text>When Petra Leyte enters Proliferate.
+Your maximum hand size is increased by 1.</text>
     </card>
     <card>
       <name>Lilianna, Wandering Songstress</name>
@@ -1144,6 +1111,23 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
       <text>This land enters tapped.
 {T}: Add {G} or {W}.
 {4}, {T}: Exchange control of two target artifacts.</text>
+    </card>
+    <card>
+      <name>Puck, Beast of The End</name>
+      <set rarity=""></set>
+      <prop>
+        <colors>U</colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
+        <maintype>Creature</maintype>
+    <pt>10/10 // </pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.
+--- 
+</text>
     </card>
 
     <!-->Tokens</-->

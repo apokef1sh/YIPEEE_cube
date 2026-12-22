@@ -106,7 +106,7 @@ Whenever you target a creature for the first time each turn, you get an experien
         <colors>W</colors>
         <manacost>4WWW</manacost>
         <cmc>7</cmc>
-        <type>Legendary Creature - Human Monk </type>
+        <type>Legendary Creature - Human Hunter </type>
         <maintype>Creature</maintype>
         <pt>8/8</pt>
       </prop>
@@ -231,7 +231,7 @@ Whenever a nontoken creature dies, create a 1/1 black Insect creature token with
         <cmc>1</cmc>
         <type>Creature - Bird </type>
         <maintype>Creature</maintype>
-        <pt>1/1</pt>
+        <pt>0/1</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Flying
@@ -438,11 +438,11 @@ Enchanted creature gets +2/+2 and has ren 5. (At the beginning of your upkeep, a
     </card>
     <card>
       <name>Hypnosis Butterfly</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>U</colors>
-        <manacost>2U</manacost>
-        <cmc>3</cmc>
+        <manacost>4U</manacost>
+        <cmc>5</cmc>
         <type>Creature - Insect </type>
         <maintype>Creature</maintype>
         <pt>1/1</pt>
@@ -515,7 +515,7 @@ Mayhem {R}</text>
     </card>
     <card>
       <name>Heaven&apos;s Arena Referee</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>R</colors>
         <manacost>1R</manacost>
@@ -529,7 +529,7 @@ Mayhem {R}</text>
     </card>
     <card>
       <name>Bungee Gum</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>B</colors>
         <manacost>2/B</manacost>
@@ -619,14 +619,14 @@ When the equipped creature’s controller activates an ability of a creature, sa
     </card>
     <card>
       <name>The Great Stamp</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>R</colors>
         <manacost>3R</manacost>
         <cmc>4</cmc>
         <type>Creature - Boar </type>
         <maintype>Creature</maintype>
-        <pt>4/6</pt>
+        <pt>4/5</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Trample
@@ -634,17 +634,18 @@ When The Great Stamp is dealt combat damage by a creature with first strike, des
     </card>
     <card>
       <name>Underworld Bidders</name>
-      <set rarity="common"></set>
+      <set rarity="uncommon"></set>
       <prop>
         <colors>B</colors>
-        <manacost>1BB</manacost>
+        <manacost>2B</manacost>
         <cmc>3</cmc>
         <type>Creature - Human Advisor </type>
         <maintype>Creature</maintype>
         <pt>1/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Exhaust — {T}, Sacrifice X Treasures: Gain control of target artifact with mana value X.</text>
+      <text>When you cast your first spell each turn, if mana from a Treasure was spent to cast it, each opponent loses one life and you may draw a card.
+Exhaust — {T}, Sacrifice X Treasures: Gain control of target artifact with mana value X.</text>
     </card>
     <card>
       <name>Squala&apos;s Dogs</name>
@@ -684,10 +685,10 @@ This creature gets +1/+0 for each other creature named Eleven Black Children you
         <cmc>2</cmc>
         <type>Creature - Human Hunter </type>
         <maintype>Creature</maintype>
-        <pt>2/2</pt>
+        <pt>1/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Ren 3 (At the beginning of your upkeep, add three {W}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+      <text>Ren 2 (At the beginning of your upkeep, add two {W}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
 When Nostrade Bodyguard attacks, you may pay {4}, if you do, populate. (Create a token that’s a copy of a creature token you control.)</text>
     </card>
     <card>
@@ -743,7 +744,7 @@ Equip {2}</text>
         <colors>W</colors>
         <manacost>4W</manacost>
         <cmc>5</cmc>
-        <type>Legendary Creature - Human Mercenary </type>
+        <type>Legendary Creature - Human Hunter </type>
         <maintype>Creature</maintype>
         <pt>4/4</pt>
       </prop>
@@ -776,11 +777,11 @@ Big Bang Impact — 6RRR: If Uvogin is attacking, untap him and there is an addi
         <cmc>4</cmc>
         <type>Legendary Creature - Human Spider </type>
         <maintype>Creature</maintype>
-        <pt>5/2</pt>
+        <pt>4/2</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>Flash, ren 4 (At the beginning of your upkeep, add four {G}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-{X}: Until end of turn, whenever an opponent casts a spell or activates an ability that targets a creature you control, they may pay {X}. If they don’t, counter that spell or ability. Activate only as a sorcery.</text>
+{X}: Until end of turn, whenever an opponent casts a spell or activates an ability that targets a creature you control, they may pay {X}. If they don’t, counter that spell or ability. Activate only as a sorcery.             </text>
     </card>
     <card>
       <name>Feitan, No 2</name>
@@ -882,7 +883,7 @@ Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Des
         <maintype>Sorcery</maintype>
       </prop>
       <tablerow>3</tablerow>
-      <text>Until end of turn, target creature gains “Exhaust — {32/R}: Destroy all creatures. This creature deals damage equal to the combined power of those creatures to any target.” (Activate each exhaust ability only once.)</text>
+      <text>Until end of turn, target creature gains “Exhaust — {22/R}: Destroy all creatures. This creature deals damage to target opponent equal to the highest power among creatures destroyed this way.” (Activate each exhaust ability only once.)</text>
     </card>
     <card>
       <name>Kortopi, No 12</name>
@@ -927,7 +928,7 @@ Whenever a creature leaves the battlefield, if it had counters on it, put those 
       </prop>
       <tablerow>0</tablerow>
       <text>{T}: Add {C}.
-{4}: Exile the top card of your library. You may play that card this turn.</text>
+XXX, {T}, Sacrifice Meteor City: Exile the top X cards of your library. You may play those cards this turn.</text>
     </card>
     <card>
       <name>Chimera Ant Queen</name>
@@ -988,7 +989,7 @@ Doctor Blythe — 2WUB: Return target creature from a graveyard to the battlefie
       </prop>
       <tablerow>2</tablerow>
       <text>Flying, ren 2
-Spiritual Message — 4U: Look at the top three cards of target opponent’s library and exile one face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell. Put the rest on the top or bottom of their library in any order.               </text>
+Spiritual Message — 4U, {T}: Look at the top two cards of target opponent’s library and exile one face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell. Put the rest on the bottom of their library in any order.               </text>
     </card>
     <card>
       <name>Hunter License</name>
@@ -1134,7 +1135,7 @@ Whenever a creature enters under your control, put a charge counter on Shiso Tre
       <tablerow>0</tablerow>
       <text>Masadora enters tapped unless you’ve cast a noncreature spell this turn.
 {T}: Add {U} or {R}.
-{T}, Sacrifice a Treasure: Add three mana of any one color. Spend this mana only to cast instants and sorcery spells.</text>
+{T}, Sacrifice a Treasure: Add three mana of any one color. Spend this mana only to cast instant and sorcery spells.</text>
     </card>
     <card>
       <name>Lighthouse Hideout</name>
@@ -1167,7 +1168,7 @@ Whenever a creature enters under your control, put a charge counter on Shiso Tre
     </card>
     <card>
       <name>Bounce Back</name>
-      <set rarity="uncommon"></set>
+      <set rarity="common"></set>
       <prop>
         <colors>U</colors>
         <manacost>2UU</manacost>
@@ -1189,7 +1190,7 @@ Whenever a creature enters under your control, put a charge counter on Shiso Tre
         <maintype>Sorcery</maintype>
       </prop>
       <tablerow>3</tablerow>
-      <text>Meteoric Volleyball deals 6 damage to target creature. If that creature is dealt excess damage this way add that much {R}. Spend this mana only to activate abilities.</text>
+      <text>Meteoric Volleyball deals 6 damage to target creature. If that creature is dealt excess damage this way, add that much {R}. Spend this mana only to activate abilities.</text>
     </card>
     <card>
       <name>Book!</name>
@@ -1217,7 +1218,7 @@ Once per turn, when you draw a card, you may reveal it. If you reveal a noncreat
         <pt>2/3</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>When this creature enters, you may draw 2 cards. Then discard a card unless you discard a land card.
+      <text>When this creature enters, you may draw two cards, then discard two cards unless you discard a land card.
 Whenever you cast a noncreature spell, Greed Island Player deals 1 damage to target opponent.</text>
     </card>
     <card>
@@ -1225,13 +1226,98 @@ Whenever you cast a noncreature spell, Greed Island Player deals 1 damage to tar
       <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
-        <manacost>2W</manacost>
-        <cmc>3</cmc>
+        <manacost>1W</manacost>
+        <cmc>2</cmc>
         <type>Enchantment</type>
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
       <text>When a Construct enters the battlefield under your control, you get an experience counter, then you may put a +1/+1 counter on target creature.</text>
+    </card>
+    <card>
+      <name>Ant Queen&apos;s Castle</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Legendary Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>{T}: Add one mana of any color. Spend this mana only to cast Chimera Ant spells.
+WUBRG, Sacrifice Ant Queen’s Castle: Exile target creature card from a graveyard. Create a copy of that card except it’s a Chimera Ant in addition to its other types.</text>
+    </card>
+    <card>
+      <name>Awakened Ant Soldier</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>3W</manacost>
+        <cmc>4</cmc>
+        <type>Creature - Chimera Ant Soldier </type>
+        <maintype>Creature</maintype>
+        <pt>3/3</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Ren 2 (At the beginning of your upkeep, add two {W}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
+Other Chimera Ants you control have ren 1.</text>
+    </card>
+    <card>
+      <name>Phagogenesis</name>
+      <set rarity="rare"></set>
+      <prop>
+        <colors>BG</colors>
+        <manacost>2BG</manacost>
+        <cmc>4</cmc>
+        <type>Enchantment</type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>Whenever a creature an opponent controls dies, you may exile it with an incubation counter on it.
+You may cast spells with incubation counters on them from exile by discarding a card in addition to paying their other costs. Creatures cast this way are Chimera Ants in addition to their other types.</text>
+    </card>
+    <card>
+      <name>Nen Exorcism</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>3W</manacost>
+        <cmc>4</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Create a 0/3 white Construct enchantment creature token with “When this creature enters, exile target nonland permanent until this creature leaves the battlefield.” and “At the beginning of your upkeep, sacrifice this creature unless you pay {2}.”</text>
+    </card>
+    <card>
+      <name>The Mighty Coburn</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>1U</manacost>
+        <cmc>2</cmc>
+        <type>Creature - Chimera Ant Fish </type>
+        <maintype>Creature</maintype>
+        <pt>1/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Islandwalk
+When this creature deals combat damage to a player, you may draw a card, then discard a card unless you’ve cast a noncreature spell this turn.</text>
+    </card>
+    <card>
+      <name>Ant Sprinter</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>WR</colors>
+        <manacost>1RW</manacost>
+        <cmc>3</cmc>
+        <type>Creature - Chimera Ant Cat </type>
+        <maintype>Creature</maintype>
+        <pt>2/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>First strike, haste, lifelink</text>
     </card>
 
     <!-->Tokens</-->
@@ -1286,6 +1372,20 @@ Enchanted creature can’t attack or block and it’s activated abilities can’
       </prop>
       <tablerow>2</tablerow>
       <text>When Blinky enters, exile all other artifacts and enchantments until Blinky leaves the battlefield. Put a +1/+1 counter on Blinky for each card exiled this way.</text>
+      <token>1</token>
+    </card>
+    <card>
+      <name>Construct</name>
+      <set></set>
+      <prop>
+        <colors>W</colors>
+        <type>Token Enchantment Creature - Construct </type>
+        <maintype>Creature</maintype>
+        <pt></pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>When this creature enters, exile target nonland permanent until this creature leaves the battlefield. 
+At the beginning of your upkeep, sacrifice this creature unless you pay {2}.</text>
       <token>1</token>
     </card>
 
