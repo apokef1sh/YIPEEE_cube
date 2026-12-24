@@ -250,8 +250,8 @@ When this creature enters, create a 1/1 blue Fish creature token.</text>
       </prop>
       <tablerow>0</tablerow>
       <text>Bira Fields enters tapped.
-{T}: Add {G} or {B}.
-BB, {T}: Target creature you control gains “Whenever this creature dies, draw a card”. Sacrifice that creature at the beginning of the next end step.</text>
+{T}: Add {B} or {R}.
+RR, {T}: Target creature you control gains haste and “Whenever this creature dies, draw a card”. Sacrifice that creature at the beginning of the next end step.</text>
     </card>
     <card>
       <name>Six-Legged Flying Beast</name>
@@ -668,7 +668,7 @@ Exhaust — {T}, Sacrifice X Treasures: Gain control of target artifact with man
         <colors>W</colors>
         <manacost>1W</manacost>
         <cmc>2</cmc>
-        <type>Creature - Elemental </type>
+        <type>Creature - Elemental Construct </type>
         <maintype>Creature</maintype>
         <pt>1/1</pt>
       </prop>
@@ -856,7 +856,7 @@ Ripper Cyclotron — 1G: Phinks gets +1/+0 until end of turn.</text>
       </prop>
       <tablerow>2</tablerow>
       <text>Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature’s colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can’t be zero.                 </text>
+Double Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can’t be zero.</text>
     </card>
     <card>
       <name>Shizuku, No 8</name>
@@ -974,7 +974,7 @@ Doctor Blythe — 2WUB: Return target creature from a graveyard to the battlefie
       </prop>
       <tablerow>2</tablerow>
       <text>Ren 12 (At the beginning of your upkeep, add twelve {B}. Spend this mana only to activate abilities. This mana lasts until end of turn.)
-3BBB: Youpi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put a +1/+1 counter on him.                  </text>
+3BBB: Menthuthuyoupi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put a +1/+1 counter on him.                  </text>
     </card>
     <card>
       <name>Shaiapouf, Mindscraper</name>
@@ -1018,7 +1018,7 @@ Spiritual Message — 4U, {T}: Look at the top two cards of target opponent’s 
       <tablerow>0</tablerow>
       <text>NGL Village enters tapped.
 {T}: Add {G} or {W}.
-3G, {T}, Sacrifice NGL Village: Destroy target artifact or enchantment. It’s controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle.</text>
+{1}, {T}, Tap an untapped creature you control: Create a Food token.</text>
     </card>
     <card>
       <name>Soul of the Spider</name>
@@ -1089,7 +1089,7 @@ Whenever enchanted creature is dealt damage, Illumi’s Needle deals that much d
         <maintype>Enchantment</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>
+      <text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Search your library for a Chimera Ant card, reveal it, then put it into your hand.
 II — You may sacrifice a Food. If you do, draw two cards.
 III — Destroy all non-Chimera Ant creatures. Create a Food token for each card destroyed this way.</text>
@@ -1245,7 +1245,7 @@ Whenever you cast a noncreature spell, Greed Island Player deals 1 damage to tar
         <maintype>Land</maintype>
       </prop>
       <tablerow>0</tablerow>
-      <text>{T}: Add one mana of any color. Spend this mana only to cast Chimera Ant spells.
+      <text>{T}: Add one mana of any color. Spend this mana only to cast Chimera Ant spells or to activate abilities.
 WUBRG, Sacrifice Ant Queen’s Castle: Exile target creature card from a graveyard. Create a copy of that card except it’s a Chimera Ant in addition to its other types.</text>
     </card>
     <card>
@@ -1275,7 +1275,7 @@ Other Chimera Ants you control have ren 1.</text>
       </prop>
       <tablerow>1</tablerow>
       <text>Whenever a creature an opponent controls dies, you may exile it with an incubation counter on it.
-You may cast spells with incubation counters on them from exile by discarding a card in addition to paying their other costs. Creatures cast this way are Chimera Ants in addition to their other types.</text>
+You may cast spells with incubation counters on them from exile by sacrificing a Food in addition to paying their other costs. Creatures cast this way are Chimera Ants in addition to their other types.</text>
     </card>
     <card>
       <name>Nen Exorcism</name>
@@ -1318,6 +1318,134 @@ When this creature deals combat damage to a player, you may draw a card, then di
       </prop>
       <tablerow>2</tablerow>
       <text>First strike, haste, lifelink</text>
+    </card>
+    <card>
+      <name>NGL Checkpoint</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>NGL Checkpoint enters tapped.
+{T}: Add {G} or {U}.
+3G, {T}, Sacrifice NGL Checkpoint: Destroy target artifact or enchantment. It’s controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle.</text>
+    </card>
+    <card>
+      <name>Grove of the Selection</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors></colors>
+        <manacost></manacost>
+        <cmc>0</cmc>
+        <type>Land</type>
+        <maintype>Land</maintype>
+      </prop>
+      <tablerow>0</tablerow>
+      <text>Grove of the Selection enters tapped unless you control a Food.
+{T}: Add {B} or {G}. Put a nest counter on Grove of the Selection.
+{T}, Remove three nest counters from Grove of the Selection: Create a Food token.</text>
+    </card>
+    <card>
+      <name>Prepare the Feast</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>B</colors>
+        <manacost>2B</manacost>
+        <cmc>3</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>As an additional cost to cast this spell, you may sacrifice one or more creatures. When you do, copy this spell for each creature sacrificed this way.
+Create a Food token, then draw a card.</text>
+    </card>
+    <card>
+      <name>Uncontrollable Fury</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>3R</manacost>
+        <cmc>4</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>You lose all unspent mana. Target creature gets +X/+X until end of turn, where X is the amount of mana lose this way.</text>
+    </card>
+    <card>
+      <name>Malevolent Aura</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>BG</colors>
+        <manacost>1B/GB/G</manacost>
+        <cmc>3</cmc>
+        <type>Enchantment</type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>At the beginning of each player’s end step, that player discards a card. If a noncreature card is discarded this way, each opponent loses 1 life.</text>
+    </card>
+    <card>
+      <name>Invasion of the Palace</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>W</colors>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
+        <type>Enchantment - Saga </type>
+        <maintype>Enchantment</maintype>
+      </prop>
+      <tablerow>1</tablerow>
+      <text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — If you control a tapped creature, draw a card.
+II — Put a +1/+1 counter on each tapped creature you control.
+III — Until end of turn, creatures you control get +2/+2.</text>
+    </card>
+    <card>
+      <name>God&apos;s Accomplice</name>
+      <set rarity="common"></set>
+      <prop>
+        <colors>G</colors>
+        <manacost>G</manacost>
+        <cmc>1</cmc>
+        <type>Instant</type>
+        <maintype>Instant</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Until end of turn, target creature gains shroud and “Exhaust — {2}: Target creature gains shroud until end of turn.” (Activate each exhaust ability only once.)</text>
+    </card>
+    <card>
+      <name>Morel Mackernasey</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>4UU</manacost>
+        <cmc>6</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>4/6</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>Whenever you draw a card, put a +1/+1 counter on Morel.
+3UU, {T}: Remove all counters from Morel. Manifest that many cards from the top of your library.</text>
+    </card>
+    <card>
+      <name>Knov, Dimensional Traveler</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>2R</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Creature - Human Hunter </type>
+        <maintype>Creature</maintype>
+        <pt>2/1</pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>At the beginning of combat, exile the top card of your library face down, then you may tap Knov. If you do, target opponent gains control of Knov until end of turn, then put all creature cards exiled with Knov onto the battlefield under your control. They gain haste. Exile them at the beginning of the next end step.</text>
     </card>
 
     <!-->Tokens</-->

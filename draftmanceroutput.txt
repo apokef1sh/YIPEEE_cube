@@ -8,7 +8,7 @@
 [
 
         {
-            "id": "9d6f727c-29c4-449c-8639-3891a476ca68",
+            "id": "e5414421-1f28-4fc6-9abf-1cb1bb6caebb",
             "name": "Gon Freecss",
             "mana_cost": "2G",
             "type": "Legendary Creature",
@@ -26,7 +26,7 @@
             "toughness": "3"
         },
         {
-            "id": "a0c5894a-4482-47a1-900f-d6d9108d3251",
+            "id": "bbb650d1-b339-44a9-814e-c7388bcb9b8a",
             "name": "Killua Zoldyck",
             "mana_cost": "2B",
             "type": "Legendary Creature",
@@ -44,7 +44,7 @@
             "toughness": "2"
         },
         {
-            "id": "3936a706-3aa5-4ee2-9fe3-7f342d378359",
+            "id": "63c097a8-fe8b-4bf7-af90-2ec2e80b4938",
             "name": "Kurapika Kurta",
             "mana_cost": "2WU",
             "type": "Legendary Creature",
@@ -63,7 +63,7 @@
             "toughness": "3"
         },
         {
-            "id": "07ace756-666c-402a-8266-9b1d8e25a3f0",
+            "id": "a8d06cef-629d-42db-b2ff-64c2d255555e",
             "name": "Leorio Paradknight",
             "mana_cost": "2W",
             "type": "Legendary Creature",
@@ -81,7 +81,7 @@
             "toughness": "2"
         },
         {
-            "id": "f766aa52-91c9-4118-9efc-0338fd990506",
+            "id": "30916923-8ea8-42ad-9e7d-cede0a3afc90",
             "name": "Stand By",
             "mana_cost": "W",
             "type": "Instant",
@@ -93,7 +93,7 @@
             "oracle_text": "Target attacking creature gains indestructible until end of turn."
         },
         {
-            "id": "2b4d2cd4-69e0-40fd-9cfb-0c2d21ee4445",
+            "id": "7effa0b2-ba5a-4a7e-81ac-68dd496037b7",
             "name": "Hisoka Morrow",
             "mana_cost": "2UBR",
             "type": "Legendary Creature",
@@ -113,7 +113,7 @@
             "toughness": "5"
         },
         {
-            "id": "737af863-8f65-4cca-80ec-87a8e1b8c876",
+            "id": "36448f9f-781c-41ea-b97d-e0ea23b62683",
             "name": "Isaac Netero",
             "mana_cost": "4WWW",
             "type": "Legendary Creature",
@@ -131,7 +131,7 @@
             "toughness": "8"
         },
         {
-            "id": "050ad326-f6ed-454f-aa05-413bdac0f2d6",
+            "id": "7264d688-2317-45fb-9f94-493cab4a04ef",
             "name": "Noggin-Lugging Tortoise",
             "mana_cost": "2GG",
             "type": "Creature",
@@ -148,7 +148,7 @@
             "toughness": "6"
         },
         {
-            "id": "044fa80a-5b47-499a-9c13-2b865b0d2c1d",
+            "id": "6e7a4fcd-2955-4141-b95f-79ffc687135e",
             "name": "Zoldyck Hunting Dog",
             "mana_cost": "2BBB",
             "type": "Creature",
@@ -165,7 +165,7 @@
             "toughness": "4"
         },
         {
-            "id": "9d8ec052-fa8d-415f-bd0f-2ebdbba22da1",
+            "id": "7b2bca53-3a37-4d8a-a5da-7eccee4b300b",
             "name": "Master of the Swamp",
             "mana_cost": "3UU",
             "type": "Creature",
@@ -182,7 +182,7 @@
             "toughness": "4"
         },
         {
-            "id": "b44e669c-888a-4ccd-a60c-8ed921a664d5",
+            "id": "dd2678d4-5e95-40df-9c3c-03c898532198",
             "name": "Man-faced Ape",
             "mana_cost": "2G",
             "type": "Creature",
@@ -199,7 +199,7 @@
             "toughness": "2"
         },
         {
-            "id": "1a523660-1ed4-4842-a979-f67dbd265af1",
+            "id": "e21b8517-9948-4a75-bdaf-6f40e9049dad",
             "name": "Frog in Waiting",
             "mana_cost": "2G",
             "type": "Creature",
@@ -216,7 +216,7 @@
             "toughness": "3"
         },
         {
-            "id": "f234eb14-37b8-4e9f-8fb8-e7b2a1eadf8f",
+            "id": "25f4c430-6ea8-4ffc-b09f-375c57c1c077",
             "name": "Kiriko",
             "mana_cost": "1GG",
             "type": "Creature",
@@ -234,7 +234,7 @@
             "toughness": "4"
         },
         {
-            "id": "d63d90bb-5160-40c0-a87c-df6660bb73e6",
+            "id": "4643edb3-1bae-4dad-81fb-7a900dcbb77a",
             "name": "Hemotrophic Butterfly",
             "mana_cost": "2B",
             "type": "Creature",
@@ -251,7 +251,7 @@
             "toughness": "1"
         },
         {
-            "id": "b559067d-d27b-4523-9f9d-a7ea7d139754",
+            "id": "d3ac5a46-bdb3-4af6-ba83-92ed4739bf2a",
             "name": "Fisher Bird",
             "mana_cost": "G",
             "type": "Creature",
@@ -268,7 +268,7 @@
             "toughness": "1"
         },
         {
-            "id": "1d6fbc40-8cfa-40b6-8411-4fa72327d37b",
+            "id": "fce0a570-86a3-4d94-8e55-d227ba53bc03",
             "name": "Bira Fields",
             "mana_cost": "",
             "type": "Land",
@@ -277,10 +277,10 @@
                 ""
             ],
             "set": "YPE",
-            "oracle_text": "Bira Fields enters tapped.\n{T}: Add {G} or {B}.\nBB, {T}: Target creature you control gains \"Whenever this creature dies, draw a cardâ€. Sacrifice that creature at the beginning of the next end step."
+            "oracle_text": "Bira Fields enters tapped.\n{T}: Add {B} or {R}.\nRR, {T}: Target creature you control gains haste and \"Whenever this creature dies, draw a cardâ€. Sacrifice that creature at the beginning of the next end step."
         },
         {
-            "id": "a9e925bb-99cc-484a-a05b-5dcf3f28b7bf",
+            "id": "827fef2b-8f58-4a36-a0bc-2fdf396a3557",
             "name": "Six-Legged Flying Beast",
             "mana_cost": "4GG",
             "type": "Creature",
@@ -297,7 +297,7 @@
             "toughness": "6"
         },
         {
-            "id": "2bfe6609-425c-4b43-85c5-043a4a31794a",
+            "id": "2dbb1c17-c77d-426f-b952-0fece0d65e72",
             "name": "Hyper Puffball",
             "mana_cost": "1R",
             "type": "Creature",
@@ -314,7 +314,7 @@
             "toughness": "1"
         },
         {
-            "id": "c03e420e-e70f-40ca-8696-7ba23d9d79fc",
+            "id": "19cc5f88-ee70-4be5-8118-d537910b198d",
             "name": "Trick Tower Prisoners",
             "mana_cost": "1B",
             "type": "Creature",
@@ -332,7 +332,7 @@
             "toughness": "3"
         },
         {
-            "id": "0e08f011-8810-41a0-9302-95ec37707741",
+            "id": "4f771f42-094d-452f-a30f-830063f59b1c",
             "name": "Candle Game",
             "mana_cost": "B",
             "type": "Sorcery",
@@ -344,7 +344,7 @@
             "oracle_text": "Target opponent reveals a card from their hand at random. You may have them discard that card. If you don't, that player discards another card.\nDraw a card."
         },
         {
-            "id": "98438b19-406d-4815-80a0-9e6cbc032850",
+            "id": "e92e38af-742e-4fcd-a9e9-5125c51a5762",
             "name": "Feign Confidence",
             "mana_cost": "1R",
             "type": "Instant",
@@ -356,7 +356,7 @@
             "oracle_text": "Target creature gets +3/+0 and trample until end of turn. When that creature is blocked this turn, it gets -3/-0 for each creature blocking it."
         },
         {
-            "id": "f7a68014-6aa5-498e-a3de-c99d49649955",
+            "id": "246bd1a6-e338-4244-8322-66fba350ea94",
             "name": "Involuntary Cardiectomy",
             "mana_cost": "BB",
             "type": "Instant",
@@ -368,7 +368,7 @@
             "oracle_text": "Target creature gets -999/-0. At the beginning of the next end step, destroy that creature."
         },
         {
-            "id": "a17267e8-5edc-448a-b491-ba3556ab6629",
+            "id": "f7bcd926-e716-44a3-9a4e-74b09110d98a",
             "name": "Heavens Arena",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -380,7 +380,7 @@
             "oracle_text": "{T}: Add {C}.\n{T}: Add two mana of any one color. This ability can only be activated during combat."
         },
         {
-            "id": "f6b69d35-6392-42b7-bf18-83bba4a938bf",
+            "id": "52cb57ff-6727-4849-a6e6-d2dd0be4a5e1",
             "name": "Mental Manipulation",
             "mana_cost": "1B",
             "type": "Instant",
@@ -392,7 +392,7 @@
             "oracle_text": "Choose one —\nâ€¢ Remove target attacking or blocking creature from combat. Put two -1/-1 counters on it.\nâ€¢ Target opponent reveals their hand. You choose a nonland card from it. That player discards that card."
         },
         {
-            "id": "d9111548-9f8e-49d8-b4e8-e705aaee4a75",
+            "id": "97fe97dd-a045-4f40-85d8-d59356326a50",
             "name": "Arena Fighters",
             "mana_cost": "2R",
             "type": "Creature",
@@ -410,7 +410,7 @@
             "toughness": "2"
         },
         {
-            "id": "6932c56f-a7c7-430b-88e3-bc10699c45a8",
+            "id": "e42e2344-1014-4977-9198-ca2898897d66",
             "name": "Ren",
             "mana_cost": "2",
             "type": "Instant",
@@ -422,7 +422,7 @@
             "oracle_text": "Choose target creature you control. Add four mana in any combination of that creature's colors. Spend this mana only to activate abilities. Until end of turn, you don't lose this mana as steps and phases end."
         },
         {
-            "id": "cf4ad801-defb-45d9-8e2e-3c3550608857",
+            "id": "80a93433-8bef-4dec-8cc4-5ed6579ce233",
             "name": "Zushi, Student of Wing",
             "mana_cost": "1U",
             "type": "Legendary Creature",
@@ -439,7 +439,7 @@
             "toughness": "2"
         },
         {
-            "id": "10383023-52b4-4945-820f-0c81fc1be497",
+            "id": "4b3789ea-0972-4263-bd39-f84a04ed3780",
             "name": "Awakened Nen",
             "mana_cost": "4",
             "type": "Enchantment",
@@ -454,7 +454,7 @@
             "oracle_text": "Enchant creature\nEnchanted creature gets +2/+2 and has ren 5. (At the beginning of your upkeep, add five mana in any combination of that creature's colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)"
         },
         {
-            "id": "97c9a67b-03d3-4043-89b1-9183d84916f5",
+            "id": "0a21084d-51ca-47ea-985c-befef3cf04ce",
             "name": "Zetsu",
             "mana_cost": "2",
             "type": "Instant",
@@ -466,7 +466,7 @@
             "oracle_text": "Target creature has shroud and loses all other abilities until end of turn."
         },
         {
-            "id": "d2028351-29be-4957-a0bf-f14173391871",
+            "id": "e849e30e-6563-486d-ac61-e5145860e3ef",
             "name": "Hypnosis Butterfly",
             "mana_cost": "4U",
             "type": "Creature",
@@ -483,7 +483,7 @@
             "toughness": "1"
         },
         {
-            "id": "346465ce-c080-4cd7-a1d7-a142be4551fa",
+            "id": "14f5f96d-3ed7-4c79-9d7e-c961da42183e",
             "name": "Illumi, Total Control",
             "mana_cost": "2UUU",
             "type": "Legendary Creature",
@@ -501,7 +501,7 @@
             "toughness": "6"
         },
         {
-            "id": "b4c3911d-d7fe-4e3d-94ec-c8ffa5f124d0",
+            "id": "731e4342-fdb1-46ce-ab88-bbdd6484c440",
             "name": "Kalluto, the Serpents Bite",
             "mana_cost": "2UR",
             "type": "Legendary Creature",
@@ -520,7 +520,7 @@
             "toughness": "4"
         },
         {
-            "id": "2dd4992d-716d-4b10-82b4-57b1b60a82d2",
+            "id": "6493d735-7d8d-4cb1-9ba2-b632ea195c77",
             "name": "Silva, Head of the Zoldyck",
             "mana_cost": "5RR",
             "type": "Legendary Creature",
@@ -538,7 +538,7 @@
             "toughness": "6"
         },
         {
-            "id": "56d3a5ee-f784-4e50-aae1-a2c549df433f",
+            "id": "60918297-b9cf-4ec6-99b9-1273e100f68d",
             "name": "Gun Toting Ant",
             "mana_cost": "2R",
             "type": "Creature",
@@ -557,7 +557,7 @@
             "toughness": "1"
         },
         {
-            "id": "ac4a4366-8820-420c-83fa-0ac1eacdc69d",
+            "id": "b7712906-fe47-4186-abbd-9ab26dc21e2a",
             "name": "Heavens Arena Referee",
             "mana_cost": "1R",
             "type": "Creature",
@@ -574,7 +574,7 @@
             "toughness": "2"
         },
         {
-            "id": "8442cfa8-4687-4d84-8e7c-a5e99072926e",
+            "id": "04d71618-2c59-46e5-8106-6402840e715e",
             "name": "Bungee Gum",
             "mana_cost": "2/B",
             "type": "Instant",
@@ -586,7 +586,7 @@
             "oracle_text": "Until end of turn, target creature gains \"Exhaust — {3/B}: Look at target opponent's hand. You may exile a nonland card from it face down. You may cast that card for as long as it remains exiled, and you may spend mana as though it were mana of any color to cast that spell.\"(Activate each exhaust ability only once.)"
         },
         {
-            "id": "59e7528c-2a3d-497a-9a9e-ee5a9f80a219",
+            "id": "be6935dd-292f-4f89-abfe-19cf30f787de",
             "name": "Nen Box",
             "mana_cost": "1",
             "type": "Artifact",
@@ -598,7 +598,7 @@
             "oracle_text": "{6}, Sacrifice Nen Box: Surveil 3, then draw 3 cards. (To surveil 3, look at the top three cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)"
         },
         {
-            "id": "535167e1-f7f6-4064-9d8e-df84df4a5606",
+            "id": "9b2ba887-7792-4385-9f52-d1c6da4c5d68",
             "name": "Promise Thread",
             "mana_cost": "3",
             "type": "Artifact",
@@ -613,7 +613,7 @@
             "oracle_text": "Equipped creature can't attack or block, and abilities of that creature don't trigger.\nWhen the equipped creature's controller activates an ability of a creature, sacrifice Promise Thread.\n{1}: Attach this Equipment to target creature an opponent controls. Activate only as a sorcery."
         },
         {
-            "id": "7c906bfc-495c-451c-b995-09ac0e3803ff",
+            "id": "09598bc9-0522-4118-95e3-be29faefe44c",
             "name": "Sengi Guild",
             "mana_cost": "",
             "type": "Land",
@@ -625,7 +625,7 @@
             "oracle_text": "Sengi Guild enters tapped.\n{T}: Add {B}.\n4BB, {T}, Sacrifice Sengi Guild: Search your library for a card, put that card into your hand, then shuffle your library."
         },
         {
-            "id": "bfecce3f-48db-47c1-afa0-05b1d5987647",
+            "id": "4ef3ff24-3cc1-48a7-b329-bbe248bd40de",
             "name": "Trick Tower",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -637,7 +637,7 @@
             "oracle_text": "Trick Tower enters tapped.\n{T}: Add one mana of any color.\n{5}, {T}: Turn a face up permanent you control face down. (It becomes a 2/2 creature.)"
         },
         {
-            "id": "ac6155b8-58f1-4367-b946-671db9f96f1b",
+            "id": "c663d6a0-b881-4ca2-83b8-4db7d88c35a6",
             "name": "Water Divination",
             "mana_cost": "1",
             "type": "Instant",
@@ -649,7 +649,7 @@
             "oracle_text": "Roll a six-sided dice. Target creature gains the indicated ability until end of turn.\n1 — Trample\n2 — Deathtouch\n3 — Haste\n4 — Lifelink\n5 — Flying\n6 — \"At the beginning of your end step, search your library for a creature with five colors, exile it, then shuffle. This creature has all abilities of the exiled card.â€"
         },
         {
-            "id": "8925666f-8691-4cc3-9f15-95126dac8cfb",
+            "id": "7f0c6648-b70d-4321-b1f4-929c263e10dc",
             "name": "The Great Stamp",
             "mana_cost": "3R",
             "type": "Creature",
@@ -666,7 +666,7 @@
             "toughness": "5"
         },
         {
-            "id": "fb46339c-1cae-4d61-9b90-84e0c21190ac",
+            "id": "feff5a4b-d589-440f-95e4-dbfdcc51a420",
             "name": "Underworld Bidders",
             "mana_cost": "2B",
             "type": "Creature",
@@ -684,7 +684,7 @@
             "toughness": "2"
         },
         {
-            "id": "0544349a-6556-445f-a59c-c413c69f9782",
+            "id": "955bdecc-0a8c-4fb8-8d4d-30a9f508e71a",
             "name": "Squalas Dogs",
             "mana_cost": "1W",
             "type": "Creature",
@@ -701,12 +701,13 @@
             "toughness": "2"
         },
         {
-            "id": "994eb5f6-b6e3-4eb4-9e4c-9ef7c348e0cb",
+            "id": "2895f3e0-115c-47e3-88c9-8f334c17d52d",
             "name": "Eleven Black Children",
             "mana_cost": "1W",
             "type": "Creature",
             "subtypes": [
-             "Elemental"
+             "Elemental",
+             "Construct"
             ],
             "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Eleven%20Black%20Children.png",
             "colors": [
@@ -718,7 +719,7 @@
             "toughness": "1"
         },
         {
-            "id": "ee6b08d9-5fad-43e1-b906-e9a1212fa594",
+            "id": "36fa4662-7cb5-45ff-bcd3-ee941989681a",
             "name": "Nostrade Bodyguard",
             "mana_cost": "1W",
             "type": "Creature",
@@ -736,7 +737,7 @@
             "toughness": "2"
         },
         {
-            "id": "e5c48dc5-330f-440f-a358-21ff70714aab",
+            "id": "990a2cdb-e434-4df7-b974-f84a94eea312",
             "name": "Chrollo Lucilfer, No 0",
             "mana_cost": "WUBRG",
             "type": "Legendary Creature",
@@ -758,7 +759,7 @@
             "toughness": "4"
         },
         {
-            "id": "361780ea-df3d-42f1-932e-912f051d85f4",
+            "id": "f79a8cd2-66ba-4300-be73-3a82cfb39362",
             "name": "Risky Dice",
             "mana_cost": "2",
             "type": "Artifact",
@@ -770,7 +771,7 @@
             "oracle_text": "{T}: Roll a d20.\n1 | You lose 9 life.\n2-20 | Add one mana of any color."
         },
         {
-            "id": "51d91a12-5455-469a-97ae-db98ab334fc6",
+            "id": "4e859d32-fc8e-4a88-b624-397aad8a2195",
             "name": "Paladins Necklace",
             "mana_cost": "2",
             "type": "Artifact",
@@ -785,7 +786,7 @@
             "oracle_text": "Equipped creature has hexproof and \"{5}: Destroy target enchantment. Activate only as a sorcery.â€\nEquip {2}"
         },
         {
-            "id": "cef07af4-f57e-40a7-8b51-ab1d3f9b4964",
+            "id": "b624ecdb-615f-41fb-a418-dc9f6a5e4c8f",
             "name": "Kurapika, Chain Warden",
             "mana_cost": "4W",
             "type": "Legendary Creature",
@@ -803,7 +804,7 @@
             "toughness": "4"
         },
         {
-            "id": "4c91bd67-af99-4580-8ce1-84e882b9eb19",
+            "id": "ed6f128f-9142-48be-a3ee-5c07f52e6fba",
             "name": "Uvogin, No 11",
             "mana_cost": "3RRGG",
             "type": "Legendary Creature",
@@ -822,7 +823,7 @@
             "toughness": "8"
         },
         {
-            "id": "4ee0a86e-6fd7-49c8-bdae-78fe4d801eb1",
+            "id": "5fda0df3-dcac-40e7-9bc6-6b9580a02cbb",
             "name": "Nobunaga, No 1",
             "mana_cost": "2GG",
             "type": "Legendary Creature",
@@ -840,7 +841,7 @@
             "toughness": "2"
         },
         {
-            "id": "d3dcbb32-04c3-4ce9-8c8f-004ddad47b07",
+            "id": "17b096e1-80c8-407b-8c70-6074fd1ad9e3",
             "name": "Feitan, No 2",
             "mana_cost": "2BBB",
             "type": "Legendary Creature",
@@ -858,7 +859,7 @@
             "toughness": "5"
         },
         {
-            "id": "e2961896-6856-40f7-b704-b9274ec80ada",
+            "id": "22de5af4-8ae0-4b07-94c9-44ebfc6fc98b",
             "name": "Machi, No 3",
             "mana_cost": "3B",
             "type": "Legendary Creature",
@@ -876,7 +877,7 @@
             "toughness": "4"
         },
         {
-            "id": "8cadad3e-85f8-4531-88ea-3d6febe5c494",
+            "id": "14a3c245-17a9-4713-a9f9-84b051199bad",
             "name": "Phinks, No 5",
             "mana_cost": "3G",
             "type": "Legendary Creature",
@@ -894,7 +895,7 @@
             "toughness": "4"
         },
         {
-            "id": "3062382c-52a7-4e7a-a7a2-f46e91599da7",
+            "id": "53711d05-c125-4d12-8158-daa65296c6ae",
             "name": "Shalnark, No 6",
             "mana_cost": "3UB",
             "type": "Legendary Creature",
@@ -913,7 +914,7 @@
             "toughness": "3"
         },
         {
-            "id": "8869059a-30af-4158-bebc-2af29fd72754",
+            "id": "f80b04c7-2c78-4d3a-8710-84bcbe753d1f",
             "name": "Franklin, No 7",
             "mana_cost": "5BR",
             "type": "Legendary Creature",
@@ -927,12 +928,12 @@
             "R"
             ],
             "set": "YPE",
-            "oracle_text": "Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature's colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)\nDouble Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can't be zero.                 ",
+            "oracle_text": "Ren 4 (At the beginning of your upkeep, add four mana in any combination of this creature's colors. Spend this mana only to activate abilities. This mana lasts until end of turn.)\nDouble Machine Gun — XXRR: Franklin deals X damage to each other creature. Destroy target creature named Nostrade Bodyguard. X can't be zero.",
             "power": "3",
             "toughness": "8"
         },
         {
-            "id": "70da6b36-cb1b-4336-a802-5078fedc4cbb",
+            "id": "92be4bb0-28a6-4775-99ed-93ab9ae99feb",
             "name": "Shizuku, No 8",
             "mana_cost": "2WB",
             "type": "Legendary Creature",
@@ -951,7 +952,7 @@
             "toughness": "3"
         },
         {
-            "id": "f2ee0365-6749-49d6-aa70-18c5a66cd685",
+            "id": "afee07d1-d67c-4140-8bd1-b844983e6eef",
             "name": "Rising Sun",
             "mana_cost": "2/R2/R",
             "type": "Sorcery",
@@ -963,7 +964,7 @@
             "oracle_text": "Until end of turn, target creature gains \"Exhaust — {22/R}: Destroy all creatures. This creature deals damage to target opponent equal to the highest power among creatures destroyed this way.\"(Activate each exhaust ability only once.)"
         },
         {
-            "id": "4b6440a5-8a81-4681-8d6d-170a28d8ca68",
+            "id": "9d9173e8-4430-49af-92d9-962dda296c88",
             "name": "Kortopi, No 12",
             "mana_cost": "3WU",
             "type": "Legendary Creature",
@@ -982,7 +983,7 @@
             "toughness": "1"
         },
         {
-            "id": "5ce2a1c3-c4f0-4c31-b737-dd59045d2dfb",
+            "id": "70857396-652b-438e-a68b-f4bd5d1cd4de",
             "name": "Pakunoda, No 9",
             "mana_cost": "WUBRG",
             "type": "Legendary Creature",
@@ -1004,7 +1005,7 @@
             "toughness": "3"
         },
         {
-            "id": "80cb80dc-1cf8-47d8-82c9-17bbec70b0ee",
+            "id": "8bb3b451-06df-4dfa-bb9d-2bbae60ee6ef",
             "name": "Meteor City",
             "mana_cost": "",
             "type": "Land",
@@ -1016,7 +1017,7 @@
             "oracle_text": "{T}: Add {C}.\nXXX, {T}, Sacrifice Meteor City: Exile the top X cards of your library. You may play those cards this turn."
         },
         {
-            "id": "1b8926f1-300a-46f6-bf63-4dfc6494b7d3",
+            "id": "91e6d4f2-9e42-4b81-8843-f5048720a114",
             "name": "Chimera Ant Queen",
             "mana_cost": "2WUBRG",
             "type": "Legendary Creature",
@@ -1038,7 +1039,7 @@
             "toughness": "6"
         },
         {
-            "id": "5e8b0852-4683-43f8-b3f2-a495d33de31c",
+            "id": "6592fb68-95aa-4890-baf5-0cca7b41649b",
             "name": "Neferpitou, Willbreaker",
             "mana_cost": "2WUBRG",
             "type": "Legendary Creature",
@@ -1061,7 +1062,7 @@
             "toughness": "6"
         },
         {
-            "id": "eb23ec8b-45c8-4da3-b7dc-6265bbee86c7",
+            "id": "7746fba0-e8a0-407f-8700-906473c6374f",
             "name": "Menthuthuyoupi, Fleshrender",
             "mana_cost": "8B",
             "type": "Legendary Creature",
@@ -1075,12 +1076,12 @@
                 "B"
             ],
             "set": "YPE",
-            "oracle_text": "Ren 12 (At the beginning of your upkeep, add twelve {B}. Spend this mana only to activate abilities. This mana lasts until end of turn.)\n3BBB: Youpi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put a +1/+1 counter on him.                  ",
+            "oracle_text": "Ren 12 (At the beginning of your upkeep, add twelve {B}. Spend this mana only to activate abilities. This mana lasts until end of turn.)\n3BBB: Menthuthuyoupi gains your choice of flying, trample, lifelink, or first strike until end of turn. Put a +1/+1 counter on him.                  ",
             "power": "9",
             "toughness": "9"
         },
         {
-            "id": "6c208f20-f0a1-4593-8986-719e9848b635",
+            "id": "987ee2f9-f50e-44d9-8268-e56fc8413d94",
             "name": "Shaiapouf, Mindscraper",
             "mana_cost": "1UU",
             "type": "Legendary Creature",
@@ -1099,7 +1100,7 @@
             "toughness": "2"
         },
         {
-            "id": "5dc5284d-c068-4c88-b81e-d165fa8ffe02",
+            "id": "d5422353-7119-45b2-a837-70e4efabd2ba",
             "name": "Hunter License",
             "mana_cost": "3",
             "type": "Artifact",
@@ -1111,7 +1112,7 @@
             "oracle_text": "{T}: Add {C}. If you control a Hunter, add one mana of any color instead.\n{T}: Target opponent gains control of Hunter License, then create two Treasure tokens."
         },
         {
-            "id": "17f7d95c-d970-49b2-8710-b7883b862ce0",
+            "id": "b0c0d3dd-5e16-4e72-8f1b-72697036789d",
             "name": "NGL Village",
             "mana_cost": "",
             "type": "Land",
@@ -1123,10 +1124,10 @@
                 ""
             ],
             "set": "YPE",
-            "oracle_text": "NGL Village enters tapped.\n{T}: Add {G} or {W}.\n3G, {T}, Sacrifice NGL Village: Destroy target artifact or enchantment. It's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle."
+            "oracle_text": "NGL Village enters tapped.\n{T}: Add {G} or {W}.\n{1}, {T}, Tap an untapped creature you control: Create a Food token."
         },
         {
-            "id": "ea7ba36a-d116-4b2d-be8a-fdcabe14c025",
+            "id": "d01e3829-66e2-477d-9300-bcc58a518322",
             "name": "Soul of the Spider",
             "mana_cost": "WUB",
             "type": "Enchantment",
@@ -1140,7 +1141,7 @@
             "oracle_text": "When a Spider enters the battlefield under your control, you may search your library for a Spider with a different name, reveal it, and put it into your hand. "
         },
         {
-            "id": "f2766b89-b79f-4393-b1fa-a4a5d24ca77d",
+            "id": "f4db117d-bbbd-48fd-9485-e2cb2a886c10",
             "name": "Indoor Fish",
             "mana_cost": "3U",
             "type": "Enchantment Creature",
@@ -1158,7 +1159,7 @@
             "toughness": "1"
         },
         {
-            "id": "13965122-81c2-46e4-b109-4c95a4b2391c",
+            "id": "4d2ca32f-7a66-41f6-a839-749d15302b44",
             "name": "Squadron Leader",
             "mana_cost": "1G",
             "type": "Creature",
@@ -1176,7 +1177,7 @@
             "toughness": "3"
         },
         {
-            "id": "58a12e9b-2836-466e-9350-afcb8c9f3ab8",
+            "id": "24e4c046-0fe1-4ed1-88d0-cd1b858674c7",
             "name": "Illumis Needle",
             "mana_cost": "U",
             "type": "Tribal Enchantment",
@@ -1192,7 +1193,7 @@
             "oracle_text": "Enchant creature\nEnchanted creature can't attack.\nWhenever enchanted creature is dealt damage, Illumi's Needle deals that much damage to that creature's controller."
         },
         {
-            "id": "1e289263-0b8e-4627-9810-b732f30a1ec1",
+            "id": "25864cf9-de6e-40ba-a258-d295e26dd41a",
             "name": "The Reign of the Ants",
             "mana_cost": "2BG",
             "type": "Enchantment",
@@ -1205,10 +1206,10 @@
             "G"
             ],
             "set": "YPE",
-            "oracle_text": "\nI — Search your library for a Chimera Ant card, reveal it, then put it into your hand.\nII — You may sacrifice a Food. If you do, draw two cards.\nIII — Destroy all non-Chimera Ant creatures. Create a Food token for each card destroyed this way."
+            "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Search your library for a Chimera Ant card, reveal it, then put it into your hand.\nII — You may sacrifice a Food. If you do, draw two cards.\nIII — Destroy all non-Chimera Ant creatures. Create a Food token for each card destroyed this way."
         },
         {
-            "id": "bfe8bb5b-cc68-4386-a51b-c2274053a9eb",
+            "id": "ae9b2d8b-8d8d-4063-9dde-c74bfd7447ff",
             "name": "Greed Island SD Card",
             "mana_cost": "1",
             "type": "Artifact",
@@ -1220,7 +1221,7 @@
             "oracle_text": "{4}, {T}, Sacrifice Greed Island SD Card: Search your library for a land card, put it on the battlefield, then shuffle. Only spend mana from creatures to activate this ability."
         },
         {
-            "id": "acbbeb51-fbe1-4f77-a89f-7ec5a5c5486c",
+            "id": "38bbf176-dde4-46a9-9e9f-c7c6ad2df8b9",
             "name": "Shiso Tree",
             "mana_cost": "",
             "type": "Land",
@@ -1232,7 +1233,7 @@
             "oracle_text": "{T}: Add {G}.\n{T}, Remove a charge counter from Shiso Tree: Add one mana of any color.\nWhenever a creature enters under your control, put a charge counter on Shiso Tree."
         },
         {
-            "id": "2dd1918e-bc61-4953-b495-fcaa055d2009",
+            "id": "5051c493-544c-4378-9cfb-f6cb0110e877",
             "name": "Masadora, the Magic City",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -1247,7 +1248,7 @@
             "oracle_text": "Masadora enters tapped unless you've cast a noncreature spell this turn.\n{T}: Add {U} or {R}.\n{T}, Sacrifice a Treasure: Add three mana of any one color. Spend this mana only to cast instant and sorcery spells."
         },
         {
-            "id": "2204414b-55c1-460e-9624-958dda7c4201",
+            "id": "e60930f0-3ef2-4205-acbc-22bac83e45df",
             "name": "Lighthouse Hideout",
             "mana_cost": "",
             "type": "Land",
@@ -1259,7 +1260,7 @@
             "oracle_text": "{T}: Add {C}.\n{T}: Look at the top card of your library. You may exile it."
         },
         {
-            "id": "332c0399-6dce-4a4d-acaf-7c97372772df",
+            "id": "7bb37a98-1219-4ba3-a089-9bed6130c437",
             "name": "Harbormaster",
             "mana_cost": "4U",
             "type": "Creature",
@@ -1276,7 +1277,7 @@
             "toughness": "4"
         },
         {
-            "id": "d6f2a8e1-60e3-4b9a-8a0a-d3fc4a975a19",
+            "id": "11ced1f6-f8d5-460f-8149-81107a6a3dd4",
             "name": "Bounce Back",
             "mana_cost": "2UU",
             "type": "Instant",
@@ -1288,7 +1289,7 @@
             "oracle_text": "Counter target instant or sorcery spell or activated ability, then copy the spell or ability countered this way. You may choose new targets for the copy."
         },
         {
-            "id": "912fd0ce-110b-4ea3-b213-b5e6885d7b1e",
+            "id": "701e8d12-fd31-41aa-87f9-4fe076a6013f",
             "name": "Meteoric Volleyball",
             "mana_cost": "RR",
             "type": "Sorcery",
@@ -1300,7 +1301,7 @@
             "oracle_text": "Meteoric Volleyball deals 6 damage to target creature. If that creature is dealt excess damage this way, add that much {R}. Spend this mana only to activate abilities."
         },
         {
-            "id": "77519228-5a05-4923-8bcc-2103d68515cb",
+            "id": "47922f69-e3eb-4d13-9331-cce2b722fd7c",
             "name": "Book!",
             "mana_cost": "3U",
             "type": "Tribal Enchantment",
@@ -1315,7 +1316,7 @@
             "oracle_text": "Your maximum hand size is 100.\nOnce per turn, when you draw a card, you may reveal it. If you reveal a noncreature card this way, draw a card. "
         },
         {
-            "id": "9baed450-479a-4230-9339-4f6ae54c2a43",
+            "id": "bb47d8d9-1d51-4069-bc0e-e792e9de5f04",
             "name": "Greed Island Player",
             "mana_cost": "2UR",
             "type": "Creature",
@@ -1334,7 +1335,7 @@
             "toughness": "3"
         },
         {
-            "id": "baa9e5bf-c030-42a4-83e1-34ee35913dd5",
+            "id": "cc7a99be-05fb-40e0-887f-9990c604b32d",
             "name": "Conjurer Training",
             "mana_cost": "1W",
             "type": "Enchantment",
@@ -1346,7 +1347,7 @@
             "oracle_text": "When a Construct enters the battlefield under your control, you get an experience counter, then you may put a +1/+1 counter on target creature."
         },
         {
-            "id": "6c5bf326-c7db-4aa2-84b0-3800426962b8",
+            "id": "e48de279-5f4c-4c5d-a0a6-56584332e97f",
             "name": "Ant Queens Castle",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -1355,10 +1356,10 @@
                 ""
             ],
             "set": "YPE",
-            "oracle_text": "{T}: Add one mana of any color. Spend this mana only to cast Chimera Ant spells.\nWUBRG, Sacrifice Ant Queen's Castle: Exile target creature card from a graveyard. Create a copy of that card except it's a Chimera Ant in addition to its other types."
+            "oracle_text": "{T}: Add one mana of any color. Spend this mana only to cast Chimera Ant spells or to activate abilities.\nWUBRG, Sacrifice Ant Queen's Castle: Exile target creature card from a graveyard. Create a copy of that card except it's a Chimera Ant in addition to its other types."
         },
         {
-            "id": "6c6af457-1817-4c40-9405-35a053830112",
+            "id": "66df3e1a-2108-477a-91f7-b32364d44deb",
             "name": "Awakened Ant Soldier",
             "mana_cost": "3W",
             "type": "Creature",
@@ -1377,7 +1378,7 @@
             "toughness": "3"
         },
         {
-            "id": "2462e1bb-04b8-4a3a-bfc8-d95df9fe1db2",
+            "id": "522a1602-a64a-4897-80ed-957b6346fa24",
             "name": "Phagogenesis",
             "mana_cost": "2BG",
             "type": "Enchantment",
@@ -1387,10 +1388,10 @@
             "G"
             ],
             "set": "YPE",
-            "oracle_text": "Whenever a creature an opponent controls dies, you may exile it with an incubation counter on it.\nYou may cast spells with incubation counters on them from exile by discarding a card in addition to paying their other costs. Creatures cast this way are Chimera Ants in addition to their other types."
+            "oracle_text": "Whenever a creature an opponent controls dies, you may exile it with an incubation counter on it.\nYou may cast spells with incubation counters on them from exile by sacrificing a Food in addition to paying their other costs. Creatures cast this way are Chimera Ants in addition to their other types."
         },
         {
-            "id": "8508ef52-d45b-4872-842c-b7ea4821be69",
+            "id": "468de93d-13a6-4953-8482-1a5cb9460738",
             "name": "Nen Exorcism",
             "mana_cost": "3W",
             "type": "Sorcery",
@@ -1402,7 +1403,7 @@
             "oracle_text": "Create a 0/3 white Construct enchantment creature token with \"When this creature enters, exile target nonland permanent until this creature leaves the battlefield.\"and \"At the beginning of your upkeep, sacrifice this creature unless you pay {2}.â€"
         },
         {
-            "id": "339432b3-ab54-4e14-8226-4c44615a0e6d",
+            "id": "568243e8-4c48-4299-b4ff-cdff43060e88",
             "name": "The Mighty Coburn",
             "mana_cost": "1U",
             "type": "Creature",
@@ -1421,7 +1422,7 @@
             "toughness": "1"
         },
         {
-            "id": "397d5917-bd58-4e4a-9b79-3c8dbdb29a79",
+            "id": "48f89d6e-6d1f-4faf-ae24-6e15d781ce71",
             "name": "Ant Sprinter",
             "mana_cost": "1RW",
             "type": "Creature",
@@ -1441,7 +1442,131 @@
             "toughness": "1"
         },
         {
-            "id": "a2b1240d-963e-4e89-8a96-975bc367e926",
+            "id": "70eee6d1-d127-4c27-8f72-12e722fdb257",
+            "name": "NGL Checkpoint",
+            "mana_cost": "",
+            "type": "Land",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/NGL%20Checkpoint.png",
+            "colors": [
+                ""
+            ],
+            "set": "YPE",
+            "oracle_text": "NGL Checkpoint enters tapped.\n{T}: Add {G} or {U}.\n3G, {T}, Sacrifice NGL Checkpoint: Destroy target artifact or enchantment. It's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle."
+        },
+        {
+            "id": "c065a9af-228b-433d-a37f-07eeda3372fc",
+            "name": "Grove of the Selection",
+            "mana_cost": "",
+            "type": "Land",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Grove%20of%20the%20Selection.png",
+            "colors": [
+                ""
+            ],
+            "set": "YPE",
+            "oracle_text": "Grove of the Selection enters tapped unless you control a Food.\n{T}: Add {B} or {G}. Put a nest counter on Grove of the Selection.\n{T}, Remove three nest counters from Grove of the Selection: Create a Food token."
+        },
+        {
+            "id": "de9c4d2f-3f78-4156-8a48-e7c1ac48f570",
+            "name": "Prepare the Feast",
+            "mana_cost": "2B",
+            "type": "Instant",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Prepare%20the%20Feast.png",
+            "colors": [
+                "B"
+            ],
+            "set": "YPE",
+            "oracle_text": "As an additional cost to cast this spell, you may sacrifice one or more creatures. When you do, copy this spell for each creature sacrificed this way.\nCreate a Food token, then draw a card."
+        },
+        {
+            "id": "af22010d-0ba8-4009-a034-95e536e879bc",
+            "name": "Uncontrollable Fury",
+            "mana_cost": "3R",
+            "type": "Sorcery",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Uncontrollable%20Fury.png",
+            "colors": [
+                "R"
+            ],
+            "set": "YPE",
+            "oracle_text": "You lose all unspent mana. Target creature gets +X/+X until end of turn, where X is the amount of mana lose this way."
+        },
+        {
+            "id": "2046513c-c4e4-4e2f-9e01-b5bbfbac82d9",
+            "name": "Malevolent Aura",
+            "mana_cost": "1B/GB/G",
+            "type": "Enchantment",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Malevolent%20Aura.png",
+            "colors": [
+                "B",
+            "G"
+            ],
+            "set": "YPE",
+            "oracle_text": "At the beginning of each player's end step, that player discards a card. If a noncreature card is discarded this way, each opponent loses 1 life."
+        },
+        {
+            "id": "bd86b96f-58e0-4876-baea-cb31a3e1741d",
+            "name": "Invasion of the Palace",
+            "mana_cost": "2W",
+            "type": "Enchantment",
+            "subtypes": [
+             "Saga"
+            ],
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Invasion%20of%20the%20Palace.png",
+            "colors": [
+                "W"
+            ],
+            "set": "YPE",
+            "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — If you control a tapped creature, draw a card.\nII — Put a +1/+1 counter on each tapped creature you control.\nIII — Until end of turn, creatures you control get +2/+2."
+        },
+        {
+            "id": "ec9c59cf-7d23-42f4-8943-fe233a57a8e1",
+            "name": "Gods Accomplice",
+            "mana_cost": "G",
+            "type": "Instant",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Gods%20Accomplice.png",
+            "colors": [
+                "G"
+            ],
+            "set": "YPE",
+            "oracle_text": "Until end of turn, target creature gains shroud and \"Exhaust — {2}: Target creature gains shroud until end of turn.\"(Activate each exhaust ability only once.)"
+        },
+        {
+            "id": "48f69c63-d80a-4c54-a516-8480af9b3ef1",
+            "name": "Morel Mackernasey",
+            "mana_cost": "4UU",
+            "type": "Legendary Creature",
+            "subtypes": [
+             "Human",
+             "Hunter"
+            ],
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Morel%20Mackernasey.png",
+            "colors": [
+                "U"
+            ],
+            "set": "YPE",
+            "oracle_text": "Whenever you draw a card, put a +1/+1 counter on Morel.\n3UU, {T}: Remove all counters from Morel. Manifest that many cards from the top of your library.",
+            "power": "4",
+            "toughness": "6"
+        },
+        {
+            "id": "b0c538d3-88b4-4e9a-9c22-c6eb4ed141d6",
+            "name": "Knov, Dimensional Traveler",
+            "mana_cost": "2R",
+            "type": "Legendary Creature",
+            "subtypes": [
+             "Human",
+             "Hunter"
+            ],
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Knov%20Dimensional%20Traveler.png",
+            "colors": [
+                "R"
+            ],
+            "set": "YPE",
+            "oracle_text": "At the beginning of combat, exile the top card of your library face down, then you may tap Knov. If you do, target opponent gains control of Knov until end of turn, then put all creature cards exiled with Knov onto the battlefield under your control. They gain haste. Exile them at the beginning of the next end step.",
+            "power": "2",
+            "toughness": "1"
+        },
+        {
+            "id": "dbabfd5f-2e90-4f76-a0fe-aa099f189543",
             "name": "Insect",
             "mana_cost": "",
             "type": "Token Creature",
@@ -1458,7 +1583,7 @@
             "toughness": "1"
         },
         {
-            "id": "29f21299-a9a8-4478-b1e4-488bb06e1317",
+            "id": "6b1149ee-0e0f-4426-a5bb-df6daab533c6",
             "name": "Construct",
             "mana_cost": "",
             "type": "Token Artifact Creature",
@@ -1475,7 +1600,7 @@
             "toughness": "1"
         },
         {
-            "id": "ad3523e5-966c-4b19-ab2a-b6b7f60a7148",
+            "id": "3844461e-01eb-49b9-82e7-b2957cb64c26",
             "name": "Chain Jail",
             "mana_cost": "",
             "type": "Token Legendary Enchantment",
@@ -1490,7 +1615,7 @@
             "oracle_text": "Enchant creature\nEnchanted creature can't attack or block and it's activated abilities can't be activated."
         },
         {
-            "id": "c78f7066-1b40-4827-bbdd-e129093df325",
+            "id": "6ec77095-05b6-4708-ac15-2d78e7ce7a59",
             "name": "Blinky",
             "mana_cost": "",
             "type": "Token Legendary Enchantment Creature",
@@ -1507,7 +1632,7 @@
             "toughness": "1"
         },
         {
-            "id": "2ac048da-6165-40fd-9a21-c8883479232c",
+            "id": "57d50927-a9f1-44e2-8cd1-9a48a86c0fc8",
             "name": "Construct1",
             "mana_cost": "",
             "type": "Token Enchantment Creature",
@@ -1522,7 +1647,7 @@
             "oracle_text": "When this creature enters, exile target nonland permanent until this creature leaves the battlefield. \nAt the beginning of your upkeep, sacrifice this creature unless you pay {2}."
         },
         {
-            "id": "8b6d8af6-50cd-495f-b890-44b3ef8d0826",
+            "id": "5dc2aec3-b269-40d0-be77-ae4addcc7d0a",
             "name": "Kashou Minaduki",
             "mana_cost": "WUBRG",
             "type": "Legendary Creature",
@@ -1543,7 +1668,7 @@
             "toughness": "3"
         },
         {
-            "id": "c5c7e433-9e5e-4eed-89c2-93631d078041",
+            "id": "80ba2855-f419-4803-8f7a-84f6bd6c1c01",
             "name": "Chocola  Vanilla",
             "mana_cost": "3WB",
             "type": "Legendary Creature",
@@ -1562,7 +1687,7 @@
             "toughness": "2"
         },
         {
-            "id": "014aecf9-234a-414c-9f9a-7db60310c888",
+            "id": "2e5455dc-a143-420d-9817-3c8dbc225545",
             "name": "Maple  Cinnamon",
             "mana_cost": "3GU",
             "type": "Legendary Creature",
@@ -1581,7 +1706,7 @@
             "toughness": "2"
         },
         {
-            "id": "517f6d4e-4bb1-4211-a3bc-f8ed860e4f2c",
+            "id": "d2721ece-bd30-4781-8916-6315f2765b01",
             "name": "Coconut  Azuki",
             "mana_cost": "3RG",
             "type": "Legendary Creature",
@@ -1600,7 +1725,7 @@
             "toughness": "5"
         },
         {
-            "id": "cafacc2f-a35c-4e04-9103-218fa90cb420",
+            "id": "766de389-5e56-46e0-8b58-b9e523b47d6f",
             "name": "Fraise",
             "mana_cost": "3RW",
             "type": "Legendary Creature",
@@ -1619,7 +1744,7 @@
             "toughness": "2"
         },
         {
-            "id": "6a3bffb6-6429-45f2-a22e-84bd154d1ac7",
+            "id": "b4a83659-3847-41f9-86e4-f5eacb2c5d45",
             "name": "La Soleil",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -1631,7 +1756,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add one mana of any colour to your mana pool.\n{3}, {T}: Create a Food Token."
         },
         {
-            "id": "b642053c-335c-428c-a34d-6c26c1f411b5",
+            "id": "e3a7d2dc-ac71-4355-b7fb-0deed920413e",
             "name": "Shigure Minaduki",
             "mana_cost": "2W",
             "type": "Legendary Creature",
@@ -1648,7 +1773,7 @@
             "toughness": "3"
         },
         {
-            "id": "00d4f62e-0539-410e-90ef-b772bd5ad61a",
+            "id": "a14eecbf-b370-45f0-acfe-933fde4be727",
             "name": "Milk",
             "mana_cost": "GW",
             "type": "Creature",
@@ -1666,7 +1791,7 @@
             "toughness": "1"
         },
         {
-            "id": "05dc7c0a-b983-49e7-a7c8-b6448851b93f",
+            "id": "a6edac4d-346f-43ab-8aa8-f39aa5c59c74",
             "name": "Cat Toy",
             "mana_cost": "3",
             "type": "Artifact",
@@ -1681,7 +1806,7 @@
             "oracle_text": "Whenever equipped creature attacks, put a stun counter on it.\n{2}: Attach Cat Toy to target creature an opponent controls. Activate only as a sorcery."
         },
         {
-            "id": "b763cb10-2208-459a-9f4d-486ba6836340",
+            "id": "38e29fb8-baac-463e-b05d-c65990135c15",
             "name": "Sekai Connect",
             "mana_cost": "3R",
             "type": "Sorcery",
@@ -1693,7 +1818,7 @@
             "oracle_text": "Reveal cards from the top of your library until you reveal a Cat card. Put that card into your hand and the rest on the bottom of your library in a random order."
         },
         {
-            "id": "b7b9175a-f058-4757-ac38-cfb1d9f2bdc2",
+            "id": "c7dafd46-d55c-4228-8581-2229617541d0",
             "name": "Cacao",
             "mana_cost": "1U",
             "type": "Creature",
@@ -1710,7 +1835,7 @@
             "toughness": "1"
         },
         {
-            "id": "ae0bbf72-5e99-4745-9a8c-ab30917ef272",
+            "id": "ef7366a9-f00c-487d-a1cc-d99a960b7cb3",
             "name": "Emilia, Frozen Witch",
             "mana_cost": "1URW",
             "type": "Legendary Snow Creature",
@@ -1730,7 +1855,7 @@
             "toughness": "3"
         },
         {
-            "id": "0efc5f2f-1002-4f7d-bc65-19660df4d4bc",
+            "id": "dc79b56a-a8cc-461c-9d38-4e7164485ba0",
             "name": "Julius Juukulius, Spirit Knight",
             "mana_cost": "3W",
             "type": "Legendary Creature",
@@ -1748,7 +1873,7 @@
             "toughness": "2"
         },
         {
-            "id": "8da35aeb-4897-4493-bc31-ae26f2bc6bbb",
+            "id": "f6085cf7-b48f-4482-8524-98f9fb19b3af",
             "name": "Stubborn Spirit Girl",
             "mana_cost": "1U",
             "type": "Creature",
@@ -1765,7 +1890,7 @@
             "toughness": "2"
         },
         {
-            "id": "8c06e89d-8b41-49f8-8553-149959a07151",
+            "id": "8705a2fa-255b-4d13-8f39-22724441dca4",
             "name": "Reinhardt, Sword Saint",
             "mana_cost": "4WWW",
             "type": "Legendary Creature",
@@ -1783,7 +1908,7 @@
             "toughness": "5"
         },
         {
-            "id": "85590870-ee92-45f9-8a69-46c33df423ad",
+            "id": "60da8cf4-4a41-4a0c-8e4d-dc8777f58c8c",
             "name": "Subaru Natsuki",
             "mana_cost": "2B",
             "type": "Legendary Creature",
@@ -1800,7 +1925,7 @@
             "toughness": "1"
         },
         {
-            "id": "5c10de3e-33cc-4f09-88cb-14ea705e8792",
+            "id": "0feb5dac-b6dd-44f9-b1d3-7d304af0ce71",
             "name": "Permafrost of Elior Forest",
             "mana_cost": "",
             "type": "Legendary Snow Land",
@@ -1815,7 +1940,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {G} or {U} or {W}.\n1U, {T}: Put a Stun counter on target creature"
         },
         {
-            "id": "e1b46f3f-53d7-45aa-8b4c-8383f33cc503",
+            "id": "5ed54734-5497-40bd-8b12-ba9cba22b844",
             "name": "Betelgeuse Romanée-Conti",
             "mana_cost": "2BBB",
             "type": "Legendary Creature",
@@ -1833,7 +1958,7 @@
             "toughness": "3"
         },
         {
-            "id": "4b60c99c-1103-4284-8781-53a596f7d34b",
+            "id": "b6022a61-13a1-4037-a122-71400cb476cd",
             "name": "Finger",
             "mana_cost": "B",
             "type": "Creature",
@@ -1850,7 +1975,7 @@
             "toughness": "1"
         },
         {
-            "id": "fd944b7a-2404-4ce1-b8e8-805664f5329f",
+            "id": "21767a34-f371-40a3-9ebb-81776b3037fe",
             "name": "Lesser Spirits",
             "mana_cost": "1W",
             "type": "Creature",
@@ -1867,7 +1992,7 @@
             "toughness": "2"
         },
         {
-            "id": "06b71fa1-41df-43b7-8ba0-2b59957e0949",
+            "id": "d9092aac-2046-4d53-ad72-a2294dd5032e",
             "name": "Emilia, Spirit User",
             "mana_cost": "WU",
             "type": "Legendary Creature",
@@ -1885,7 +2010,7 @@
             "toughness": "3"
         },
         {
-            "id": "5c90774d-1f8e-408c-9d7f-edfca8afa32a",
+            "id": "a8deaf4c-0c3b-4f01-b95d-5cdbb01cb210",
             "name": "Explode Oneself",
             "mana_cost": "R",
             "type": "Instant",
@@ -1897,7 +2022,7 @@
             "oracle_text": "As an additional cost to cast this spell sacrifice a creature\nExplode Oneself deals X+2 damage divided evenly, rounded down among any number of targets. Where X is the toughness of the sacrificed creature."
         },
         {
-            "id": "7ac83de3-5238-4577-9f7a-c44bf41bf1dd",
+            "id": "db1ff3d1-df98-4864-aafa-4a0802fbe53c",
             "name": "Patrashe",
             "mana_cost": "2G",
             "type": "Creature",
@@ -1915,7 +2040,7 @@
             "toughness": "4"
         },
         {
-            "id": "57d9e1c6-bd51-43f3-b4ac-6b926d65bedf",
+            "id": "f1480f3b-8038-495e-94a4-7bd348350c7e",
             "name": "Unseen Hands",
             "mana_cost": "2B",
             "type": "Enchantment",
@@ -1930,7 +2055,7 @@
             "oracle_text": "Enchant creature \nEnchanted creature gets +2/+2 and has shadow. (That creature can block or be blocked by only creatures with shadow.)\nEnchanted creature can block as if it is untapped."
         },
         {
-            "id": "fe1f7c2e-127a-4539-b277-f3077611ef6a",
+            "id": "3b868df6-b0de-4b7b-a1cd-9830e3c83c9f",
             "name": "Rem",
             "mana_cost": "2RR",
             "type": "Legendary Creature",
@@ -1948,7 +2073,7 @@
             "toughness": "4"
         },
         {
-            "id": "c3c9015e-b611-403a-b392-cf468f290a17",
+            "id": "ad2a7dde-ee7c-4d39-99ff-5fc3732b600a",
             "name": "Ram",
             "mana_cost": "1U",
             "type": "Legendary Creature",
@@ -1966,7 +2091,7 @@
             "toughness": "2"
         },
         {
-            "id": "77a473f5-79c6-4853-91d8-5b0869d2f155",
+            "id": "c02bbc90-a2af-4b3e-b28c-b6f298f0b5ed",
             "name": "Sirius Romanée-Conti",
             "mana_cost": "2UB",
             "type": "Legendary Creature",
@@ -1980,12 +2105,12 @@
             "B"
             ],
             "set": "YPE",
-            "oracle_text": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\n3U:Sirius becomes paired with an additional target creature.\nAs long as Sirius is paired with a creature both creatures get \"When this creature dies destroy all creatures paired with this creature.â€",
+            "oracle_text": "Sirius enters with a Soul counter on her.\n2U: Put a Soul counter on target creature.\nWhenever a creature with a soul counter dies, destroy all creatures with soul counters on them.",
             "power": "4",
             "toughness": "4"
         },
         {
-            "id": "c402416e-7de4-4bfa-a3a1-911a9b20e841",
+            "id": "53b73fcd-5152-4fd9-9067-73b464629cb1",
             "name": "Capella Emerada Lugunica",
             "mana_cost": "2BGU",
             "type": "Legendary Creature",
@@ -2005,7 +2130,7 @@
             "toughness": "3"
         },
         {
-            "id": "1ea9d51c-4b41-4545-a447-ec312b45e55b",
+            "id": "147e25f2-3072-455c-ac53-5e86da3df83c",
             "name": "Bug Boy",
             "mana_cost": "1G",
             "type": "Creature",
@@ -2022,7 +2147,7 @@
             "toughness": "1"
         },
         {
-            "id": "d50cb653-7aca-459d-85c9-f5bbeb6e2fa5",
+            "id": "c6ef40a9-ba2a-4e93-bdd8-997d5e21bced",
             "name": "Frederica Baumann",
             "mana_cost": "1G",
             "type": "Legendary Creature",
@@ -2041,7 +2166,7 @@
             "toughness": "2"
         },
         {
-            "id": "d5aad49c-5c6c-44c3-b62d-3413196e236e",
+            "id": "a15e3916-0f94-4e51-98a1-3aedf46389ab",
             "name": "Garf, Golden Tiger",
             "mana_cost": "2RG",
             "type": "Legendary Creature",
@@ -2057,7 +2182,7 @@
             "set": "YPE",
             "back": 
         {
-            "id": "70f3a500-1124-41ec-b90c-7dd757bf7711",
+            "id": "1a915629-b13f-4a64-be05-af6c1b7ba2b0",
             "name": "Puck, Beast of The End",
             "mana_cost": "",
             "type": "Legendary Snow Creature",
@@ -2074,12 +2199,12 @@
             "power": "10",
             "toughness": "10"
         },
-            "oracle_text": "Kicker 2RG (You may pay an additional 2RG as you cast this spell.)\nWhen Garf enters, if he was kicked, put X +1/+1 counters on him and he gains trample. X is the number of forests and mountains you control. \nSacrifice a land: Garf, Golden Tiger becomes indestructible until end of turn.\n--- \n",
+            "oracle_text": "Kicker 2RG (You may pay an additional 2RG as you cast this spell.)\nWhen Garf enters, he fights target creature. If he was kicked, put X +1/+1 counters on him and he gains trample, where X is the number of forests and mountains you control. \nSacrifice a land: Garf, Golden Tiger becomes indestructible until end of turn.\n--- \n",
             "power": "2",
             "toughness": "2"
         },
         {
-            "id": "a68ed9fe-b15e-4444-836a-1249c3ee4b43",
+            "id": "7e2b2d75-f423-4559-954e-aa25874d0613",
             "name": "Village Kids",
             "mana_cost": "G",
             "type": "Creature",
@@ -2096,7 +2221,7 @@
             "toughness": "1"
         },
         {
-            "id": "21ad1bb3-c21a-4725-a43d-fde7cbf8b2e0",
+            "id": "6fa866a0-b594-4e69-8b57-149262290356",
             "name": "Elsa, Bowel Hunter",
             "mana_cost": "5BB",
             "type": "Legendary Creature",
@@ -2113,7 +2238,7 @@
             "toughness": "4"
         },
         {
-            "id": "47a3b8dd-d0b0-45c6-935b-4d2fb3c702c5",
+            "id": "92b9363e-423b-46c5-afb2-97aeb506ed59",
             "name": "Disemboweling",
             "mana_cost": "1B",
             "type": "Instant",
@@ -2125,7 +2250,7 @@
             "oracle_text": "Kicker 1B (You may pay an additional 1B as you cast this spell.)\nDestroy target creature. If this spell was kicked, instead destroy up to two target creatures."
         },
         {
-            "id": "2c16a267-213d-41bb-b7ec-eeb9bf676343",
+            "id": "cf08085b-9c0b-4642-b9fc-abfc27062d48",
             "name": "Eaten Alive",
             "mana_cost": "B",
             "type": "Sorcery",
@@ -2137,7 +2262,7 @@
             "oracle_text": "As an additional cost to cast this spell, sacrifice a creature or pay 3B.\nExile target creature or planeswalker."
         },
         {
-            "id": "3e5079e7-735b-423f-927b-4aa2ecfe38b0",
+            "id": "8a94a923-378a-4753-84c9-9490c271f9e0",
             "name": "Restart",
             "mana_cost": "1R",
             "type": "Instant",
@@ -2149,7 +2274,7 @@
             "oracle_text": "As an additional cost to cast this spell sacrifice a creature.\nEach player discards their hand and draws seven cards."
         },
         {
-            "id": "79f8040d-928a-4e23-ba29-4ddb3540cf45",
+            "id": "31f7c71a-9bd9-4e0d-9ba8-55d39249a536",
             "name": "Fruitless Challenge",
             "mana_cost": "1G",
             "type": "Sorcery",
@@ -2161,7 +2286,7 @@
             "oracle_text": "Target creature gets -2/-2 until end of turn and fights target creature you control. "
         },
         {
-            "id": "a6ad000a-e7e4-48fa-bbc4-b616c955bd40",
+            "id": "f9555b6a-0852-4899-aa10-185b700b4fb9",
             "name": "Roswaal L Mathers",
             "mana_cost": "2UBR",
             "type": "Legendary Creature",
@@ -2181,7 +2306,7 @@
             "toughness": "4"
         },
         {
-            "id": "c78abeb7-175b-4e5d-8099-3d51eb1f7edd",
+            "id": "ae9df7c6-4ab7-4244-bcfb-2c473e9d3b6e",
             "name": "Book of Wisdom",
             "mana_cost": "6",
             "type": "Legendary Artifact",
@@ -2193,7 +2318,7 @@
             "oracle_text": "You may look a the top of your library at any time.\nYou can play the top card of your library.\n{2}, {T}: Draw a card"
         },
         {
-            "id": "b7e01aac-2211-42d3-8bac-5ad215b25882",
+            "id": "3fb4f76f-c92e-4153-93a5-22327b5df5dd",
             "name": "Boss Wolgram",
             "mana_cost": "4G",
             "type": "Creature",
@@ -2210,7 +2335,7 @@
             "toughness": "1"
         },
         {
-            "id": "25c0a84f-7bcc-430c-8321-007a2a122b13",
+            "id": "2b9289e2-ef00-44a3-88e3-98f2a885d83a",
             "name": "Shamack",
             "mana_cost": "1G",
             "type": "Instant",
@@ -2222,7 +2347,7 @@
             "oracle_text": "Choose one —\nâ€¢ Target creature can't be blocked until end of turn.\nâ€¢ Prevent all combat damage that would be dealt this turn."
         },
         {
-            "id": "df659001-2988-41a4-9fc7-9e6c578cdfc6",
+            "id": "79946a9b-2bfd-477d-a277-e9997491dc5b",
             "name": "Encased in Ice",
             "mana_cost": "U",
             "type": "Enchantment",
@@ -2237,7 +2362,7 @@
             "oracle_text": "Enchant creature\nWhen this aura enters, tap enchanted creature.\nEnchanted creature doesn't untap during its controllers untap step.\n{6}: Destroy Encased in Ice. Any player may activate this ability."
         },
         {
-            "id": "863071e7-6e07-47bd-9480-326f186ebefc",
+            "id": "a7749515-accb-46c4-828b-db4eb4380c56",
             "name": "Felix Argyle",
             "mana_cost": "1WB",
             "type": "Legendary Creature",
@@ -2252,12 +2377,12 @@
             "B"
             ],
             "set": "YPE",
-            "oracle_text": "At the beginning of every end step, if three or more creatures died this turn, return a creature card that was put there this turn to your hand.\nWhenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              ",
+            "oracle_text": "At the beginning of your end step, if a creature you control died this turn, return a creature card from your graveyard to your hand.\nWhenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              ",
             "power": "2",
             "toughness": "2"
         },
         {
-            "id": "a7de11f9-ce45-42e9-a119-98ec0b60d07a",
+            "id": "54c9e704-cde5-4667-8184-a858f75e7739",
             "name": "The White Whale",
             "mana_cost": "5WW",
             "type": "Legendary Creature",
@@ -2275,7 +2400,7 @@
             "toughness": "8"
         },
         {
-            "id": "ced1a780-8d5a-448e-8cc7-2d781dd44d0f",
+            "id": "898497ab-0db7-455d-a251-f0b82bba7109",
             "name": "Twin Shields",
             "mana_cost": "3",
             "type": "Artifact",
@@ -2290,7 +2415,7 @@
             "oracle_text": "Equipped creature gets +1/+3 and has indestructible.\nEquip {2}"
         },
         {
-            "id": "ef4e4428-a57c-4a55-9f9e-50fc48bbd620",
+            "id": "e10ac89f-ba7f-4144-8a69-d663fb0ac76d",
             "name": "Conversation Mirror",
             "mana_cost": "3",
             "type": "Artifact",
@@ -2302,7 +2427,7 @@
             "oracle_text": "{1}, {T}: Reveal the top card of your library. If it is a creature card, put it into your hand, otherwise you may put it to the bottom of your library.\n{3}, {T},: Draw a card."
         },
         {
-            "id": "601ec8e1-4663-4db1-9724-c0682c4b77c9",
+            "id": "f1b4496d-3755-4339-9d43-4fd3e0755cd2",
             "name": "Broadcast System",
             "mana_cost": "3",
             "type": "Artifact",
@@ -2314,7 +2439,7 @@
             "oracle_text": "{T}: Non-legendary creatures you control get +1/+1 until end of turn.\n{T}: Add one mana of any color."
         },
         {
-            "id": "29881a3d-a36f-423e-bfdb-3549ec0ce684",
+            "id": "ce41d74e-8093-4606-8bd4-e9fa6dcf3232",
             "name": "Sin Archbishops of Gluttony",
             "mana_cost": "2WUB",
             "type": "Legendary Creature",
@@ -2334,7 +2459,7 @@
             "toughness": "5"
         },
         {
-            "id": "fd2905e1-c8bf-4006-ae6c-375f9e340826",
+            "id": "72674ce6-2a46-45bf-a292-5fecc6213ee4",
             "name": "Courtesan Bear",
             "mana_cost": "3G",
             "type": "Creature",
@@ -2347,11 +2472,11 @@
             ],
             "set": "YPE",
             "oracle_text": "This creature may only attack opponents who attacked you during their last turn.\nTrample\nBasic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
-            "power": "7",
+            "power": "6",
             "toughness": "3"
         },
         {
-            "id": "9036fedb-af1d-4b29-8cb1-a3a931ada10c",
+            "id": "43065fa5-f8c5-4554-b956-42176b7209a5",
             "name": "Headshot",
             "mana_cost": "1B",
             "type": "Instant",
@@ -2363,7 +2488,7 @@
             "oracle_text": "Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)\nDestroy target creature."
         },
         {
-            "id": "4e0ddb7a-a0af-4c1c-8c34-e1c5b28bad58",
+            "id": "e37802bc-a891-47ea-99a7-fcf3716a6d05",
             "name": "Land Dragon",
             "mana_cost": "2R",
             "type": "Creature",
@@ -2380,7 +2505,7 @@
             "toughness": "4"
         },
         {
-            "id": "5952dac6-1040-49e9-b569-fcab3a8cb358",
+            "id": "8697a939-ae35-4107-8cf3-4048d21ff740",
             "name": "Involuntary Growth",
             "mana_cost": "1UB",
             "type": "Enchantment",
@@ -2393,7 +2518,7 @@
             "oracle_text": "Once per a turn you may cast a spell with mana value equal to the number of experience counters you have.\nWhenever a legendary creature dies, you get an experience counter."
         },
         {
-            "id": "81aaca6d-d796-4db4-b789-8a702a0b204e",
+            "id": "9fb1e000-29d0-4710-b9b6-8814e9592647",
             "name": "Forgotten",
             "mana_cost": "2W",
             "type": "Enchantment",
@@ -2405,7 +2530,7 @@
             "oracle_text": "When this enchantment enters, exile target creature an opponent controls until this enchantment leaves the battlefield."
         },
         {
-            "id": "0195746f-184b-4fb4-b2e9-eb570a3ffa03",
+            "id": "79972256-8b93-49a1-8bba-b55d464ba0cc",
             "name": "Sipon",
             "mana_cost": "1W",
             "type": "Enchantment",
@@ -2417,7 +2542,7 @@
             "oracle_text": "Tap X Spirits: Add X mana of any one color. Activate only each turn. "
         },
         {
-            "id": "4f74b998-73d4-4afe-8384-52c050ba5f38",
+            "id": "394e6e21-2121-4fce-88bf-280c7d84f409",
             "name": "Beatrice, Adorable Protector",
             "mana_cost": "2U",
             "type": "Legendary Creature",
@@ -2434,7 +2559,7 @@
             "toughness": "2"
         },
         {
-            "id": "7bb02029-5acc-43f0-90e4-b05c16bc5513",
+            "id": "71a10629-b0f9-4377-a10a-44e656906ba0",
             "name": "Augria Sand Dunes",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -2449,7 +2574,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {W} or {B}.\n4WW, {T}, Sacrifice Augria Sand Dunes: Creatures can't attack until the beginning of your next turn. "
         },
         {
-            "id": "f352be78-43a0-4b50-97e8-e43ad2c5df7a",
+            "id": "e6224306-906a-4fc5-a852-e38b2da72e0b",
             "name": "Appa Merchant",
             "mana_cost": "G",
             "type": "Creature",
@@ -2466,7 +2591,7 @@
             "toughness": "1"
         },
         {
-            "id": "4bad4260-87a9-4953-8395-3b133ddade74",
+            "id": "882ea1ce-a6c3-453f-b816-a83c08d8e145",
             "name": "Regulus, Little King",
             "mana_cost": "4W",
             "type": "Legendary Creature",
@@ -2478,12 +2603,12 @@
                 "W"
             ],
             "set": "YPE",
-            "oracle_text": "Vigilance\n2WW: Put a wife counter on target creature. \nAs long as there is a creature with a wife counter on the battlefield, Regulus can't be destroyed.",
+            "oracle_text": "Vigilance\n2WW: Put a wife counter on another target creature. \nAs long as there is another creature with a wife counter on the battlefield, Regulus can't be destroyed.",
             "power": "5",
             "toughness": "2"
         },
         {
-            "id": "16cbc6f3-014d-40d8-960d-3084e081819c",
+            "id": "911f9b02-ea85-4331-906e-43037bfc5202",
             "name": "Spirit Barrier",
             "mana_cost": "4U",
             "type": "Instant",
@@ -2495,25 +2620,7 @@
             "oracle_text": "Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)\nCounter target spell."
         },
         {
-            "id": "9ec7a38b-941e-4412-83c1-e99591abe43b",
-            "name": "Puck, Cute Companion",
-            "mana_cost": "2U",
-            "type": "Legendary Snow Creature",
-            "subtypes": [
-             "Cat",
-             "Spirit"
-            ],
-            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png",
-            "colors": [
-                "U"
-            ],
-            "set": "YPE",
-            "oracle_text": "El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. \nWhen a creature with \"Emilia\"in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.\n--- \nWhen this creature transforms into Puck, Beast of the End, tap each other creature.\nAt the beginning of your upkeep, destroy all tapped creatures.",
-            "power": "1",
-            "toughness": "2"
-        },
-        {
-            "id": "0be3f109-f5e6-4e21-9bef-f188a89b93ca",
+            "id": "f3b2223a-6578-411a-8566-28c235050aa4",
             "name": "Felt, Blessed by the Wind",
             "mana_cost": "1R",
             "type": "Legendary Creature",
@@ -2530,7 +2637,7 @@
             "toughness": "2"
         },
         {
-            "id": "ed1f5854-9aa8-408f-947a-c564402dd304",
+            "id": "8a1d057b-9922-4a2e-84f4-d6c1d58b3d2f",
             "name": "Royal Insignia",
             "mana_cost": "2",
             "type": "Artifact",
@@ -2539,10 +2646,10 @@
                 ""
             ],
             "set": "YPE",
-            "oracle_text": "(Royal Candidates include: Anastasia, Crusch, Emilia, Felt and Priscilla).\n{T}: Add {C}. If you control a royal candidate instead add one mana of any color."
+            "oracle_text": "As an additional cost to cast Royal Insignia, you may behold a royal candidate. If you do it enters with a maiden counter on it.\n{T}: Add {C}. If Royal Insignia has a maiden counter on it, add one mana of any color instead."
         },
         {
-            "id": "2fb3618b-74f3-454e-842b-ef805c5b0196",
+            "id": "e7ff3bd1-b8df-4310-8010-ee8be89a8937",
             "name": "Preistella",
             "mana_cost": "",
             "type": "Land",
@@ -2557,7 +2664,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {U} or {W}.\n2U, {T}: Tap up to two target creatures opponent controls."
         },
         {
-            "id": "a545a98f-c5db-4847-b4d0-41e7ebff9ec5",
+            "id": "0bc265fc-3463-4a02-a3eb-0e891b4406b6",
             "name": "Arlam",
             "mana_cost": "",
             "type": "Land",
@@ -2572,7 +2679,7 @@
             "oracle_text": "{T}: Add {C}\n{5}, {T}: Regenerate target human."
         },
         {
-            "id": "f21e1e20-b60c-43a5-8730-30a85d1f1bea",
+            "id": "f2476418-c39b-4c57-8536-003e4228d502",
             "name": "Loothouse",
             "mana_cost": "",
             "type": "Land",
@@ -2584,7 +2691,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {R}\n2R, {T}: Create a treasure token."
         },
         {
-            "id": "b2e7e9b5-5011-4dda-aa31-54d19983fecc",
+            "id": "066048ce-0d04-4918-961d-0d9f90b2307f",
             "name": "Lv1 Goons",
             "mana_cost": "R",
             "type": "Creature",
@@ -2601,7 +2708,7 @@
             "toughness": "2"
         },
         {
-            "id": "5c9745dd-e806-4e59-898c-0755abf9e5b3",
+            "id": "6d829b9f-802a-41e2-aec3-c52976346f1f",
             "name": "Old Man Rom",
             "mana_cost": "2R",
             "type": "Legendary Creature",
@@ -2618,7 +2725,7 @@
             "toughness": "4"
         },
         {
-            "id": "8058a9f3-d7d3-44db-be3a-dc543ba41987",
+            "id": "e0261c56-764c-4811-a168-3d94fbe9fe3e",
             "name": "Anastasia Hoshin",
             "mana_cost": "2UR",
             "type": "Legendary Creature",
@@ -2636,7 +2743,7 @@
             "toughness": "3"
         },
         {
-            "id": "60aec575-8299-43ed-a59d-d98bb2699297",
+            "id": "5a232d12-b26e-4996-ab0d-8ee00603d3b7",
             "name": "EMT",
             "mana_cost": "UU",
             "type": "Instant",
@@ -2648,9 +2755,9 @@
             "oracle_text": "As an additional cost to cast this spell, tap target creature you control.\nCounter target activated or triggered ability, instant, sorcery or enchantment."
         },
         {
-            "id": "0241fcc3-1b67-4ff7-8abd-b115531a5aa7",
+            "id": "520b0239-8a79-46ee-aebb-c239235e7cd0",
             "name": "Helpful Handkerchief",
-            "mana_cost": "1",
+            "mana_cost": "0",
             "type": "Artifact",
             "subtypes": [
              "Equipment"
@@ -2663,7 +2770,7 @@
             "oracle_text": "Equipped creature gets +1/+0 and \"{1}: Sacrifice this creature.â€\nEquip {1}"
         },
         {
-            "id": "e53568e4-195c-4dd5-b38e-3c8fa85f2fb5",
+            "id": "3c38da8e-4dd1-43c0-b6de-661788f78c58",
             "name": "Gospel",
             "mana_cost": "2",
             "type": "Artifact",
@@ -2675,7 +2782,7 @@
             "oracle_text": "{T}: Add {C}. If you control a cultist, instead add one mana of any color.\n{T}, Pay 1 life: Scry 1"
         },
         {
-            "id": "899ff7b6-f92d-4072-9bc1-eff64028b2a0",
+            "id": "9bc0259b-d055-46d0-8496-07de1b5b8040",
             "name": "Crusch Karsten",
             "mana_cost": "3RGW",
             "type": "Legendary Creature",
@@ -2694,7 +2801,7 @@
             "toughness": "4"
         },
         {
-            "id": "55d562a0-33de-4ed2-a94d-666f0d892d9f",
+            "id": "ffe74b57-18e0-475d-a9e5-ddbe5c3b4f04",
             "name": "Otto Suwen",
             "mana_cost": "1GW",
             "type": "Legendary Creature",
@@ -2712,19 +2819,19 @@
             "toughness": "1"
         },
         {
-            "id": "271cf03a-dddf-4fcb-90d8-a4639f700f3b",
+            "id": "f55444f1-4f7a-4f28-b428-6327d96e5395",
             "name": "Cut a Deal",
-            "mana_cost": "W",
+            "mana_cost": "2W",
             "type": "Instant",
             "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Cut%20a%20Deal.png",
             "colors": [
                 "W"
             ],
             "set": "YPE",
-            "oracle_text": "Counter target spell that targets a permanent you control. That spell's controller chooses a nonbasic card from your sideboard. They reveal it and add it to their hand."
+            "oracle_text": "Counter target spell that targets a permanent you control. Choose a nonbasic card from your sideboard. Reveal it and add it to their hand."
         },
         {
-            "id": "67bd1e29-2538-4db3-b618-50c82dde9b1f",
+            "id": "4b759f84-a8e6-4c5c-a8b8-00a53df8fbb9",
             "name": "Roswaal Manor",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -2736,7 +2843,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {R} or {U} or {B}\n4UR, {T}, Sacrifice this land: Search your library for a Maid creature card, reveal it and put it into your hand."
         },
         {
-            "id": "31b5d769-462b-4f23-946a-1689edfb9ae4",
+            "id": "ab18fa65-3c50-4603-a3c8-02b75d03d845",
             "name": "Royal Capital",
             "mana_cost": "",
             "type": "Land",
@@ -2751,7 +2858,7 @@
             "oracle_text": "{T}: Add {C}. If you control another town, instead add one mana of any color.\n{1}, {T}: Add one mana of any color."
         },
         {
-            "id": "66f1586f-87df-4fbb-9add-76ac53a5fe53",
+            "id": "50d51eed-f3bd-40bd-a308-4eb6fe544c42",
             "name": "Witchs Graveyard",
             "mana_cost": "",
             "type": "Legendary Land",
@@ -2763,7 +2870,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {W} or {U} or {R}\n4URW, {T}, Sacrifice this land: Search your library for a Sorcerer creature card, reveal it and put it into your hand."
         },
         {
-            "id": "54d6db8a-4224-4dcc-96bd-8e64ef225244",
+            "id": "cc53c2a4-6344-40a9-acb7-cfc69396e54d",
             "name": "Echidna, Witch of Greed",
             "mana_cost": "1WUB",
             "type": "Legendary Creature",
@@ -2783,7 +2890,7 @@
             "toughness": "3"
         },
         {
-            "id": "0cf1bdfd-8a84-4c8f-a13a-988f13816620",
+            "id": "4d29d9f3-d553-40fb-84af-1e44a6193341",
             "name": "Shaula, Tower Guardian",
             "mana_cost": "2BR",
             "type": "Legendary Creature",
@@ -2801,7 +2908,7 @@
             "toughness": "4"
         },
         {
-            "id": "d6a3a6c1-d560-41d8-84dc-d3d569a964c7",
+            "id": "c9a26485-99e1-448c-a8b6-210c0d61eff2",
             "name": "Priscilla, Sun Princess",
             "mana_cost": "4R",
             "type": "Legendary Creature",
@@ -2818,7 +2925,7 @@
             "toughness": "2"
         },
         {
-            "id": "ca5fdc39-6dcb-4c1d-b161-4e552e2cd665",
+            "id": "72f3f200-01fc-473a-b3ef-04e390cee795",
             "name": "Petra Leyte",
             "mana_cost": "1U",
             "type": "Legendary Creature",
@@ -2831,12 +2938,12 @@
                 "U"
             ],
             "set": "YPE",
-            "oracle_text": "When Petra Leyte enters Proliferate.\nYour maximum hand size is increased by 1.",
+            "oracle_text": "When Petra Leyte enters draw a card.\nYour maximum hand size is increased by 1.",
             "power": "0",
             "toughness": "1"
         },
         {
-            "id": "f0169ae3-eedf-48d0-8538-d408832eca41",
+            "id": "1aa35f2c-76c8-4b2c-a99f-a3793f54641c",
             "name": "Lilianna, Wandering Songstress",
             "mana_cost": "3R",
             "type": "Legendary Creature",
@@ -2854,7 +2961,7 @@
             "toughness": "2"
         },
         {
-            "id": "3c869ac8-b4a2-47dd-aeea-022c1dfc58e8",
+            "id": "f28f3db7-9ea7-4abe-9b4d-97a31a0b1f08",
             "name": "Sanctuary of Kremaldy",
             "mana_cost": "",
             "type": "Land",
@@ -2869,7 +2976,7 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {G} or {R}.\n2G, {T}: Put a +1/+1 counter on target creature you control."
         },
         {
-            "id": "e5366bef-2bb0-43ff-ba91-51cc4e008c8f",
+            "id": "ac103bc4-996a-400d-a944-5170c76fa990",
             "name": "White Dragons Scales",
             "mana_cost": "5U",
             "type": "Creature",
@@ -2887,7 +2994,7 @@
             "toughness": "6"
         },
         {
-            "id": "695a0d15-d8d1-4adf-8761-8a2b81334dfb",
+            "id": "904d1772-1438-45ae-a858-c50a596bc845",
             "name": "Picoutatte, Commercial City",
             "mana_cost": "",
             "type": "Land",
@@ -2902,7 +3009,37 @@
             "oracle_text": "This land enters tapped.\n{T}: Add {G} or {W}.\n{4}, {T}: Exchange control of two target artifacts."
         },
         {
-            "id": "636facbc-0050-4641-b392-68b61571a6ee",
+            "id": "e32e25b1-9a06-4dd7-9224-5a541e099598",
+            "name": "Puck, Cute Companion",
+            "mana_cost": "2U",
+            "type": "Legendary Snow Creature",
+            "subtypes": [
+             "Cat",
+             "Spirit"
+            ],
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Puck%20Cute%20Companion.png",
+            "colors": [
+                "U"
+            ],
+            "set": "YPE",
+            "oracle_text": "El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. \nWhen a creature with \"Emilia\"in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.\n--- \nWhen this creature transforms into Puck, Beast of the End, tap each other creature.\nAt the beginning of your upkeep, destroy all tapped creatures.",
+            "power": "1",
+            "toughness": "2"
+        },
+        {
+            "id": "d300ce32-324b-43da-8f3d-b280ef037083",
+            "name": "Rental Goa",
+            "mana_cost": "1R",
+            "type": "Sorcery",
+            "image": "https://raw.githubusercontent.com/apokef1sh/YIPEEE_cube/main/Cube 2 Images/Rental%20Goa.png",
+            "colors": [
+                "R"
+            ],
+            "set": "YPE",
+            "oracle_text": "Until end of turn, target creature gains \"2R: This creature deals 1 damage to target creature.â€"
+        },
+        {
+            "id": "75c14151-30a0-4d07-8411-3bd1a9ee08b0",
             "name": "Ice Soldier",
             "mana_cost": "",
             "type": "Token Creature",
@@ -2919,7 +3056,7 @@
             "toughness": "1"
         },
         {
-            "id": "5af1d5a7-679a-4390-a539-eaf092601993",
+            "id": "16f31636-4a51-4bbd-bf77-6e682c1e7caa",
             "name": "Spirit",
             "mana_cost": "",
             "type": "Token Creature",
@@ -2946,14 +3083,16 @@
 4 Neferpitou, Willbreaker
 4 Menthuthuyoupi, Fleshrender
 4 Shaiapouf, Mindscraper
+4 Morel Mackernasey
+4 Knov, Dimensional Traveler
 4 Kashou Minaduki
 4 Emilia, Frozen Witch
 4 Reinhardt, Sword Saint
 4 Subaru Natsuki
 4 Elsa, Bowel Hunter
 4 Roswaal L Mathers
-4 Puck, Cute Companion
 4 Crusch Karsten
+4 Puck, Cute Companion
 [Rare(3)]
 4 Gon Freecss
 4 Killua Zoldyck
@@ -3006,6 +3145,8 @@
 4 Shiso Tree
 4 Masadora, the Magic City
 4 Lighthouse Hideout
+4 NGL Checkpoint
+4 Grove of the Selection
 4 La Soleil
 4 Augria Sand Dunes
 4 Preistella
@@ -3032,6 +3173,9 @@
 4 Indoor Fish
 4 Greed Island Player
 4 Conjurer Training
+4 Prepare the Feast
+4 Uncontrollable Fury
+4 Malevolent Aura
 4 Lesser Spirits
 4 Emilia, Spirit User
 4 Unseen Hands
@@ -3051,6 +3195,7 @@
 4 Cut a Deal
 4 Shaula, Tower Guardian
 4 Priscilla, Sun Princess
+4 Rental Goa
 [Common(5)]
 4 Stand By
 4 Master of the Swamp
@@ -3088,6 +3233,8 @@
 4 Nen Exorcism
 4 The Mighty Coburn
 4 Ant Sprinter
+4 Invasion of the Palace
+4 Gods Accomplice
 4 Milk
 4 Cat Toy
 4 Sekai Connect

@@ -247,9 +247,9 @@ If there is another Oni on the battlefield, Ram gets +2/+2 and deathtouch.</text
         <pt>4/4</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)
-3U:Sirius becomes paired with an additional target creature.
-As long as Sirius is paired with a creature both creatures get “When this creature dies destroy all creatures paired with this creature.”</text>
+      <text>Sirius enters with a Soul counter on her.
+2U: Put a Soul counter on target creature.
+Whenever a creature with a soul counter dies, destroy all creatures with soul counters on them.</text>
     </card>
     <card>
       <name>Capella Emerada Lugunica</name>
@@ -309,7 +309,7 @@ If this Frederica Baumann was kicked, she enters with three +1/+1 counters and g
       </prop>
       <tablerow>2</tablerow>
       <text>Kicker 2RG (You may pay an additional 2RG as you cast this spell.)
-When Garf enters, if he was kicked, put X +1/+1 counters on him and he gains trample. X is the number of forests and mountains you control. 
+When Garf enters, he fights target creature. If he was kicked, put X +1/+1 counters on him and he gains trample, where X is the number of forests and mountains you control. 
 Sacrifice a land: Garf, Golden Tiger becomes indestructible until end of turn.
 --- 
 </text>
@@ -492,7 +492,7 @@ Enchanted creature doesn’t untap during its controllers untap step.
         <pt>2/2</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>At the beginning of every end step, if three or more creatures died this turn, return a creature card that was put there this turn to your hand.
+      <text>At the beginning of your end step, if a creature you control died this turn, return a creature card from your graveyard to your hand.
 Whenever a creature is sacrificed, gain X life, where X was that creatures Toughness. This ability triggers only once each turn.              </text>
     </card>
     <card>
@@ -577,7 +577,7 @@ This creature has all activated abilities of all creature cards in exile with me
         <cmc>4</cmc>
         <type>Creature - Bear </type>
         <maintype>Creature</maintype>
-        <pt>7/3</pt>
+        <pt>6/3</pt>
       </prop>
       <tablerow>2</tablerow>
       <text>This creature may only attack opponents who attacked you during their last turn.
@@ -710,8 +710,8 @@ Whenever a legendary creature dies, you get an experience counter.</text>
       </prop>
       <tablerow>2</tablerow>
       <text>Vigilance
-2WW: Put a wife counter on target creature. 
-As long as there is a creature with a wife counter on the battlefield, Regulus can’t be destroyed.</text>
+2WW: Put a wife counter on another target creature. 
+As long as there is another creature with a wife counter on the battlefield, Regulus can’t be destroyed.</text>
     </card>
     <card>
       <name>Spirit Barrier</name>
@@ -726,24 +726,6 @@ As long as there is a creature with a wife counter on the battlefield, Regulus c
       <tablerow>3</tablerow>
       <text>Affinity for spirits (This spell costs {1} less to cast for each spirit you control.)
 Counter target spell.</text>
-    </card>
-    <card>
-      <name>Puck, Cute Companion</name>
-      <set rarity="mythic"></set>
-      <prop>
-        <colors>U</colors>
-        <manacost>2U</manacost>
-        <cmc>3</cmc>
-        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
-        <maintype>Creature</maintype>
-    <pt>1/2 // </pt>
-      </prop>
-      <tablerow>2</tablerow>
-      <text>El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
-When a creature with “Emilia” in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
---- 
-When this creature transforms into Puck, Beast of the End, tap each other creature.
-At the beginning of your upkeep, destroy all tapped creatures.</text>
     </card>
     <card>
       <name>Felt, Blessed by the Wind</name>
@@ -771,8 +753,8 @@ Whenever Felt deals combat damage to a player gain control of artifact that play
         <maintype>Artifact</maintype>
       </prop>
       <tablerow>1</tablerow>
-      <text>(Royal Candidates include: Anastasia, Crusch, Emilia, Felt and Priscilla).
-{T}: Add {C}. If you control a royal candidate instead add one mana of any color.</text>
+      <text>As an additional cost to cast Royal Insignia, you may behold a royal candidate. If you do it enters with a maiden counter on it.
+{T}: Add {C}. If Royal Insignia has a maiden counter on it, add one mana of any color instead.</text>
     </card>
     <card>
       <name>Preistella</name>
@@ -881,8 +863,8 @@ Counter target activated or triggered ability, instant, sorcery or enchantment.<
       <set rarity="uncommon"></set>
       <prop>
         <colors></colors>
-        <manacost>1</manacost>
-        <cmc>1</cmc>
+        <manacost>0</manacost>
+        <cmc>0</cmc>
         <type>Artifact - Equipment </type>
         <maintype>Artifact</maintype>
       </prop>
@@ -942,13 +924,13 @@ Other creatures you control get +1/+1 and have haste.</text>
       <set rarity="uncommon"></set>
       <prop>
         <colors>W</colors>
-        <manacost>W</manacost>
-        <cmc>1</cmc>
+        <manacost>2W</manacost>
+        <cmc>3</cmc>
         <type>Instant</type>
         <maintype>Instant</maintype>
       </prop>
       <tablerow>3</tablerow>
-      <text>Counter target spell that targets a permanent you control. That spell’s controller chooses a nonbasic card from your sideboard. They reveal it and add it to their hand.</text>
+      <text>Counter target spell that targets a permanent you control. Choose a nonbasic card from your sideboard. Reveal it and add it to their hand.</text>
     </card>
     <card>
       <name>Roswaal Manor</name>
@@ -1049,7 +1031,7 @@ Sacrifice a Treasure: Regenerate Priscilla, Sun Princess. You may </text>
         <pt>0/1</pt>
       </prop>
       <tablerow>2</tablerow>
-      <text>When Petra Leyte enters Proliferate.
+      <text>When Petra Leyte enters draw a card.
 Your maximum hand size is increased by 1.</text>
     </card>
     <card>
@@ -1113,6 +1095,24 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
 {4}, {T}: Exchange control of two target artifacts.</text>
     </card>
     <card>
+      <name>Puck, Cute Companion</name>
+      <set rarity="mythic"></set>
+      <prop>
+        <colors>U</colors>
+        <manacost>2U</manacost>
+        <cmc>3</cmc>
+        <type>Legendary Snow Creature - Cat Spirit  // Legendary Snow Creature - Cat Spirit </type>
+        <maintype>Creature</maintype>
+    <pt>1/2 // </pt>
+      </prop>
+      <tablerow>2</tablerow>
+      <text>El Huma — Whenever you attack, tap target creature an opponent controls and put a stun counter on it. 
+When a creature with “Emilia” in its name dies, you may pay 2UU, if you do, Transform Puck, Cute Companion.
+--- 
+When this creature transforms into Puck, Beast of the End, tap each other creature.
+At the beginning of your upkeep, destroy all tapped creatures.</text>
+    </card>
+    <card>
       <name>Puck, Beast of The End</name>
       <set rarity=""></set>
       <prop>
@@ -1128,6 +1128,19 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
 At the beginning of your upkeep, destroy all tapped creatures.
 --- 
 </text>
+    </card>
+    <card>
+      <name>Rental Goa</name>
+      <set rarity="uncommon"></set>
+      <prop>
+        <colors>R</colors>
+        <manacost>1R</manacost>
+        <cmc>2</cmc>
+        <type>Sorcery</type>
+        <maintype>Sorcery</maintype>
+      </prop>
+      <tablerow>3</tablerow>
+      <text>Until end of turn, target creature gains “2R: This creature deals 1 damage to target creature.”</text>
     </card>
 
     <!-->Tokens</-->
